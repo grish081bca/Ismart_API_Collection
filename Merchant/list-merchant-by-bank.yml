@@ -1,0 +1,20 @@
+info:
+  name: list-merchant-by-bank
+  type: http
+  seq: 7
+
+http:
+  method: GET
+  url: http://localhost:8080/rest/merchant/list/byBank?bankId=26
+  params:
+    - name: bankId
+      value: "26"
+      type: query
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: false

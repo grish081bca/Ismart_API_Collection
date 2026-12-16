@@ -1,0 +1,59 @@
+info:
+  name: add-service
+  type: http
+  seq: 7
+
+http:
+  method: POST
+  url: http://localhost:8080/rest/merchant/service/add
+  body:
+    type: json
+    data: "   {\r
+
+      \     \"service\": \"Khalti Bill Payment\",\r
+
+      \     \"uniqueIdentifier\": \"KHALTIBILL001\",\r
+
+      \     \"merchant\": \"3\",\r
+
+      \     \"categoryId\": 4,\r
+
+      \     \"url\": \"https://uatservices.khalti.com/api\",\r
+
+      \     \"status\": \"Active\",\r
+
+      \     \"labelName\": \"Account Number\",\r
+
+      \     \"labelMinLength\": \"5\",\r
+
+      \     \"labelMaxLength\": \"20\",\r
+
+      \     \"labelSample\": \"9803001069\",\r
+
+      \     \"labelPrefix\": \"\",\r
+
+      \     \"instructions\": \"Enter your Khalti registered mobile number\",\r
+
+      \     \"priceInput\": false,\r
+
+      \     \"fixedlabelSize\": false,\r
+
+      \     \"minValue\": 10.0,\r
+
+      \     \"maxValue\": 10000.0,\r
+
+      \     \"notificationUrl\": \"\",\r
+
+      \     \"webView\": false,\r
+
+      \     \"isNew\": false\r
+
+      \   }"
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: false

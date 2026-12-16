@@ -1,0 +1,37 @@
+info:
+  name: edit-channel-partner_1
+  type: http
+  seq: 2
+
+http:
+  method: POST
+  url: http://localhost:8080/rest/channelPartner/edit
+  body:
+    type: json
+    data: "{\r
+
+      \  \"id\": 23,\r
+
+      \  \"address\": \"Kathmanduuuu\",\r
+
+      \  \"state\": \"Province No. 3\",\r
+
+      \  \"city\": \"1\",\r
+
+      \  \"status\": \"Active\",\r
+
+      \  \"uniqueCode\": \"CBSMOCK\",\r
+
+      \  \"passCode\": null,\r
+
+      \  \"packagerType\": null\r
+
+      }"
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: false

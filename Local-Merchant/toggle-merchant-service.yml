@@ -1,0 +1,23 @@
+info:
+  name: toggle-merchant-service
+  type: http
+  seq: 6
+
+http:
+  method: POST
+  url: http://localhost:8080/rest/localmerchant/toggleMerchantService?localMerchantId=7&activate=false
+  params:
+    - name: localMerchantId
+      value: "7"
+      type: query
+    - name: activate
+      value: "false"
+      type: query
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: false

@@ -1,0 +1,354 @@
+info:
+  name: get-app-service-by-client-id
+  type: http
+  seq: 7
+
+http:
+  method: GET
+  url: http://localhost:8080/rest/appServiceManagement/appServices/bank/app/2121
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: false
+
+examples:
+  - name: success
+    request:
+      url: http://localhost:8080/rest/appServiceManagement/appServices/bank/app/3B3E9I473E
+      method: GET
+    response:
+      status: 200
+      statusText: OK
+      headers:
+        - name: Access-Control-Allow-Origin
+          value: "*"
+        - name: Access-Control-Allow-Methods
+          value: GET, POST, PUT, DELETE, OPTIONS
+        - name: Access-Control-Allow-Headers
+          value: Content-Type, Authorization, X-Passkey-Token
+        - name: Access-Control-Allow-Credentials
+          value: "true"
+        - name: Access-Control-Max-Age
+          value: "3600"
+        - name: Allow
+          value: GET, HEAD, POST, PUT, DELETE, OPTIONS, PATCH
+        - name: X-Frame-Options
+          value: SAMEORIGIN
+        - name: Content-Type
+          value: application/json;charset=UTF-8
+        - name: Transfer-Encoding
+          value: chunked
+        - name: Date
+          value: Wed, 02 Dec 2026 11:11:30 GMT
+      body:
+        type: json
+        data: |-
+          {
+            "status": "Success",
+            "code": "M0000",
+            "message": "Details Fetched Successfully",
+            "details": null,
+            "detail": [
+              {
+                "name": "Fund Transfer",
+                "uniqueIdentifier": "fund_transfer",
+                "type": "send",
+                "status": "Active",
+                "defaultServiceStatusForBank": "Active",
+                "imageUrl": "/mbank/serviceIcon/160628604739224426985-1e0b-4a57-860f-b0bc594481bd.png",
+                "appOrder": 0,
+                "new": false
+              },
+              {
+                "name": "Cardless ATM",
+                "uniqueIdentifier": "cardless_transfer",
+                "type": "dashboard",
+                "status": "Active",
+                "defaultServiceStatusForBank": "Active",
+                "imageUrl": "/mbank/serviceIcon/1610519494051786faef9-1ec6-4ff4-9f13-699722c71212.png",
+                "appOrder": 1,
+                "new": false
+              },
+              {
+                "name": "Load Fund",
+                "uniqueIdentifier": "load_fund",
+                "type": "dashboard",
+                "status": "Active",
+                "defaultServiceStatusForBank": "Active",
+                "imageUrl": "/mbank/serviceIcon/161051951554117e79cc0-bcc4-487d-9033-088ee146b5f4.png",
+                "appOrder": 2,
+                "new": false
+              },
+              {
+                "name": "Load Wallet",
+                "uniqueIdentifier": "load_wallet",
+                "type": "dashboard",
+                "status": "Active",
+                "defaultServiceStatusForBank": "Active",
+                "imageUrl": "/mbank/serviceIcon/161051952910754e893c4-7751-410c-a76a-a1eade63ab31.png",
+                "appOrder": 3,
+                "new": false
+              },
+              {
+                "name": "Credit Card",
+                "uniqueIdentifier": "credit_card",
+                "type": "dashboard",
+                "status": "Inactive",
+                "defaultServiceStatusForBank": "Active",
+                "imageUrl": "/mbank/serviceIcon/161051953891000b81431-7230-4763-94a8-e79e549bce2d.png",
+                "appOrder": 4,
+                "new": false
+              },
+              {
+                "name": "Loan",
+                "uniqueIdentifier": "loan_payment",
+                "type": "banking",
+                "status": "Active",
+                "defaultServiceStatusForBank": "Active",
+                "imageUrl": "/mbank/serviceIcon/1610519567925c12c2e79-da51-42f5-9744-98ff86f3e737.png",
+                "appOrder": 5,
+                "new": false
+              },
+              {
+                "name": "Union Pay",
+                "uniqueIdentifier": "unionpay",
+                "type": "qrIcon",
+                "status": "Active",
+                "defaultServiceStatusForBank": "Active",
+                "imageUrl": "/mbank/serviceIcon/1612435318960dde89bcd-a9f0-453b-bb98-e5c40899cd6a.png",
+                "appOrder": 7,
+                "new": false
+              },
+              {
+                "name": "Bank Transfer",
+                "uniqueIdentifier": "bank_transfer",
+                "type": "dashboard",
+                "status": "Inactive",
+                "defaultServiceStatusForBank": "Active",
+                "imageUrl": "/mbank/serviceIcon/161371791467371ae751b-5f4e-4085-bd41-ab31faf99fc7.png",
+                "appOrder": 8,
+                "new": false
+              },
+              {
+                "name": "Statement",
+                "uniqueIdentifier": "statement",
+                "type": "banking",
+                "status": "Active",
+                "defaultServiceStatusForBank": "Active",
+                "appOrder": 8,
+                "new": false
+              },
+              {
+                "name": "Fonepay",
+                "uniqueIdentifier": "fonepay",
+                "type": "qrIcon",
+                "status": "Active",
+                "defaultServiceStatusForBank": "Active",
+                "imageUrl": "/mbank/serviceIcon/16124200860009444d3a3-c05f-452c-bea7-bab4dba28443.png",
+                "appOrder": 9,
+                "new": false
+              },
+              {
+                "name": "Cellpay",
+                "uniqueIdentifier": "cellpay",
+                "type": "qrIcon",
+                "status": "Active",
+                "defaultServiceStatusForBank": "Active",
+                "imageUrl": "/mbank/serviceIcon/161226635204998def8be-3613-4128-a2f7-44bc0d89afc9.png",
+                "appOrder": 10,
+                "new": false
+              },
+              {
+                "name": "Remittance",
+                "uniqueIdentifier": "remittance",
+                "type": "dashboard",
+                "status": "Active",
+                "defaultServiceStatusForBank": "Active",
+                "imageUrl": "/mbank/serviceIcon/1613715579029d366cbee-5bfa-4d22-a6a4-f3133b4ea1e7.png",
+                "appOrder": 11,
+                "new": false
+              },
+              {
+                "name": "QR",
+                "uniqueIdentifier": "qr_payment",
+                "type": "dashboard",
+                "status": "Active",
+                "defaultServiceStatusForBank": "Active",
+                "imageUrl": "/mbank/serviceIcon/1610519555033922dc599-8682-44ac-bba4-16c3433760d8.png",
+                "appOrder": 12,
+                "new": false
+              },
+              {
+                "name": "transactionOtp",
+                "uniqueIdentifier": "transaction_otp",
+                "type": "feature",
+                "status": "Active",
+                "defaultServiceStatusForBank": "Active",
+                "imageUrl": "/mbank/serviceIcon/16158035791715eab6e3b-42fb-4152-9d59-4368842ceeea.png",
+                "appOrder": 13,
+                "new": false
+              },
+              {
+                "name": "Downloads",
+                "uniqueIdentifier": "downloaded_pdf",
+                "type": "dashboard",
+                "status": "Active",
+                "defaultServiceStatusForBank": "Active",
+                "imageUrl": "/mbank/serviceIcon/161656723610232510ebc-126e-48a0-b095-8c7c16d707a0.png",
+                "appOrder": 14,
+                "new": false
+              },
+              {
+                "name": "Change mPin",
+                "uniqueIdentifier": "change_mpin",
+                "type": "dashboard",
+                "status": "Active",
+                "defaultServiceStatusForBank": "Active",
+                "imageUrl": "/mbank/serviceIcon/1616567178872f2add5a7-a88b-45fe-beca-9b65e7330e84.png",
+                "appOrder": 15,
+                "new": false
+              },
+              {
+                "name": "Suggestion Box",
+                "uniqueIdentifier": "suggestion_box",
+                "type": "dashboard",
+                "status": "Active",
+                "defaultServiceStatusForBank": "Active",
+                "imageUrl": "/mbank/serviceIcon/1616567330039d05d6db2-f29b-429e-b2e3-f0b1f2eaa064.png",
+                "appOrder": 16,
+                "new": false
+              },
+              {
+                "name": "test",
+                "uniqueIdentifier": "bal",
+                "type": "dashboard",
+                "status": "Active",
+                "defaultServiceStatusForBank": "Active",
+                "imageUrl": "/mbank/serviceIcon/16165674104773e8d663c-c2e6-4522-bdba-995b92590a17.png",
+                "appOrder": 17,
+                "new": false
+              },
+              {
+                "name": "Fund Transfer",
+                "uniqueIdentifier": "fund_transfer_dashboard",
+                "type": "dashboard",
+                "status": "Active",
+                "defaultServiceStatusForBank": "Active",
+                "imageUrl": "/mbank/serviceIcon/1616567652385570ddcbb-9e50-440f-a259-e9314158da15.png",
+                "appOrder": 18,
+                "new": false
+              },
+              {
+                "name": "Remit Request",
+                "uniqueIdentifier": "request_remit",
+                "type": "banking",
+                "status": "Active",
+                "defaultServiceStatusForBank": "Active",
+                "imageUrl": "/mbank/serviceIcon/1621317783245d0e92f13-d4c0-4bcc-acb7-e3008aef37d8.png",
+                "appOrder": 19,
+                "new": false
+              },
+              {
+                "name": "Market(AIMS Shop)",
+                "uniqueIdentifier": "aims_shop",
+                "type": "feature",
+                "status": "Active",
+                "defaultServiceStatusForBank": "Active",
+                "imageUrl": "/mbank/serviceIcon/162141628753484d7d947-ab29-4aef-9d18-780817d41130.png",
+                "appOrder": 20,
+                "new": false
+              },
+              {
+                "name": "Cooperative Transfer",
+                "uniqueIdentifier": "coop_transfer",
+                "type": "dashboard",
+                "status": "Active",
+                "defaultServiceStatusForBank": "Active",
+                "imageUrl": "/mbank/serviceIcon/1624426123718b010f20d-d3e4-42ec-85cf-1841db0253c2.png",
+                "appOrder": 22,
+                "new": false
+              },
+              {
+                "name": "Loan Payment",
+                "uniqueIdentifier": "loan_amount_payment",
+                "type": "banking",
+                "status": "Active",
+                "defaultServiceStatusForBank": "Active",
+                "imageUrl": "/mbank/serviceIcon/1629870861324bc8f4be4-4240-40e5-a119-ef2deaeb2606.png",
+                "appOrder": 26,
+                "new": false
+              },
+              {
+                "name": "NQR",
+                "uniqueIdentifier": "nqr",
+                "type": "qrIcon",
+                "status": "Active",
+                "defaultServiceStatusForBank": "Active",
+                "imageUrl": "/mbank/serviceIcon/16366276124710e6f43f4-a5a8-4e44-88e6-25fdaa096dd7.png",
+                "appOrder": 27,
+                "new": false
+              },
+              {
+                "name": "Load from connectIPS",
+                "uniqueIdentifier": "load_from_connectIps",
+                "type": "feature",
+                "status": "Active",
+                "defaultServiceStatusForBank": "Active",
+                "imageUrl": "/mbank/serviceIcon/1674975122545a32550af-283c-4d1b-8e9d-c86257b26cb3.png",
+                "appOrder": 28,
+                "new": false
+              },
+              {
+                "name": "Bluebook Renew",
+                "uniqueIdentifier": "bluebook_renewal",
+                "type": "banking",
+                "status": "Active",
+                "defaultServiceStatusForBank": "Active",
+                "imageUrl": "/ismart/serviceIcon/1754475931491d4b889b7-b469-468e-bf25-4f43e4a38e22.svg",
+                "appOrder": 30,
+                "new": false
+              },
+              {
+                "name": "Kalimati Rent Payment",
+                "uniqueIdentifier": "kalimati_rent_payment",
+                "type": "dashboard",
+                "status": "Active",
+                "defaultServiceStatusForBank": "Active",
+                "imageUrl": "/ismart/serviceIcon/1770786032716a4001653-e756-403d-bff9-2ec9db69f1b4.png",
+                "appOrder": 34,
+                "new": false
+              },
+              {
+                "name": "NewDeviceActivation",
+                "uniqueIdentifier": "NewDeviceActivation",
+                "type": "dashboard",
+                "status": "Active",
+                "defaultServiceStatusForBank": "Active",
+                "imageUrl": "/ismart/serviceIcon/178633971021502ca83a8-167f-4cee-8637-ac17b3d6346b.png",
+                "appOrder": 38,
+                "new": false
+              },
+              {
+                "name": "Mobile Topup",
+                "uniqueIdentifier": "mobileTopup",
+                "type": "banking",
+                "status": "Inactive",
+                "defaultServiceStatusForBank": "Inactive",
+                "appOrder": 39,
+                "new": false
+              },
+              {
+                "name": "Mobile",
+                "uniqueIdentifier": "mobileTopp",
+                "type": "banking",
+                "status": "Inactive",
+                "defaultServiceStatusForBank": "Inactive",
+                "appOrder": 40,
+                "new": false
+              }
+            ]
+          }

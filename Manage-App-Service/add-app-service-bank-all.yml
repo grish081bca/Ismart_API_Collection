@@ -1,0 +1,123 @@
+info:
+  name: add-app-service-bank-all
+  type: http
+  seq: 11
+
+http:
+  method: POST
+  url: http://localhost:8080/rest/appServiceManagement/appServices/bank/all
+  body:
+    type: json
+    data: "   [\r
+
+      \     {\"id\": 1887, \"status\": \"Inactive\"},\r
+
+      \     {\"id\": 1847, \"status\": \"Active\"}\r
+
+      \   ]"
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: false
+
+examples:
+  - name: success
+    request:
+      url: http://localhost:8080/rest/appServiceManagement/appServices/bank/all
+      method: POST
+      body:
+        type: json
+        data: "   [\r
+
+          \     {\"id\": 1887, \"status\": \"Inactive\"},\r
+
+          \     {\"id\": 1847, \"status\": \"Active\"}\r
+
+          \   ]"
+    response:
+      status: 200
+      statusText: OK
+      headers:
+        - name: Access-Control-Allow-Origin
+          value: "*"
+        - name: Access-Control-Allow-Methods
+          value: GET, POST, PUT, DELETE, OPTIONS
+        - name: Access-Control-Allow-Headers
+          value: Content-Type, Authorization, X-Passkey-Token
+        - name: Access-Control-Allow-Credentials
+          value: "true"
+        - name: Access-Control-Max-Age
+          value: "3600"
+        - name: Allow
+          value: GET, HEAD, POST, PUT, DELETE, OPTIONS, PATCH
+        - name: X-Frame-Options
+          value: SAMEORIGIN
+        - name: Content-Type
+          value: application/json;charset=UTF-8
+        - name: Transfer-Encoding
+          value: chunked
+        - name: Date
+          value: Wed, 02 Dec 2026 10:40:58 GMT
+      body:
+        type: json
+        data: |-
+          {
+            "status": "Success",
+            "code": "M0000",
+            "message": "Updated Successfully.",
+            "details": null,
+            "detail": null
+          }
+  - name: invalid-id
+    request:
+      url: http://localhost:8080/rest/appServiceManagement/appServices/bank/all
+      method: POST
+      body:
+        type: json
+        data: "   [\r
+
+          \     {\"id\": 188793859, \"status\": \"Inactive\"},\r
+
+          \     {\"id\": 1847, \"status\": \"Active\"}\r
+
+          \   ]"
+    response:
+      status: 200
+      statusText: OK
+      headers:
+        - name: Access-Control-Allow-Origin
+          value: "*"
+        - name: Access-Control-Allow-Methods
+          value: GET, POST, PUT, DELETE, OPTIONS
+        - name: Access-Control-Allow-Headers
+          value: Content-Type, Authorization, X-Passkey-Token
+        - name: Access-Control-Allow-Credentials
+          value: "true"
+        - name: Access-Control-Max-Age
+          value: "3600"
+        - name: Allow
+          value: GET, HEAD, POST, PUT, DELETE, OPTIONS, PATCH
+        - name: X-Frame-Options
+          value: SAMEORIGIN
+        - name: Content-Type
+          value: application/json;charset=UTF-8
+        - name: Transfer-Encoding
+          value: chunked
+        - name: Date
+          value: Wed, 02 Dec 2026 10:41:20 GMT
+        - name: Connection
+          value: close
+      body:
+        type: json
+        data: |-
+          {
+            "status": "M0001",
+            "code": "M0001",
+            "message": "Something went wrong. Please try again later.",
+            "details": null,
+            "detail": null
+          }

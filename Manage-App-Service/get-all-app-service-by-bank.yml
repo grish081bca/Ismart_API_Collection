@@ -1,0 +1,505 @@
+info:
+  name: get-all-app-service-by-bank
+  type: http
+  seq: 5
+
+http:
+  method: GET
+  url: http://localhost:8080/rest/appServiceManagement/appServices/bank
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: false
+
+examples:
+  - name: logged-in-as-unauthorized-user
+    request:
+      url: http://localhost:8080/rest/appServiceManagement/appServices/bank
+      method: GET
+    response:
+      status: 200
+      statusText: OK
+      headers:
+        - name: Access-Control-Allow-Origin
+          value: "*"
+        - name: Access-Control-Allow-Methods
+          value: GET, POST, PUT, DELETE, OPTIONS
+        - name: Access-Control-Allow-Headers
+          value: Content-Type, Authorization, X-Passkey-Token
+        - name: Access-Control-Allow-Credentials
+          value: "true"
+        - name: Access-Control-Max-Age
+          value: "3600"
+        - name: Allow
+          value: GET, HEAD, POST, PUT, DELETE, OPTIONS, PATCH
+        - name: X-Frame-Options
+          value: SAMEORIGIN
+        - name: Content-Type
+          value: application/json;charset=UTF-8
+        - name: Transfer-Encoding
+          value: chunked
+        - name: Date
+          value: Wed, 02 Dec 2026 08:16:00 GMT
+      body:
+        type: json
+        data: |-
+          {
+            "status": "UNAUTHORIZED_USER",
+            "code": "M0006",
+            "message": "Access Denied",
+            "details": null,
+            "detail": null
+          }
+  - name: logged-in-as-bank
+    request:
+      url: http://localhost:8080/rest/appServiceManagement/appServices/bank
+      method: GET
+    response:
+      status: 200
+      statusText: OK
+      headers:
+        - name: Access-Control-Allow-Origin
+          value: "*"
+        - name: Access-Control-Allow-Methods
+          value: GET, POST, PUT, DELETE, OPTIONS
+        - name: Access-Control-Allow-Headers
+          value: Content-Type, Authorization, X-Passkey-Token
+        - name: Access-Control-Allow-Credentials
+          value: "true"
+        - name: Access-Control-Max-Age
+          value: "3600"
+        - name: Allow
+          value: GET, HEAD, POST, PUT, DELETE, OPTIONS, PATCH
+        - name: X-Frame-Options
+          value: SAMEORIGIN
+        - name: Content-Type
+          value: application/json;charset=UTF-8
+        - name: Transfer-Encoding
+          value: chunked
+        - name: Date
+          value: Wed, 02 Dec 2026 08:43:45 GMT
+      body:
+        type: json
+        data: |-
+          {
+            "status": "Success",
+            "code": "M0000",
+            "message": "Bank App Services fetched successfully",
+            "details": null,
+            "detail": [
+              {
+                "id": 1114,
+                "appServiceManagementId": 9,
+                "appServiceManagementName": "Fund Transfer",
+                "uniqueIdentifier": "fund_transfer",
+                "bankId": 97,
+                "bankName": "Copas",
+                "status": "Active",
+                "new": false
+              },
+              {
+                "id": 1106,
+                "appServiceManagementId": 1,
+                "appServiceManagementName": "Cardless ATM",
+                "uniqueIdentifier": "cardless_transfer",
+                "bankId": 97,
+                "bankName": "Copas",
+                "status": "Active",
+                "new": false
+              },
+              {
+                "id": 1367,
+                "appServiceManagementId": 34,
+                "appServiceManagementName": "ShowBalanceDetailsByMemberID",
+                "uniqueIdentifier": "findDetailsByMemberID",
+                "bankId": 97,
+                "bankName": "Copas",
+                "status": "Inactive",
+                "new": false
+              },
+              {
+                "id": 1108,
+                "appServiceManagementId": 3,
+                "appServiceManagementName": "Load Fund",
+                "uniqueIdentifier": "load_fund",
+                "bankId": 97,
+                "bankName": "Copas",
+                "status": "Active",
+                "new": false
+              },
+              {
+                "id": 1109,
+                "appServiceManagementId": 4,
+                "appServiceManagementName": "Load Wallet",
+                "uniqueIdentifier": "load_wallet",
+                "bankId": 97,
+                "bankName": "Copas",
+                "status": "Active",
+                "new": false
+              },
+              {
+                "id": 1110,
+                "appServiceManagementId": 5,
+                "appServiceManagementName": "Credit Card",
+                "uniqueIdentifier": "credit_card",
+                "bankId": 97,
+                "bankName": "Copas",
+                "status": "Inactive",
+                "new": false
+              },
+              {
+                "id": 1112,
+                "appServiceManagementId": 7,
+                "appServiceManagementName": "Loan",
+                "uniqueIdentifier": "loan_payment",
+                "bankId": 97,
+                "bankName": "Copas",
+                "status": "Active",
+                "new": false
+              },
+              {
+                "id": 1115,
+                "appServiceManagementId": 10,
+                "appServiceManagementName": "Union Pay",
+                "uniqueIdentifier": "unionpay",
+                "bankId": 97,
+                "bankName": "Copas",
+                "status": "Active",
+                "new": false
+              },
+              {
+                "id": 1107,
+                "appServiceManagementId": 2,
+                "appServiceManagementName": "Bank Transfer",
+                "uniqueIdentifier": "bank_transfer",
+                "bankId": 97,
+                "bankName": "Copas",
+                "status": "Inactive",
+                "new": false
+              },
+              {
+                "id": 1113,
+                "appServiceManagementId": 8,
+                "appServiceManagementName": "Statement",
+                "uniqueIdentifier": "statement",
+                "bankId": 97,
+                "bankName": "Copas",
+                "status": "Active",
+                "new": false
+              },
+              {
+                "id": 1116,
+                "appServiceManagementId": 11,
+                "appServiceManagementName": "Fonepay",
+                "uniqueIdentifier": "fonepay",
+                "bankId": 97,
+                "bankName": "Copas",
+                "status": "Active",
+                "new": false
+              },
+              {
+                "id": 1117,
+                "appServiceManagementId": 12,
+                "appServiceManagementName": "Cellpay",
+                "uniqueIdentifier": "cellpay",
+                "bankId": 97,
+                "bankName": "Copas",
+                "status": "Active",
+                "new": false
+              },
+              {
+                "id": 1118,
+                "appServiceManagementId": 13,
+                "appServiceManagementName": "Remittance",
+                "uniqueIdentifier": "remittance",
+                "bankId": 97,
+                "bankName": "Copas",
+                "status": "Active",
+                "new": false
+              },
+              {
+                "id": 1111,
+                "appServiceManagementId": 6,
+                "appServiceManagementName": "QR",
+                "uniqueIdentifier": "qr_payment",
+                "bankId": 97,
+                "bankName": "Copas",
+                "status": "Active",
+                "new": false
+              },
+              {
+                "id": 1119,
+                "appServiceManagementId": 14,
+                "appServiceManagementName": "transactionOtp",
+                "uniqueIdentifier": "transaction_otp",
+                "bankId": 97,
+                "bankName": "Copas",
+                "status": "Active",
+                "new": false
+              },
+              {
+                "id": 1120,
+                "appServiceManagementId": 17,
+                "appServiceManagementName": "Downloads",
+                "uniqueIdentifier": "downloaded_pdf",
+                "bankId": 97,
+                "bankName": "Copas",
+                "status": "Active",
+                "new": false
+              },
+              {
+                "id": 1121,
+                "appServiceManagementId": 18,
+                "appServiceManagementName": "Change mPin",
+                "uniqueIdentifier": "change_mpin",
+                "bankId": 97,
+                "bankName": "Copas",
+                "status": "Active",
+                "new": false
+              },
+              {
+                "id": 1122,
+                "appServiceManagementId": 19,
+                "appServiceManagementName": "Suggestion Box",
+                "uniqueIdentifier": "suggestion_box",
+                "bankId": 97,
+                "bankName": "Copas",
+                "status": "Active",
+                "new": false
+              },
+              {
+                "id": 1123,
+                "appServiceManagementId": 20,
+                "appServiceManagementName": "test",
+                "uniqueIdentifier": "bal",
+                "bankId": 97,
+                "bankName": "Copas",
+                "status": "Active",
+                "new": false
+              },
+              {
+                "id": 1124,
+                "appServiceManagementId": 21,
+                "appServiceManagementName": "Fund Transfer",
+                "uniqueIdentifier": "fund_transfer_dashboard",
+                "bankId": 97,
+                "bankName": "Copas",
+                "status": "Active",
+                "new": false
+              },
+              {
+                "id": 1125,
+                "appServiceManagementId": 22,
+                "appServiceManagementName": "Remit Request",
+                "uniqueIdentifier": "request_remit",
+                "bankId": 97,
+                "bankName": "Copas",
+                "status": "Active",
+                "new": false
+              },
+              {
+                "id": 1126,
+                "appServiceManagementId": 23,
+                "appServiceManagementName": "Market(AIMS Shop)",
+                "uniqueIdentifier": "aims_shop",
+                "bankId": 97,
+                "bankName": "Copas",
+                "status": "Active",
+                "new": false
+              },
+              {
+                "id": 1127,
+                "appServiceManagementId": 24,
+                "appServiceManagementName": "ISO Alert",
+                "uniqueIdentifier": "isoAlert",
+                "bankId": 97,
+                "bankName": "Copas",
+                "status": "Active",
+                "new": false
+              },
+              {
+                "id": 1128,
+                "appServiceManagementId": 25,
+                "appServiceManagementName": "Cooperative Transfer",
+                "uniqueIdentifier": "coop_transfer",
+                "bankId": 97,
+                "bankName": "Copas",
+                "status": "Active",
+                "new": false
+              },
+              {
+                "id": 1129,
+                "appServiceManagementId": 28,
+                "appServiceManagementName": "Internet Banking",
+                "uniqueIdentifier": "ibanking",
+                "bankId": 97,
+                "bankName": "Copas",
+                "status": "Active",
+                "new": false
+              },
+              {
+                "id": 1130,
+                "appServiceManagementId": 29,
+                "appServiceManagementName": "Fund Transfer OTP",
+                "uniqueIdentifier": "fund_transfer_otp",
+                "bankId": 97,
+                "bankName": "Copas",
+                "status": "Active",
+                "new": false
+              },
+              {
+                "id": 1131,
+                "appServiceManagementId": 30,
+                "appServiceManagementName": "Remittance OTP",
+                "uniqueIdentifier": "remittance_otp",
+                "bankId": 97,
+                "bankName": "Copas",
+                "status": "Active",
+                "new": false
+              },
+              {
+                "id": 1132,
+                "appServiceManagementId": 31,
+                "appServiceManagementName": "Loan Payment",
+                "uniqueIdentifier": "loan_amount_payment",
+                "bankId": 97,
+                "bankName": "Copas",
+                "status": "Active",
+                "new": false
+              },
+              {
+                "id": 1133,
+                "appServiceManagementId": 32,
+                "appServiceManagementName": "NQR",
+                "uniqueIdentifier": "nqr",
+                "bankId": 97,
+                "bankName": "Copas",
+                "status": "Active",
+                "new": false
+              },
+              {
+                "id": 1134,
+                "appServiceManagementId": 33,
+                "appServiceManagementName": "Load from connectIPS",
+                "uniqueIdentifier": "load_from_connectIps",
+                "bankId": 97,
+                "bankName": "Copas",
+                "status": "Active",
+                "new": false
+              },
+              {
+                "id": 1404,
+                "appServiceManagementId": 35,
+                "appServiceManagementName": "Bluebook Renew",
+                "uniqueIdentifier": "bluebook_renewal",
+                "bankId": 97,
+                "bankName": "Copas",
+                "status": "Active",
+                "new": false
+              },
+              {
+                "id": 1503,
+                "appServiceManagementId": 36,
+                "appServiceManagementName": "qr_auto_settlement",
+                "uniqueIdentifier": "qr_auto_settlement",
+                "bankId": 97,
+                "bankName": "Copas",
+                "status": "Active",
+                "new": false
+              },
+              {
+                "id": 1542,
+                "appServiceManagementId": 37,
+                "appServiceManagementName": "member_id_add_customer_donot_allow_edit",
+                "uniqueIdentifier": "member_id_add_customer_donot_allow_edit",
+                "bankId": 97,
+                "bankName": "Copas",
+                "status": "Active",
+                "new": false
+              },
+              {
+                "id": 1581,
+                "appServiceManagementId": 38,
+                "appServiceManagementName": "edit_customer_memberid_search",
+                "uniqueIdentifier": "edit_customer_memberid_search",
+                "bankId": 97,
+                "bankName": "Copas",
+                "status": "Active",
+                "new": false
+              },
+              {
+                "id": 1620,
+                "appServiceManagementId": 39,
+                "appServiceManagementName": "Kalimati Rent Payment",
+                "uniqueIdentifier": "kalimati_rent_payment",
+                "bankId": 97,
+                "bankName": "Copas",
+                "status": "Active",
+                "new": false
+              },
+              {
+                "id": 1694,
+                "appServiceManagementId": 40,
+                "appServiceManagementName": "EnableSmsbankWise",
+                "uniqueIdentifier": "EnableSmsbankWise",
+                "bankId": 97,
+                "bankName": "Copas",
+                "status": "Inactive",
+                "new": false
+              },
+              {
+                "id": 1734,
+                "appServiceManagementId": 41,
+                "appServiceManagementName": "RegCustomerToSctQr",
+                "uniqueIdentifier": "RegCustomerToSctQr",
+                "bankId": 97,
+                "bankName": "Copas",
+                "status": "Inactive",
+                "new": false
+              },
+              {
+                "id": 1774,
+                "appServiceManagementId": 43,
+                "appServiceManagementName": "editMobileNumberAllowed",
+                "uniqueIdentifier": "editMobileNumberAllowed",
+                "bankId": 97,
+                "bankName": "Copas",
+                "status": "Inactive",
+                "new": false
+              },
+              {
+                "id": 1814,
+                "appServiceManagementId": 44,
+                "appServiceManagementName": "NewDeviceActivation",
+                "uniqueIdentifier": "NewDeviceActivation",
+                "bankId": 97,
+                "bankName": "Copas",
+                "status": "Active",
+                "new": false
+              },
+              {
+                "id": 1854,
+                "appServiceManagementId": 45,
+                "appServiceManagementName": "Mobile Topup",
+                "uniqueIdentifier": "mobileTopup",
+                "bankId": 97,
+                "bankName": "Copas",
+                "status": "Inactive",
+                "new": false
+              },
+              {
+                "id": 1894,
+                "appServiceManagementId": 47,
+                "appServiceManagementName": "Mobile",
+                "uniqueIdentifier": "mobileTopp",
+                "bankId": 97,
+                "bankName": "Copas",
+                "status": "Inactive",
+                "new": false
+              }
+            ]
+          }

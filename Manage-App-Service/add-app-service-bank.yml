@@ -1,0 +1,78 @@
+info:
+  name: add-app-service-bank
+  type: http
+  seq: 10
+
+http:
+  method: POST
+  url: http://localhost:8080/rest/appServiceManagement/appServices/bank
+  body:
+    type: json
+    data: "// {\"appServiceManagementId\": 47, \"bankId\": 107, \"status\": \"Active\"}\r
+
+      \r
+
+      {\"id\": 1887, \"status\": \"Active\"}"
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: false
+
+examples:
+  - name: success
+    request:
+      url: http://localhost:8080/rest/appServiceManagement/appServices/bank
+      method: POST
+      body:
+        type: json
+        data: "// {\r
+
+          //     \"appServiceManagementId\":47,\r
+
+          //     \"bankId\":1,\r
+
+          //     \"status\":\"Active\"\r
+
+          // }\r
+
+          \r
+
+          {\"id\": 1865, \"status\": \"Active\"}"
+    response:
+      status: 200
+      statusText: OK
+      headers:
+        - name: Access-Control-Allow-Origin
+          value: "*"
+        - name: Access-Control-Allow-Methods
+          value: GET, POST, PUT, DELETE, OPTIONS
+        - name: Access-Control-Allow-Headers
+          value: Content-Type, Authorization, X-Passkey-Token
+        - name: Access-Control-Allow-Credentials
+          value: "true"
+        - name: Access-Control-Max-Age
+          value: "3600"
+        - name: Allow
+          value: GET, HEAD, POST, PUT, DELETE, OPTIONS, PATCH
+        - name: X-Frame-Options
+          value: SAMEORIGIN
+        - name: Content-Type
+          value: application/json;charset=UTF-8
+        - name: Transfer-Encoding
+          value: chunked
+        - name: Date
+          value: Wed, 02 Dec 2026 10:23:26 GMT
+      body:
+        type: json
+        data: |-
+          {
+            "status": "Success",
+            "code": "M0000",
+            "message": "Updated Successfully.",
+            "details": null,
+            "detail": null
+          }

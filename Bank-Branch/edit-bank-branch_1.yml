@@ -1,0 +1,379 @@
+info:
+  name: edit-bank-branch_1
+  type: http
+  seq: 3
+
+http:
+  method: POST
+  url: http://localhost:8080/rest/bank/branch/edit
+  body:
+    type: json
+    data: "// {\r
+
+      //   \"id\": 35,\r
+
+      //   \"name\": \"vinak ktm branchhhhh\",\r
+
+      //   \"address\": \"kathmandu\",\r
+
+      //   \"branchCode\": \"002\",\r
+
+      //   \"bank\": \"Copas\",\r
+
+      //   \"city\": \"1\",\r
+
+      //   \"checker\": true,\r
+
+      //   \"maker\": false,\r
+
+      //   \"state\": \"Province No. 3\",\r
+
+      //   \"bankId\": 97,\r
+
+      //   \"bankCode\": \"101\",\r
+
+      //   \"cbsBranchCode\": \"090\",\r
+
+      //   \"email\": \"vinak12@gmail.com\",\r
+
+      //   \"branchId\": \"090\",\r
+
+      //   \"latitude\": \"\",\r
+
+      //   \"longitude\": \"\",\r
+
+      //   \"info\": \"info\",\r
+
+      //   \"nchl\": \"002\",\r
+
+      //   \"fax\": \"fax\",\r
+
+      //   \"telephoneNumber\": \"1234567890\",\r
+
+      //   \"branchManager\": \"hellp\"\r
+
+      // }\r
+
+      \r
+
+      {\r
+
+      \  \"id\": 1,\r
+
+      \  \"name\": \"iSmart HeadOfficeeeeee\",\r
+
+      \  \"address\": \"Damak\",\r
+
+      \  \"branchCode\": \"001\",\r
+
+      \  \"bank\": \"iSmart COOP, Damak, SWIFT: ISMART, CP: Channakya1\",\r
+
+      \  \"city\": 1,\r
+
+      \  \"checker\": true,\r
+
+      \  \"maker\": true,\r
+
+      \  \"state\": \"Province No. 3\",\r
+
+      \  \"bankId\": 2,\r
+
+      \  \"bankCode\": \"ISMART\",\r
+
+      \  \"cbsBranchCode\": \"001\",\r
+
+      \  \"email\": \"bishnumaharjanb3u@gmail.com\",\r
+
+      \  \"branchId\": \"Kankai HQ\",\r
+
+      \  \"latitude\": \"27.69271003\",\r
+
+      \  \"longitude\": \"85.3283658\",\r
+
+      \  \"info\": \"iiii\",\r
+
+      \  \"nchl\": \"1\",\r
+
+      \  \"fax\": \"9999\",\r
+
+      \  \"telephoneNumber\": \"9843731828\",\r
+
+      \  \"branchManager\": \"Umesh Giri\"\r
+
+      }"
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: false
+
+examples:
+  - name: other-branches
+    request:
+      url: http://localhost:8080/rest/bank/branch/edit
+      method: POST
+      body:
+        type: json
+        data: "// {\r
+
+          //   \"id\": 35,\r
+
+          //   \"name\": \"vinak ktm branchhhhh\",\r
+
+          //   \"address\": \"kathmandu\",\r
+
+          //   \"branchCode\": \"002\",\r
+
+          //   \"bank\": \"Copas\",\r
+
+          //   \"city\": \"1\",\r
+
+          //   \"checker\": true,\r
+
+          //   \"maker\": false,\r
+
+          //   \"state\": \"Province No. 3\",\r
+
+          //   \"bankId\": 97,\r
+
+          //   \"bankCode\": \"101\",\r
+
+          //   \"cbsBranchCode\": \"090\",\r
+
+          //   \"email\": \"vinak12@gmail.com\",\r
+
+          //   \"branchId\": \"090\",\r
+
+          //   \"latitude\": \"\",\r
+
+          //   \"longitude\": \"\",\r
+
+          //   \"info\": \"info\",\r
+
+          //   \"nchl\": \"002\",\r
+
+          //   \"fax\": \"fax\",\r
+
+          //   \"telephoneNumber\": \"1234567890\",\r
+
+          //   \"branchManager\": \"hellp\"\r
+
+          // }\r
+
+          \r
+
+          {\r
+
+          \  \"id\": 1,\r
+
+          \  \"name\": \"iSmart HeadOfficeeeeee\",\r
+
+          \  \"address\": \"Damakk\",\r
+
+          \  \"branchCode\": \"001\",\r
+
+          \  \"bank\": \"iSmart COOP, Damak, SWIFT: ISMART, CP: Channakya1\",\r
+
+          \  \"city\": 1,\r
+
+          \  \"checker\": true,\r
+
+          \  \"maker\": true,\r
+
+          \  \"state\": \"Province No. 3\",\r
+
+          \  \"bankId\": 2,\r
+
+          \  \"bankCode\": \"ISMART\",\r
+
+          \  \"cbsBranchCode\": \"001\",\r
+
+          \  \"email\": \"bishnumaharjanb3u@gmail.com\",\r
+
+          \  \"branchId\": \"Kankai HQ\",\r
+
+          \  \"latitude\": \"27.69271003\",\r
+
+          \  \"longitude\": \"85.3283658\",\r
+
+          \  \"info\": \"iiii\",\r
+
+          \  \"nchl\": \"1\",\r
+
+          \  \"fax\": \"9999\",\r
+
+          \  \"telephoneNumber\": \"9843731828\",\r
+
+          \  \"branchManager\": \"Umesh Giri\"\r
+
+          }"
+    response:
+      status: 200
+      statusText: OK
+      headers:
+        - name: Access-Control-Allow-Origin
+          value: "*"
+        - name: Access-Control-Allow-Methods
+          value: GET, POST, PUT, DELETE, OPTIONS
+        - name: Access-Control-Allow-Headers
+          value: Content-Type, Authorization, X-Passkey-Token
+        - name: Access-Control-Allow-Credentials
+          value: "true"
+        - name: Access-Control-Max-Age
+          value: "3600"
+        - name: Allow
+          value: GET, HEAD, POST, PUT, DELETE, OPTIONS, PATCH
+        - name: X-Frame-Options
+          value: SAMEORIGIN
+        - name: Content-Type
+          value: application/json;charset=UTF-8
+        - name: Transfer-Encoding
+          value: chunked
+        - name: Date
+          value: Mon, 07 Dec 2026 05:21:25 GMT
+      body:
+        type: json
+        data: |-
+          {
+            "status": "Failure",
+            "code": "M0001",
+            "message": "You are not allowed to edit this branch.",
+            "details": null,
+            "detail": null
+          }
+  - name: current-brank's branch
+    request:
+      url: http://localhost:8080/rest/bank/branch/edit
+      method: POST
+      body:
+        type: json
+        data: "{\r
+
+          \  \"id\": 35,\r
+
+          \  \"name\": \"vinak ktm branchhhhhe\",\r
+
+          \  \"address\": \"kathmandu\",\r
+
+          \  \"branchCode\": \"002\",\r
+
+          \  \"bank\": \"Copas\",\r
+
+          \  \"city\": \"1\",\r
+
+          \  \"checker\": true,\r
+
+          \  \"maker\": false,\r
+
+          \  \"state\": \"Province No. 3\",\r
+
+          \  \"bankId\": 97,\r
+
+          \  \"bankCode\": \"101\",\r
+
+          \  \"cbsBranchCode\": \"090\",\r
+
+          \  \"email\": \"vinak12@gmail.com\",\r
+
+          \  \"branchId\": \"090\",\r
+
+          \  \"latitude\": \"\",\r
+
+          \  \"longitude\": \"\",\r
+
+          \  \"info\": \"info\",\r
+
+          \  \"nchl\": \"002\",\r
+
+          \  \"fax\": \"fax\",\r
+
+          \  \"telephoneNumber\": \"1234567890\",\r
+
+          \  \"branchManager\": \"hellp\"\r
+
+          }\r
+
+          \r
+
+          // {\r
+
+          //   \"id\": 1,\r
+
+          //   \"name\": \"iSmart HeadOfficeeeeee\",\r
+
+          //   \"address\": \"Damakk\",\r
+
+          //   \"branchCode\": \"001\",\r
+
+          //   \"bank\": \"iSmart COOP, Damak, SWIFT: ISMART, CP: Channakya1\",\r
+
+          //   \"city\": 1,\r
+
+          //   \"checker\": true,\r
+
+          //   \"maker\": true,\r
+
+          //   \"state\": \"Province No. 3\",\r
+
+          //   \"bankId\": 2,\r
+
+          //   \"bankCode\": \"ISMART\",\r
+
+          //   \"cbsBranchCode\": \"001\",\r
+
+          //   \"email\": \"bishnumaharjanb3u@gmail.com\",\r
+
+          //   \"branchId\": \"Kankai HQ\",\r
+
+          //   \"latitude\": \"27.69271003\",\r
+
+          //   \"longitude\": \"85.3283658\",\r
+
+          //   \"info\": \"iiii\",\r
+
+          //   \"nchl\": \"1\",\r
+
+          //   \"fax\": \"9999\",\r
+
+          //   \"telephoneNumber\": \"9843731828\",\r
+
+          //   \"branchManager\": \"Umesh Giri\"\r
+
+          // }"
+    response:
+      status: 200
+      statusText: OK
+      headers:
+        - name: Access-Control-Allow-Origin
+          value: "*"
+        - name: Access-Control-Allow-Methods
+          value: GET, POST, PUT, DELETE, OPTIONS
+        - name: Access-Control-Allow-Headers
+          value: Content-Type, Authorization, X-Passkey-Token
+        - name: Access-Control-Allow-Credentials
+          value: "true"
+        - name: Access-Control-Max-Age
+          value: "3600"
+        - name: Allow
+          value: GET, HEAD, POST, PUT, DELETE, OPTIONS, PATCH
+        - name: X-Frame-Options
+          value: SAMEORIGIN
+        - name: Content-Type
+          value: application/json;charset=UTF-8
+        - name: Transfer-Encoding
+          value: chunked
+        - name: Date
+          value: Mon, 07 Dec 2026 05:22:17 GMT
+      body:
+        type: json
+        data: |-
+          {
+            "status": "Success",
+            "code": "M0000",
+            "message": "Bank branch updated successfully.",
+            "details": null,
+            "detail": null
+          }

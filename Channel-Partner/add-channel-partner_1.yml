@@ -1,0 +1,39 @@
+info:
+  name: add-channel-partner_1
+  type: http
+  seq: 5
+
+http:
+  method: POST
+  url: http://localhost:8080/rest/channelPartner/add
+  body:
+    type: json
+    data: "{\r
+
+      \  \"name\": \"Test Channel Partner\",\r
+
+      \  \"owner\": \"Test Owner\",\r
+
+      \  \"address\": \"Kathmandu\",\r
+
+      \  \"state\": \"Province No. 3\",\r
+
+      \  \"city\": \"1\",\r
+
+      \  \"uniqueCode\": \"NEWCP_TEST_001\",\r
+
+      \  \"passCode\": \"TestPass123\",\r
+
+      \  \"repassCode\": \"TestPass123\",\r
+
+      \  \"packagerType\": \"Custom\"\r
+
+      }\r\n"
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: false

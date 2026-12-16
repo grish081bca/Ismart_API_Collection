@@ -1,0 +1,177 @@
+info:
+  name: edit-bank-branch
+  type: http
+  seq: 2
+
+http:
+  method: GET
+  url: http://localhost:8080/rest/bank/branch/edit?branchId=6
+  params:
+    - name: branchId
+      value: "6"
+      type: query
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: false
+
+examples:
+  - name: current-bank's-branch
+    request:
+      url: http://localhost:8080/rest/bank/branch/edit?branchId=36
+      method: GET
+      params:
+        - name: branchId
+          value: "36"
+          type: query
+    response:
+      status: 200
+      statusText: OK
+      headers:
+        - name: Access-Control-Allow-Origin
+          value: "*"
+        - name: Access-Control-Allow-Methods
+          value: GET, POST, PUT, DELETE, OPTIONS
+        - name: Access-Control-Allow-Headers
+          value: Content-Type, Authorization, X-Passkey-Token
+        - name: Access-Control-Allow-Credentials
+          value: "true"
+        - name: Access-Control-Max-Age
+          value: "3600"
+        - name: Allow
+          value: GET, HEAD, POST, PUT, DELETE, OPTIONS, PATCH
+        - name: X-Frame-Options
+          value: SAMEORIGIN
+        - name: Content-Type
+          value: application/json;charset=UTF-8
+        - name: Transfer-Encoding
+          value: chunked
+        - name: Date
+          value: Mon, 07 Dec 2026 05:02:18 GMT
+      body:
+        type: json
+        data: |-
+          {
+            "status": "Success",
+            "code": "M0000",
+            "message": "Bank branch details fetched successfully",
+            "details": null,
+            "detail": {
+              "branch": {
+                "id": 36,
+                "name": "New Kathmandu Branch",
+                "address": "Kathmandu",
+                "branchCode": "003",
+                "bank": "Copas",
+                "city": "Kathmandu",
+                "checker": true,
+                "maker": false,
+                "state": "Province No. 3",
+                "bankId": 97,
+                "bankCode": "101",
+                "cbsBranchCode": "091",
+                "email": "branch@example.com",
+                "branchId": "091",
+                "latitude": "",
+                "longitude": "",
+                "info": "info",
+                "nchl": "003",
+                "fax": "fax",
+                "telephoneNumber": "1234567890",
+                "branchManager": "Branch Manager",
+                "createdDate": "2026-12-04 14:00:30.0"
+              },
+              "stateList": [
+                {
+                  "id": 1,
+                  "name": "Province No. 3",
+                  "country": null,
+                  "status": "Active"
+                },
+                {
+                  "id": 2,
+                  "name": "Gandaki",
+                  "country": null,
+                  "status": "Active"
+                },
+                {
+                  "id": 3,
+                  "name": "FarWest",
+                  "country": null,
+                  "status": "Active"
+                }
+              ],
+              "cityList": [
+                {
+                  "name": "Kathmandu",
+                  "id": 1,
+                  "state": "Province No. 3",
+                  "status": "Active"
+                },
+                {
+                  "name": "Baneshwor",
+                  "id": 2,
+                  "state": "Province No. 3",
+                  "status": "Active"
+                },
+                {
+                  "name": "Lazimpat",
+                  "id": 3,
+                  "state": "Province No. 3",
+                  "status": "Active"
+                },
+                {
+                  "name": "test",
+                  "id": 5,
+                  "state": "Province No. 3",
+                  "status": "Active"
+                }
+              ]
+            }
+          }
+  - name: other-branches
+    request:
+      url: http://localhost:8080/rest/bank/branch/edit?branchId=1
+      method: GET
+      params:
+        - name: branchId
+          value: "1"
+          type: query
+    response:
+      status: 200
+      statusText: OK
+      headers:
+        - name: Access-Control-Allow-Origin
+          value: "*"
+        - name: Access-Control-Allow-Methods
+          value: GET, POST, PUT, DELETE, OPTIONS
+        - name: Access-Control-Allow-Headers
+          value: Content-Type, Authorization, X-Passkey-Token
+        - name: Access-Control-Allow-Credentials
+          value: "true"
+        - name: Access-Control-Max-Age
+          value: "3600"
+        - name: Allow
+          value: GET, HEAD, POST, PUT, DELETE, OPTIONS, PATCH
+        - name: X-Frame-Options
+          value: SAMEORIGIN
+        - name: Content-Type
+          value: application/json;charset=UTF-8
+        - name: Transfer-Encoding
+          value: chunked
+        - name: Date
+          value: Mon, 07 Dec 2026 05:03:13 GMT
+      body:
+        type: json
+        data: |-
+          {
+            "status": "Failure",
+            "code": "M0001",
+            "message": "You are not allowed to edit this branch",
+            "details": null,
+            "detail": null
+          }

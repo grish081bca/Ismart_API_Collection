@@ -1,0 +1,19 @@
+info:
+  name: delete-merchant
+  type: http
+  seq: 5
+
+http:
+  method: POST
+  url: http://localhost:8080/rest/merchant/delete/
+  body:
+    type: json
+    data: "{\r\n    \"merchantId\":1\r\n}"
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: false

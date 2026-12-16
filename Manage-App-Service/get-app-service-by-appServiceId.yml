@@ -1,0 +1,497 @@
+info:
+  name: get-app-service-by-appServiceId
+  type: http
+  seq: 6
+
+http:
+  method: GET
+  url: http://
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: false
+
+examples:
+  - name: valid-id
+    request:
+      url: http://localhost:8080/rest/appServiceManagement/appServices/bank/all/12
+      method: GET
+    response:
+      status: 200
+      statusText: OK
+      headers:
+        - name: Access-Control-Allow-Origin
+          value: "*"
+        - name: Access-Control-Allow-Methods
+          value: GET, POST, PUT, DELETE, OPTIONS
+        - name: Access-Control-Allow-Headers
+          value: Content-Type, Authorization, X-Passkey-Token
+        - name: Access-Control-Allow-Credentials
+          value: "true"
+        - name: Access-Control-Max-Age
+          value: "3600"
+        - name: Allow
+          value: GET, HEAD, POST, PUT, DELETE, OPTIONS, PATCH
+        - name: X-Frame-Options
+          value: SAMEORIGIN
+        - name: Content-Type
+          value: application/json;charset=UTF-8
+        - name: Transfer-Encoding
+          value: chunked
+        - name: Date
+          value: Wed, 02 Dec 2026 09:06:48 GMT
+      body:
+        type: json
+        data: |-
+          {
+            "status": "Success",
+            "code": "M0000",
+            "message": "App Service bank mappings fetched successfully",
+            "details": null,
+            "detail": [
+              {
+                "id": 408,
+                "appServiceManagementId": 12,
+                "appServiceManagementName": "Cellpay",
+                "uniqueIdentifier": "cellpay",
+                "bankId": 1,
+                "bankName": "Navajeevan Coop",
+                "status": "Active",
+                "new": false
+              },
+              {
+                "id": 409,
+                "appServiceManagementId": 12,
+                "appServiceManagementName": "Cellpay",
+                "uniqueIdentifier": "cellpay",
+                "bankId": 2,
+                "bankName": "iSmart COOP, Damak, SWIFT: ISMART, CP: Channakya1",
+                "status": "Active",
+                "new": false
+              },
+              {
+                "id": 410,
+                "appServiceManagementId": 12,
+                "appServiceManagementName": "Cellpay",
+                "uniqueIdentifier": "cellpay",
+                "bankId": 3,
+                "bankName": "ICFC Finance Limited",
+                "status": "Active",
+                "new": false
+              },
+              {
+                "id": 411,
+                "appServiceManagementId": 12,
+                "appServiceManagementName": "Cellpay",
+                "uniqueIdentifier": "cellpay",
+                "bankId": 4,
+                "bankName": "Kisan Bahuudeshiya Sahakari Sanstha Ltd.",
+                "status": "Active",
+                "new": false
+              },
+              {
+                "id": 412,
+                "appServiceManagementId": 12,
+                "appServiceManagementName": "Cellpay",
+                "uniqueIdentifier": "cellpay",
+                "bankId": 5,
+                "bankName": "Aabhash Saving & Credit Co-operative Society Ltd.",
+                "status": "Active",
+                "new": false
+              },
+              {
+                "id": 413,
+                "appServiceManagementId": 12,
+                "appServiceManagementName": "Cellpay",
+                "uniqueIdentifier": "cellpay",
+                "bankId": 6,
+                "bankName": "TEST 2",
+                "status": "Active",
+                "new": false
+              },
+              {
+                "id": 414,
+                "appServiceManagementId": 12,
+                "appServiceManagementName": "Cellpay",
+                "uniqueIdentifier": "cellpay",
+                "bankId": 7,
+                "bankName": "Hillbird Saving & credit Cooperative Ltd.",
+                "status": "Active",
+                "new": false
+              },
+              {
+                "id": 415,
+                "appServiceManagementId": 12,
+                "appServiceManagementName": "Cellpay",
+                "uniqueIdentifier": "cellpay",
+                "bankId": 8,
+                "bankName": "Kalyankari Saving & Credit Cooperative Ltd.",
+                "status": "Active",
+                "new": false
+              },
+              {
+                "id": 416,
+                "appServiceManagementId": 12,
+                "appServiceManagementName": "Cellpay",
+                "uniqueIdentifier": "cellpay",
+                "bankId": 9,
+                "bankName": "Test Bank",
+                "status": "Active",
+                "new": false
+              },
+              {
+                "id": 417,
+                "appServiceManagementId": 12,
+                "appServiceManagementName": "Cellpay",
+                "uniqueIdentifier": "cellpay",
+                "bankId": 10,
+                "bankName": "Panas Saving And Credit Cooperative Ltd",
+                "status": "Active",
+                "new": false
+              },
+              {
+                "id": 418,
+                "appServiceManagementId": 12,
+                "appServiceManagementName": "Cellpay",
+                "uniqueIdentifier": "cellpay",
+                "bankId": 11,
+                "bankName": "test",
+                "status": "Active",
+                "new": false
+              },
+              {
+                "id": 419,
+                "appServiceManagementId": 12,
+                "appServiceManagementName": "Cellpay",
+                "uniqueIdentifier": "cellpay",
+                "bankId": 12,
+                "bankName": "Progressive",
+                "status": "Active",
+                "new": false
+              },
+              {
+                "id": 420,
+                "appServiceManagementId": 12,
+                "appServiceManagementName": "Cellpay",
+                "uniqueIdentifier": "cellpay",
+                "bankId": 13,
+                "bankName": "GR3P Saving and Credit Cooperative Ltd.",
+                "status": "Active",
+                "new": false
+              },
+              {
+                "id": 445,
+                "appServiceManagementId": 12,
+                "appServiceManagementName": "Cellpay",
+                "uniqueIdentifier": "cellpay",
+                "bankId": 81,
+                "bankName": "Umesh Giri",
+                "status": "Active",
+                "new": false
+              },
+              {
+                "id": 542,
+                "appServiceManagementId": 12,
+                "appServiceManagementName": "Cellpay",
+                "uniqueIdentifier": "cellpay",
+                "bankId": 82,
+                "bankName": "NCBL",
+                "status": "Active",
+                "new": false
+              },
+              {
+                "id": 591,
+                "appServiceManagementId": 12,
+                "appServiceManagementName": "Cellpay",
+                "uniqueIdentifier": "cellpay",
+                "bankId": 83,
+                "bankName": "PREMIUM UAT",
+                "status": "Active",
+                "new": false
+              },
+              {
+                "id": 644,
+                "appServiceManagementId": 12,
+                "appServiceManagementName": "Cellpay",
+                "uniqueIdentifier": "cellpay",
+                "bankId": 84,
+                "bankName": "loanSoft",
+                "status": "Active",
+                "new": false
+              },
+              {
+                "id": 735,
+                "appServiceManagementId": 12,
+                "appServiceManagementName": "Cellpay",
+                "uniqueIdentifier": "cellpay",
+                "bankId": 85,
+                "bankName": "testBank1234",
+                "status": "Active",
+                "new": false
+              },
+              {
+                "id": 780,
+                "appServiceManagementId": 12,
+                "appServiceManagementName": "Cellpay",
+                "uniqueIdentifier": "cellpay",
+                "bankId": 86,
+                "bankName": "simrik saving & credit cooperative ltd",
+                "status": "Active",
+                "new": false
+              },
+              {
+                "id": 808,
+                "appServiceManagementId": 12,
+                "appServiceManagementName": "Cellpay",
+                "uniqueIdentifier": "cellpay",
+                "bankId": 87,
+                "bankName": "Anjali Saving and Credit cooperative ",
+                "status": "Active",
+                "new": false
+              },
+              {
+                "id": 836,
+                "appServiceManagementId": 12,
+                "appServiceManagementName": "Cellpay",
+                "uniqueIdentifier": "cellpay",
+                "bankId": 88,
+                "bankName": "Unnati Sahakarya Laghubitta Bittiya Sanstha Limited",
+                "status": "Active",
+                "new": false
+              },
+              {
+                "id": 885,
+                "appServiceManagementId": 12,
+                "appServiceManagementName": "Cellpay",
+                "uniqueIdentifier": "cellpay",
+                "bankId": 89,
+                "bankName": "PREM007",
+                "status": "Active",
+                "new": false
+              },
+              {
+                "id": 914,
+                "appServiceManagementId": 12,
+                "appServiceManagementName": "Cellpay",
+                "uniqueIdentifier": "cellpay",
+                "bankId": 90,
+                "bankName": "Synergy saving and credit cooperative",
+                "status": "Active",
+                "new": false
+              },
+              {
+                "id": 943,
+                "appServiceManagementId": 12,
+                "appServiceManagementName": "Cellpay",
+                "uniqueIdentifier": "cellpay",
+                "bankId": 91,
+                "bankName": "FinnAct coops pvt ltd",
+                "status": "Active",
+                "new": false
+              },
+              {
+                "id": 972,
+                "appServiceManagementId": 12,
+                "appServiceManagementName": "Cellpay",
+                "uniqueIdentifier": "cellpay",
+                "bankId": 92,
+                "bankName": "GlobalTest",
+                "status": "Active",
+                "new": false
+              },
+              {
+                "id": 1001,
+                "appServiceManagementId": 12,
+                "appServiceManagementName": "Cellpay",
+                "uniqueIdentifier": "cellpay",
+                "bankId": 93,
+                "bankName": "nic asia ",
+                "status": "Active",
+                "new": false
+              },
+              {
+                "id": 1030,
+                "appServiceManagementId": 12,
+                "appServiceManagementName": "Cellpay",
+                "uniqueIdentifier": "cellpay",
+                "bankId": 94,
+                "bankName": "NICASIA",
+                "status": "Active",
+                "new": false
+              },
+              {
+                "id": 1059,
+                "appServiceManagementId": 12,
+                "appServiceManagementName": "Cellpay",
+                "uniqueIdentifier": "cellpay",
+                "bankId": 95,
+                "bankName": "Bachat Saving & Credit Co-operative Ltd",
+                "status": "Active",
+                "new": false
+              },
+              {
+                "id": 1088,
+                "appServiceManagementId": 12,
+                "appServiceManagementName": "Cellpay",
+                "uniqueIdentifier": "cellpay",
+                "bankId": 96,
+                "bankName": "AArati",
+                "status": "Active",
+                "new": false
+              },
+              {
+                "id": 1117,
+                "appServiceManagementId": 12,
+                "appServiceManagementName": "Cellpay",
+                "uniqueIdentifier": "cellpay",
+                "bankId": 97,
+                "bankName": "Copas",
+                "status": "Active",
+                "new": false
+              },
+              {
+                "id": 1146,
+                "appServiceManagementId": 12,
+                "appServiceManagementName": "Cellpay",
+                "uniqueIdentifier": "cellpay",
+                "bankId": 98,
+                "bankName": "COPAS Co-operative",
+                "status": "Active",
+                "new": false
+              },
+              {
+                "id": 1175,
+                "appServiceManagementId": 12,
+                "appServiceManagementName": "Cellpay",
+                "uniqueIdentifier": "cellpay",
+                "bankId": 99,
+                "bankName": "Oxpan",
+                "status": "Active",
+                "new": false
+              },
+              {
+                "id": 1204,
+                "appServiceManagementId": 12,
+                "appServiceManagementName": "Cellpay",
+                "uniqueIdentifier": "cellpay",
+                "bankId": 100,
+                "bankName": "Abc Saving & Credit Co-operative Ltd.",
+                "status": "Active",
+                "new": false
+              },
+              {
+                "id": 1233,
+                "appServiceManagementId": 12,
+                "appServiceManagementName": "Cellpay",
+                "uniqueIdentifier": "cellpay",
+                "bankId": 101,
+                "bankName": "Ranjan Saving & Credit Co-operative Ltd",
+                "status": "Active",
+                "new": false
+              },
+              {
+                "id": 1262,
+                "appServiceManagementId": 12,
+                "appServiceManagementName": "Cellpay",
+                "uniqueIdentifier": "cellpay",
+                "bankId": 102,
+                "bankName": "Ritej Saving & Credit Cooperative Ltd",
+                "status": "Active",
+                "new": false
+              },
+              {
+                "id": 1291,
+                "appServiceManagementId": 12,
+                "appServiceManagementName": "Cellpay",
+                "uniqueIdentifier": "cellpay",
+                "bankId": 103,
+                "bankName": "Shree Saving & Credit Cooperative Ltd.",
+                "status": "Active",
+                "new": false
+              },
+              {
+                "id": 1320,
+                "appServiceManagementId": 12,
+                "appServiceManagementName": "Cellpay",
+                "uniqueIdentifier": "cellpay",
+                "bankId": 104,
+                "bankName": "Easy Software Pvt. Ltd",
+                "status": "Active",
+                "new": false
+              },
+              {
+                "id": 1423,
+                "appServiceManagementId": 12,
+                "appServiceManagementName": "Cellpay",
+                "uniqueIdentifier": "cellpay",
+                "bankId": 105,
+                "bankName": "CBSMOCKAPI",
+                "status": "Active",
+                "new": false
+              },
+              {
+                "id": 1454,
+                "appServiceManagementId": 12,
+                "appServiceManagementName": "Cellpay",
+                "uniqueIdentifier": "cellpay",
+                "bankId": 106,
+                "bankName": "Progress Maharjanads",
+                "status": "Active",
+                "new": false
+              },
+              {
+                "id": 1641,
+                "appServiceManagementId": 12,
+                "appServiceManagementName": "Cellpay",
+                "uniqueIdentifier": "cellpay",
+                "bankId": 107,
+                "bankName": "thisisthetestbank",
+                "status": "Active",
+                "new": false
+              }
+            ]
+          }
+  - name: invalid-id
+    request:
+      url: http://localhost:8080/rest/appServiceManagement/appServices/bank/all/0
+      method: GET
+    response:
+      status: 200
+      statusText: OK
+      headers:
+        - name: Access-Control-Allow-Origin
+          value: "*"
+        - name: Access-Control-Allow-Methods
+          value: GET, POST, PUT, DELETE, OPTIONS
+        - name: Access-Control-Allow-Headers
+          value: Content-Type, Authorization, X-Passkey-Token
+        - name: Access-Control-Allow-Credentials
+          value: "true"
+        - name: Access-Control-Max-Age
+          value: "3600"
+        - name: Allow
+          value: GET, HEAD, POST, PUT, DELETE, OPTIONS, PATCH
+        - name: X-Frame-Options
+          value: SAMEORIGIN
+        - name: Content-Type
+          value: application/json;charset=UTF-8
+        - name: Transfer-Encoding
+          value: chunked
+        - name: Date
+          value: Wed, 02 Dec 2026 09:07:09 GMT
+        - name: Connection
+          value: close
+      body:
+        type: json
+        data: |-
+          {
+            "status": "Bad Request",
+            "code": "M0004",
+            "message": "App service id is not valid",
+            "details": null,
+            "detail": null
+          }

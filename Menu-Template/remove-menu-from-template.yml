@@ -1,0 +1,70 @@
+info:
+  name: remove-menu-from-template
+  type: http
+  seq: 8
+
+http:
+  method: GET
+  url: http://localhost:8080/rest/menuTemplate/templatemenu/remove?menu_id=93&template_id=10
+  params:
+    - name: menu_id
+      value: "93"
+      type: query
+    - name: template_id
+      value: "10"
+      type: query
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: false
+
+examples:
+  - name: success
+    request:
+      url: http://localhost:8080/rest/menuTemplate/templatemenu/remove?menu_id=93&template_id=10
+      method: GET
+      params:
+        - name: menu_id
+          value: "93"
+          type: query
+        - name: template_id
+          value: "10"
+          type: query
+    response:
+      status: 200
+      statusText: OK
+      headers:
+        - name: Access-Control-Allow-Origin
+          value: "*"
+        - name: Access-Control-Allow-Methods
+          value: GET, POST, PUT, DELETE, OPTIONS
+        - name: Access-Control-Allow-Headers
+          value: Content-Type, Authorization, X-Passkey-Token
+        - name: Access-Control-Allow-Credentials
+          value: "true"
+        - name: Access-Control-Max-Age
+          value: "3600"
+        - name: Allow
+          value: GET, HEAD, POST, PUT, DELETE, OPTIONS, PATCH
+        - name: X-Frame-Options
+          value: SAMEORIGIN
+        - name: Content-Type
+          value: application/json;charset=UTF-8
+        - name: Transfer-Encoding
+          value: chunked
+        - name: Date
+          value: Tue, 08 Dec 2026 09:51:14 GMT
+      body:
+        type: json
+        data: |-
+          {
+            "status": "Success",
+            "code": "M0000",
+            "message": "Menu removed successfully",
+            "details": null,
+            "detail": null
+          }

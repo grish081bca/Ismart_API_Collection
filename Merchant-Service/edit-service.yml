@@ -1,0 +1,57 @@
+info:
+  name: edit-service
+  type: http
+  seq: 9
+
+http:
+  method: POST
+  url: http://localhost:8080/rest/merchant/service/edit
+  body:
+    type: json
+    data: "   {\r
+
+      \     \"id\": 180,\r
+
+      \     \"service\": \"Khalti Bill Payment\",\r
+
+      \     \"categoryId\": 4,\r
+
+      \     \"status\": \"Active\",\r
+
+      \     \"labelName\": \"Account Number\",\r
+
+      \     \"labelMaxLength\": \"20\",\r
+
+      \     \"labelMinLength\": \"5\",\r
+
+      \     \"labelSample\": \"9803001069\",\r
+
+      \     \"labelPrefix\": \"\",\r
+
+      \     \"instructions\": \"Enter your Khalti registered mobile number edited\",\r
+
+      \     \"fixedlabelSize\": false,\r
+
+      \     \"priceInput\": false,\r
+
+      \     \"notificationUrl\": \"\",\r
+
+      \     \"minValue\": 15.0,\r
+
+      \     \"maxValue\": 20000.0,\r
+
+      \     \"webView\": false,\r
+
+      \     \"isNew\": false,\r
+
+      \     \"isSmsMode\": false\r
+
+      \   }"
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: false

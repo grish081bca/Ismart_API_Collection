@@ -1,0 +1,76 @@
+info:
+  name: edit-menu
+  type: http
+  seq: 4
+
+http:
+  method: GET
+  url: http://localhost:8080/rest/menu/editMenu?menuId=300
+  params:
+    - name: menuId
+      value: "300"
+      type: query
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: false
+
+examples:
+  - name: success
+    request:
+      url: http://localhost:8080/rest/menu/editMenu?menuId=3000
+      method: GET
+      params:
+        - name: menuId
+          value: "3000"
+          type: query
+    response:
+      status: 200
+      statusText: OK
+      headers:
+        - name: Access-Control-Allow-Origin
+          value: "*"
+        - name: Access-Control-Allow-Methods
+          value: GET, POST, PUT, DELETE, OPTIONS
+        - name: Access-Control-Allow-Headers
+          value: Content-Type, Authorization, X-Passkey-Token
+        - name: Access-Control-Allow-Credentials
+          value: "true"
+        - name: Access-Control-Max-Age
+          value: "3600"
+        - name: Allow
+          value: GET, HEAD, POST, PUT, DELETE, OPTIONS, PATCH
+        - name: X-Frame-Options
+          value: SAMEORIGIN
+        - name: Content-Type
+          value: application/json;charset=UTF-8
+        - name: Transfer-Encoding
+          value: chunked
+        - name: Date
+          value: Wed, 09 Dec 2026 05:57:01 GMT
+      body:
+        type: json
+        data: |-
+          {
+            "status": "Success",
+            "code": "M0000",
+            "message": "Menu fetched successfully",
+            "details": null,
+            "detail": {
+              "menu": {
+                "id": 300,
+                "name": "Test Menu1",
+                "status": "Active",
+                "menuType": "SubMenu",
+                "url": "test/menu1",
+                "angularUrl": null,
+                "superMenu": null,
+                "superId": 192,
+                "bankId": null
+              }
+            }
+          }

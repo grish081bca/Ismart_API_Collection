@@ -1,0 +1,125 @@
+info:
+  name: add-app-service
+  type: http
+  seq: 2
+
+http:
+  method: POST
+  url: http://localhost:8080/rest/appServiceManagement/appServices
+  body:
+    type: json
+    data: "{\r
+
+      \    \"name\":\"Mobile Topup\",\r
+
+      \    \"uniqueIdentifier\":\"mobileTopup\",\r
+
+      \    \"type\":\"frontendFeature\",\r
+
+      \    \"status\":\"Active\"\r
+
+      }"
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: false
+
+examples:
+  - name: success
+    request:
+      url: http://localhost:8080/rest/appServiceManagement/appServices
+      method: POST
+      body:
+        type: json
+        data: "{\r
+
+          \    \"name\":\"Mobile Topup\",\r
+
+          \    \"uniqueIdentifier\":\"mobileTopup\",\r
+
+          \    \"type\":\"banking\",\r
+
+          \    \"status\":\"Active\"\r
+
+          }"
+    response:
+      status: 200
+      statusText: OK
+      headers:
+        - name: Access-Control-Allow-Origin
+          value: "*"
+        - name: Access-Control-Allow-Methods
+          value: GET, POST, PUT, DELETE, OPTIONS
+        - name: Access-Control-Allow-Headers
+          value: Content-Type, Authorization, X-Passkey-Token
+        - name: Access-Control-Allow-Credentials
+          value: "true"
+        - name: Access-Control-Max-Age
+          value: "3600"
+        - name: Allow
+          value: GET, HEAD, POST, PUT, DELETE, OPTIONS, PATCH
+        - name: X-Frame-Options
+          value: SAMEORIGIN
+        - name: Content-Type
+          value: application/json;charset=UTF-8
+        - name: Transfer-Encoding
+          value: chunked
+        - name: Date
+          value: Wed, 02 Dec 2026 06:35:17 GMT
+      body:
+        type: json
+        data: |-
+          {
+            "status": "Success",
+            "code": "M0000",
+            "message": "App service added successfully",
+            "details": null,
+            "detail": null
+          }
+  - name: no-payload
+    request:
+      url: http://localhost:8080/rest/appServiceManagement/appServices
+      method: POST
+      body:
+        type: json
+        data: ""
+    response:
+      status: 200
+      statusText: OK
+      headers:
+        - name: Access-Control-Allow-Origin
+          value: "*"
+        - name: Access-Control-Allow-Methods
+          value: GET, POST, PUT, DELETE, OPTIONS
+        - name: Access-Control-Allow-Headers
+          value: Content-Type, Authorization, X-Passkey-Token
+        - name: Access-Control-Allow-Credentials
+          value: "true"
+        - name: Access-Control-Max-Age
+          value: "3600"
+        - name: Allow
+          value: GET, HEAD, POST, PUT, DELETE, OPTIONS, PATCH
+        - name: X-Frame-Options
+          value: SAMEORIGIN
+        - name: Content-Type
+          value: application/json;charset=UTF-8
+        - name: Transfer-Encoding
+          value: chunked
+        - name: Date
+          value: Wed, 02 Dec 2026 06:37:34 GMT
+        - name: Connection
+          value: close
+      body:
+        type: json
+        data: |-
+          {
+            "status": "INTERNAL_SERVER_ERROR",
+            "code": "M0001",
+            "message": "An unexpected error occurred",
+            "details": null,
+            "detail": null
+          }

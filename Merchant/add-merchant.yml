@@ -1,0 +1,51 @@
+info:
+  name: add-merchant
+  type: http
+  seq: 1
+
+http:
+  method: POST
+  url: http://localhost:8080/rest/merchant/add
+  body:
+    type: json
+    data: "   {\r
+
+      \     \"name\": \"Test Merchant Pvt Ltd\",\r
+
+      \     \"merchantCode\": \"TST001\",\r
+
+      \     \"state\": \"Gandaki\",\r
+
+      \     \"city\": \"1\",\r
+
+      \     \"description\": \"Test merchant created via REST\",\r
+
+      \     \"mobileNumber\": \"9801234567\",\r
+
+      \     \"ownerName\": \"Test Owner\",\r
+
+      \     \"registrationNumber\": \"REG-12345\",\r
+
+      \     \"vatNumber\": \"VAT-12345\",\r
+
+      \     \"apiUrl\": \"https://merchant.example.com/api\",\r
+
+      \     \"apiUsername\": \"apiuser\",\r
+
+      \     \"apiPassword\": \"apipass\",\r
+
+      \     \"merchantType\": \"local_merchant\",\r
+
+      \     \"landLine\": \"014123456\",\r
+
+      \     \"address\": \"Kathmandu\"\r
+
+      \   }"
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: false

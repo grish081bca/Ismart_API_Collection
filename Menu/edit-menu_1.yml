@@ -1,0 +1,112 @@
+info:
+  name: edit-menu_1
+  type: http
+  seq: 5
+
+http:
+  method: POST
+  url: http://localhost:8080/rest/menu/editMenu
+  body:
+    type: json
+    data: "{\r
+
+      \  \"id\": 300,\r
+
+      \  \"name\": \"Test menu 33\",\r
+
+      \  \"status\": \"Active\",\r
+
+      \  \"menuType\": \"SubMenu\",\r
+
+      \  \"url\": \"test/menu33\",\r
+
+      \  \"angularUrl\": null,\r
+
+      \  \"superMenu\": null,\r
+
+      \  \"superId\": 192,\r
+
+      \  \"bankId\": null\r
+
+      }"
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: false
+
+examples:
+  - name: success
+    request:
+      url: http://localhost:8080/rest/menu/editMenu
+      method: POST
+      body:
+        type: json
+        data: "{\r
+
+          \  \"id\": 300,\r
+
+          \  \"name\": \"Test menu 33\",\r
+
+          \  \"status\": \"Active\",\r
+
+          \  \"menuType\": \"SubMenu\",\r
+
+          \  \"url\": \"test/menu33\",\r
+
+          \  \"angularUrl\": null,\r
+
+          \  \"superMenu\": null,\r
+
+          \  \"superId\": 192,\r
+
+          \  \"bankId\": null\r
+
+          }"
+    response:
+      status: 200
+      statusText: OK
+      headers:
+        - name: Access-Control-Allow-Origin
+          value: "*"
+        - name: Access-Control-Allow-Methods
+          value: GET, POST, PUT, DELETE, OPTIONS
+        - name: Access-Control-Allow-Headers
+          value: Content-Type, Authorization, X-Passkey-Token
+        - name: Access-Control-Allow-Credentials
+          value: "true"
+        - name: Access-Control-Max-Age
+          value: "3600"
+        - name: Allow
+          value: GET, HEAD, POST, PUT, DELETE, OPTIONS, PATCH
+        - name: X-Frame-Options
+          value: SAMEORIGIN
+        - name: Content-Type
+          value: application/json;charset=UTF-8
+        - name: Transfer-Encoding
+          value: chunked
+        - name: Date
+          value: Wed, 09 Dec 2026 06:28:55 GMT
+      body:
+        type: json
+        data: |-
+          {
+            "status": "Success",
+            "code": "M0000",
+            "message": "Menu updated successfully",
+            "details": null,
+            "detail": {
+              "id": 300,
+              "name": "Test menu 33",
+              "status": "Active",
+              "menuType": "SubMenu",
+              "url": "test/menu33",
+              "angularUrl": null,
+              "superMenu": null,
+              "superId": 192,
+              "bankId": null
+            }
+          }

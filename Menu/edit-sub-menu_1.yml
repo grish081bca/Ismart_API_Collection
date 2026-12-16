@@ -1,0 +1,29 @@
+info:
+  name: edit-sub-menu_1
+  type: http
+  seq: 8
+
+http:
+  method: POST
+  url: http://localhost:8080/rest/menu/editSubMenu
+  body:
+    type: json
+    data: "\r
+
+      {\r
+
+      \  \"name\": \"Test Menu2\",\r
+
+      \  \"url\": \"test/menu2\",\r
+
+      \  \"superMenu\": \"KYC\"\r
+
+      }"
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: false

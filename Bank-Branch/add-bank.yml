@@ -1,0 +1,318 @@
+info:
+  name: add-bank
+  type: http
+  seq: 4
+
+http:
+  method: GET
+  url: http://localhost:8080/rest/bank/branch/add
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: false
+
+examples:
+  - name: logged-in-as-bank
+    request:
+      url: http://localhost:8080/rest/bank/branch/add
+      method: GET
+    response:
+      status: 200
+      statusText: OK
+      headers:
+        - name: Access-Control-Allow-Origin
+          value: "*"
+        - name: Access-Control-Allow-Methods
+          value: GET, POST, PUT, DELETE, OPTIONS
+        - name: Access-Control-Allow-Headers
+          value: Content-Type, Authorization, X-Passkey-Token
+        - name: Access-Control-Allow-Credentials
+          value: "true"
+        - name: Access-Control-Max-Age
+          value: "3600"
+        - name: Allow
+          value: GET, HEAD, POST, PUT, DELETE, OPTIONS, PATCH
+        - name: X-Frame-Options
+          value: SAMEORIGIN
+        - name: Content-Type
+          value: application/json;charset=UTF-8
+        - name: Transfer-Encoding
+          value: chunked
+        - name: Date
+          value: Fri, 04 Dec 2026 07:39:32 GMT
+      body:
+        type: json
+        data: |-
+          {
+            "status": "Success",
+            "code": "M0000",
+            "message": "Bank branch from data fetched successfully",
+            "details": null,
+            "detail": {
+              "statesList": [
+                {
+                  "id": 1,
+                  "name": "Province No. 3",
+                  "country": null,
+                  "status": "Active"
+                },
+                {
+                  "id": 2,
+                  "name": "Gandaki",
+                  "country": null,
+                  "status": "Active"
+                },
+                {
+                  "id": 3,
+                  "name": "FarWest",
+                  "country": null,
+                  "status": "Active"
+                }
+              ],
+              "bankList": [
+                {
+                  "id": 97,
+                  "name": "Copas",
+                  "address": "Kathmandu",
+                  "city": "Kathmandu",
+                  "swiftCode": "101",
+                  "state": "Province No. 3",
+                  "channelPartner": 21,
+                  "channelPartnerName": "COPAS",
+                  "contactPerson1": "",
+                  "contactPerson2": "",
+                  "landlineNumber": "",
+                  "licenseCount": 97,
+                  "licenseExpiryDate": "04/30/2029 00:00",
+                  "licenseRemainingDate": 877,
+                  "trainingStatusDisplay": "Trained",
+                  "panNumber": "1",
+                  "email": "Sandeep.mn10@gmail.com",
+                  "smsCount": 101,
+                  "isoUrl": "https://www.copas8.com",
+                  "portNumber": "8080",
+                  "cardAcceptorTerminalIdentification": "12345678",
+                  "acquiringInstitutionIdentificationCode": "112",
+                  "merchantType": "1212",
+                  "bankTranferAccount": "121",
+                  "accountNumber": "ISMART1711614040742",
+                  "cbsStatus": "Active",
+                  "databaseEchoStatus": "Deleted",
+                  "mbankEchoStatus": "Inactive",
+                  "smsIdentity": "121",
+                  "created": "2024/03/28",
+                  "bankDetail": "xyz",
+                  "smsEchoStatus": "Inactive",
+                  "renewInactive": false,
+                  "aakashSmsToken": "",
+                  "khaltiIdx": "",
+                  "customerCount": 4,
+                  "activeCount": 4,
+                  "isBank": false,
+                  "globalApp": false,
+                  "monthlyExpiredPassword": false,
+                  "prabhuEnabled": false,
+                  "isParentBank": false,
+                  "isDistributed": false,
+                  "internationalCustomer": false,
+                  "aggregatorCBS": true,
+                  "sajiloPayToken": "",
+                  "apiUserName": "",
+                  "cbsSwiftCode": ""
+                }
+              ],
+              "selectedBankId": 97,
+              "isBank": true
+            }
+          }
+  - name: logged-in-as-administrator
+    request:
+      url: http://localhost:8080/rest/bank/branch/add
+      method: GET
+    response:
+      status: 200
+      statusText: OK
+      headers:
+        - name: Access-Control-Allow-Origin
+          value: "*"
+        - name: Access-Control-Allow-Methods
+          value: GET, POST, PUT, DELETE, OPTIONS
+        - name: Access-Control-Allow-Headers
+          value: Content-Type, Authorization, X-Passkey-Token
+        - name: Access-Control-Allow-Credentials
+          value: "true"
+        - name: Access-Control-Max-Age
+          value: "3600"
+        - name: Allow
+          value: GET, HEAD, POST, PUT, DELETE, OPTIONS, PATCH
+        - name: X-Frame-Options
+          value: SAMEORIGIN
+        - name: Content-Type
+          value: application/json;charset=UTF-8
+        - name: Transfer-Encoding
+          value: chunked
+        - name: Date
+          value: Fri, 04 Dec 2026 07:46:12 GMT
+      body:
+        type: json
+        data: |-
+          {
+            "status": "Success",
+            "code": "M0000",
+            "message": "Bank branch from data fetched successfully",
+            "details": null,
+            "detail": {
+              "statesList": [
+                {
+                  "id": 1,
+                  "name": "Province No. 3",
+                  "country": null,
+                  "status": "Active"
+                },
+                {
+                  "id": 2,
+                  "name": "Gandaki",
+                  "country": null,
+                  "status": "Active"
+                },
+                {
+                  "id": 3,
+                  "name": "FarWest",
+                  "country": null,
+                  "status": "Active"
+                }
+              ],
+              "bankList": [
+                {
+                  "id": 96,
+                  "name": "AArati",
+                  "address": "bhaktapur ",
+                  "swiftCode": "Arati001"
+                },
+                {
+                  "id": 100,
+                  "name": "Abc Saving & Credit Co-operative Ltd.",
+                  "address": "Kathmandu-32, Chabhel",
+                  "swiftCode": "ABC"
+                },
+                {
+                  "id": 95,
+                  "name": "Bachat Saving & Credit Co-operative Ltd",
+                  "address": "Kahmandu ",
+                  "swiftCode": "BACHAT"
+                },
+                {
+                  "id": 105,
+                  "name": "CBSMOCKAPI",
+                  "address": "Kathmandu",
+                  "swiftCode": "002"
+                },
+                {
+                  "id": 97,
+                  "name": "Copas",
+                  "address": "Kathmandu",
+                  "swiftCode": "101"
+                },
+                {
+                  "id": 98,
+                  "name": "COPAS Co-operative",
+                  "address": "Kathmandu",
+                  "swiftCode": "COPASCBS"
+                },
+                {
+                  "id": 104,
+                  "name": "Easy Software Pvt. Ltd",
+                  "address": "Kathmandu",
+                  "swiftCode": "test"
+                },
+                {
+                  "id": 91,
+                  "name": "FinnAct coops pvt ltd",
+                  "address": "Kathmandu",
+                  "swiftCode": "FINNACT"
+                },
+                {
+                  "id": 92,
+                  "name": "GlobalTest",
+                  "address": "Kathmandu",
+                  "swiftCode": "GlobalTest"
+                },
+                {
+                  "id": 2,
+                  "name": "iSmart COOP, Damak, SWIFT: ISMART, CP: Channakya1",
+                  "address": "Damak",
+                  "swiftCode": "ISMART"
+                },
+                {
+                  "id": 93,
+                  "name": "nic asia ",
+                  "address": "bhaktapur ",
+                  "swiftCode": "NICASIA"
+                },
+                {
+                  "id": 94,
+                  "name": "NICASIA",
+                  "address": "bhaktapur",
+                  "swiftCode": "NICASIA002"
+                },
+                {
+                  "id": 99,
+                  "name": "Oxpan",
+                  "address": "Kathmandu",
+                  "swiftCode": "OXPAN"
+                },
+                {
+                  "id": 89,
+                  "name": "PREM007",
+                  "address": "Kathmandu",
+                  "swiftCode": "PREM"
+                },
+                {
+                  "id": 106,
+                  "name": "Progress Maharjanads",
+                  "address": "Bhaktapur Road, Changunarayan 44801",
+                  "swiftCode": "PROGRESSSasd"
+                },
+                {
+                  "id": 101,
+                  "name": "Ranjan Saving & Credit Co-operative Ltd",
+                  "address": "Damak-9, Jhapa ",
+                  "swiftCode": "RJN"
+                },
+                {
+                  "id": 102,
+                  "name": "Ritej Saving & Credit Cooperative Ltd",
+                  "address": "Damak-9,Jhapa",
+                  "swiftCode": "RITEJ"
+                },
+                {
+                  "id": 103,
+                  "name": "Shree Saving & Credit Cooperative Ltd.",
+                  "address": "Gathaghar, Kathmandu",
+                  "swiftCode": "SHREE"
+                },
+                {
+                  "id": 90,
+                  "name": "Synergy saving and credit cooperative",
+                  "address": "Kathmandu",
+                  "swiftCode": "SYNERGY"
+                },
+                {
+                  "id": 6,
+                  "name": "TEST 2",
+                  "address": "Ktm",
+                  "swiftCode": "GORKHA"
+                },
+                {
+                  "id": 107,
+                  "name": "thisisthetestbank",
+                  "address": "kirtipur,Kathmandu",
+                  "swiftCode": "PADEKOMOMO"
+                }
+              ]
+            }
+          }

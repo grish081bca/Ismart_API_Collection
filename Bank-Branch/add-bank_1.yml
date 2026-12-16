@@ -1,0 +1,59 @@
+info:
+  name: add-bank_1
+  type: http
+  seq: 5
+
+http:
+  method: POST
+  url: http://localhost:8080/rest/bank/branch/add
+  body:
+    type: json
+    data: "{\r
+
+      \  \"name\": \"New Kathmandu Branch\",\r
+
+      \  \"address\": \"Kathmandu\",\r
+
+      \  \"branchCode\": \"003\",\r
+
+      \  \"bankId\": 97,\r
+
+      \  \"city\": \"1\",\r
+
+      \  \"state\": \"Province No. 3\",\r
+
+      \  \"branchId\": \"091\",\r
+
+      \  \"cbsBranchCode\": \"091\",\r
+
+      \  \"checker\": true,\r
+
+      \  \"maker\": false,\r
+
+      \  \"email\": \"branch@example.com\",\r
+
+      \  \"mobileNumber\": \"9812345678\",\r
+
+      \  \"latitude\": \"\",\r
+
+      \  \"longitude\": \"\",\r
+
+      \  \"info\": \"info\",\r
+
+      \  \"nchl\": \"003\",\r
+
+      \  \"fax\": \"fax\",\r
+
+      \  \"telephoneNumber\": \"1234567890\",\r
+
+      \  \"branchManager\": \"Branch Manager\"\r
+
+      }"
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: false

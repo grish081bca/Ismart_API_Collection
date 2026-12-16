@@ -1,0 +1,1084 @@
+info:
+  name: edit-menu-template
+  type: http
+  seq: 4
+
+http:
+  method: GET
+  url: http://localhost:8080/rest/menuTemplate/editMenuTemplate?menuTemplateId=10
+  params:
+    - name: menuTemplateId
+      value: "10"
+      type: query
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: false
+
+examples:
+  - name: success
+    request:
+      url: http://localhost:8080/rest/menuTemplate/editMenuTemplate?menuTemplateId=2
+      method: GET
+      params:
+        - name: menuTemplateId
+          value: "2"
+          type: query
+    response:
+      status: 200
+      statusText: OK
+      headers:
+        - name: Access-Control-Allow-Origin
+          value: "*"
+        - name: Access-Control-Allow-Methods
+          value: GET, POST, PUT, DELETE, OPTIONS
+        - name: Access-Control-Allow-Headers
+          value: Content-Type, Authorization, X-Passkey-Token
+        - name: Access-Control-Allow-Credentials
+          value: "true"
+        - name: Access-Control-Max-Age
+          value: "3600"
+        - name: Allow
+          value: GET, HEAD, POST, PUT, DELETE, OPTIONS, PATCH
+        - name: X-Frame-Options
+          value: SAMEORIGIN
+        - name: Content-Type
+          value: application/json;charset=UTF-8
+        - name: Transfer-Encoding
+          value: chunked
+        - name: Date
+          value: Tue, 08 Dec 2026 07:56:44 GMT
+      body:
+        type: json
+        data: |-
+          {
+            "status": "Success",
+            "code": "M0000",
+            "message": "Menu template fetched successfully.",
+            "details": null,
+            "detail": {
+              "menuTemplate": {
+                "id": 2,
+                "name": "BankRole",
+                "menu": [
+                  {
+                    "id": 286,
+                    "name": "tesdsd",
+                    "status": "Active",
+                    "menuType": "SubMenu",
+                    "url": "/transaction/report/customeMenuService?serviceType=movie_ticket_booking&serviceType=ntc_postpaid_topup",
+                    "angularUrl": null,
+                    "superMenu": null,
+                    "superId": 266,
+                    "bankId": 2
+                  },
+                  {
+                    "id": 284,
+                    "name": "NEA",
+                    "status": "Active",
+                    "menuType": "SubMenu",
+                    "url": "/transaction/report/customeMenuService?serviceType=nea_online_topup",
+                    "angularUrl": null,
+                    "superMenu": null,
+                    "superId": 266,
+                    "bankId": 2
+                  },
+                  {
+                    "id": 216,
+                    "name": "Customer Monitoring Report",
+                    "status": "Active",
+                    "menuType": "SubMenu",
+                    "url": "transaction/report/customerMonitoring",
+                    "angularUrl": null,
+                    "superMenu": null,
+                    "superId": 58,
+                    "bankId": null
+                  },
+                  {
+                    "id": 215,
+                    "name": "Bank Contact Detail",
+                    "status": "Active",
+                    "menuType": "SubMenu",
+                    "url": "appcontactdetail/bank",
+                    "angularUrl": null,
+                    "superMenu": null,
+                    "superId": 178,
+                    "bankId": null
+                  },
+                  {
+                    "id": 178,
+                    "name": "App Contact Detail",
+                    "status": "Active",
+                    "menuType": "SuperMenu",
+                    "url": "superappcontactdeail",
+                    "angularUrl": null,
+                    "superMenu": null,
+                    "superId": 0,
+                    "bankId": null
+                  },
+                  {
+                    "id": 195,
+                    "name": "Adaptive Report",
+                    "status": "Active",
+                    "menuType": "SuperMenu",
+                    "url": "dynamicreport",
+                    "angularUrl": null,
+                    "superMenu": null,
+                    "superId": 0,
+                    "bankId": null
+                  },
+                  {
+                    "id": 192,
+                    "name": "KYC",
+                    "status": "Active",
+                    "menuType": "SuperMenu",
+                    "url": "KYC",
+                    "angularUrl": null,
+                    "superMenu": null,
+                    "superId": 0,
+                    "bankId": null
+                  },
+                  {
+                    "id": 136,
+                    "name": "List Remittance Request",
+                    "status": "Active",
+                    "menuType": "SubMenu",
+                    "url": "getRemitRequest",
+                    "angularUrl": null,
+                    "superMenu": null,
+                    "superId": 134,
+                    "bankId": null
+                  },
+                  {
+                    "id": 187,
+                    "name": "Bank Local Merchant",
+                    "status": "Active",
+                    "menuType": "SubMenu",
+                    "url": "bank/merchant/local",
+                    "angularUrl": null,
+                    "superMenu": null,
+                    "superId": 186,
+                    "bankId": null
+                  },
+                  {
+                    "id": 186,
+                    "name": "QR Merchants",
+                    "status": "Active",
+                    "menuType": "SuperMenu",
+                    "url": "localmerchant",
+                    "angularUrl": null,
+                    "superMenu": null,
+                    "superId": 0,
+                    "bankId": null
+                  },
+                  {
+                    "id": 181,
+                    "name": "QR Settlement",
+                    "status": "Active",
+                    "menuType": "SubMenu",
+                    "url": "externalqr/",
+                    "angularUrl": null,
+                    "superMenu": null,
+                    "superId": 180,
+                    "bankId": null
+                  },
+                  {
+                    "id": 171,
+                    "name": "Branch Report",
+                    "status": "Active",
+                    "menuType": "SubMenu",
+                    "url": "getbranchwisetransaction",
+                    "angularUrl": null,
+                    "superMenu": null,
+                    "superId": 93,
+                    "bankId": null
+                  },
+                  {
+                    "id": 167,
+                    "name": "Calendar",
+                    "status": "Active",
+                    "menuType": "SubMenu",
+                    "url": "bank/calendar",
+                    "angularUrl": null,
+                    "superMenu": null,
+                    "superId": 166,
+                    "bankId": null
+                  },
+                  {
+                    "id": 162,
+                    "name": "Registration",
+                    "status": "Active",
+                    "menuType": "SuperMenu",
+                    "url": "registration",
+                    "angularUrl": null,
+                    "superMenu": null,
+                    "superId": 0,
+                    "bankId": null
+                  },
+                  {
+                    "id": 157,
+                    "name": "List Discount App",
+                    "status": "Active",
+                    "menuType": "SubMenu",
+                    "url": "discountapp/list",
+                    "angularUrl": null,
+                    "superMenu": null,
+                    "superId": 155,
+                    "bankId": null
+                  },
+                  {
+                    "id": 156,
+                    "name": "Add Discount App",
+                    "status": "Active",
+                    "menuType": "SubMenu",
+                    "url": "discountapp/save",
+                    "angularUrl": null,
+                    "superMenu": null,
+                    "superId": 155,
+                    "bankId": null
+                  },
+                  {
+                    "id": 15,
+                    "name": "Merchant",
+                    "status": "Active",
+                    "menuType": "SuperMenu",
+                    "url": "merchant",
+                    "angularUrl": null,
+                    "superMenu": null,
+                    "superId": 0,
+                    "bankId": null
+                  },
+                  {
+                    "id": 97,
+                    "name": "Revenue Sharing Report",
+                    "status": "Active",
+                    "menuType": "SubMenu",
+                    "url": "reports/r_s_report",
+                    "angularUrl": null,
+                    "superMenu": null,
+                    "superId": 93,
+                    "bankId": null
+                  },
+                  {
+                    "id": 76,
+                    "name": "Transaction Alert Report",
+                    "status": "Active",
+                    "menuType": "SubMenu",
+                    "url": "transaction_alert_report",
+                    "angularUrl": null,
+                    "superMenu": null,
+                    "superId": 74,
+                    "bankId": null
+                  },
+                  {
+                    "id": 85,
+                    "name": "Notification Groups",
+                    "status": "Active",
+                    "menuType": "SuperMenu",
+                    "url": "supernotificationGroup",
+                    "angularUrl": null,
+                    "superMenu": null,
+                    "superId": 0,
+                    "bankId": null
+                  },
+                  {
+                    "id": 89,
+                    "name": "Notifications",
+                    "status": "Active",
+                    "menuType": "SubMenu",
+                    "url": "notification",
+                    "angularUrl": null,
+                    "superMenu": null,
+                    "superId": 88,
+                    "bankId": null
+                  },
+                  {
+                    "id": 117,
+                    "name": "List Product App",
+                    "status": "Active",
+                    "menuType": "SubMenu",
+                    "url": "productapp/list",
+                    "angularUrl": null,
+                    "superMenu": null,
+                    "superId": 115,
+                    "bankId": null
+                  },
+                  {
+                    "id": 116,
+                    "name": "Add Product App",
+                    "status": "Active",
+                    "menuType": "SubMenu",
+                    "url": "productapp/save",
+                    "angularUrl": null,
+                    "superMenu": null,
+                    "superId": 115,
+                    "bankId": null
+                  },
+                  {
+                    "id": 123,
+                    "name": "List Service App",
+                    "status": "Active",
+                    "menuType": "SubMenu",
+                    "url": "serviceapp/list",
+                    "angularUrl": null,
+                    "superMenu": null,
+                    "superId": 121,
+                    "bankId": null
+                  },
+                  {
+                    "id": 122,
+                    "name": "Add Service App",
+                    "status": "Active",
+                    "menuType": "SubMenu",
+                    "url": "serviceapp/save",
+                    "angularUrl": null,
+                    "superMenu": null,
+                    "superId": 121,
+                    "bankId": null
+                  },
+                  {
+                    "id": 120,
+                    "name": "List Loan App",
+                    "status": "Active",
+                    "menuType": "SubMenu",
+                    "url": "loanapp/list",
+                    "angularUrl": null,
+                    "superMenu": null,
+                    "superId": 118,
+                    "bankId": null
+                  },
+                  {
+                    "id": 119,
+                    "name": "Add Loan App",
+                    "status": "Active",
+                    "menuType": "SubMenu",
+                    "url": "loanapp/save",
+                    "angularUrl": null,
+                    "superMenu": null,
+                    "superId": 118,
+                    "bankId": null
+                  },
+                  {
+                    "id": 112,
+                    "name": "List Bulk SMS",
+                    "status": "Active",
+                    "menuType": "SubMenu",
+                    "url": "smsalert/bulk/list",
+                    "angularUrl": null,
+                    "superMenu": null,
+                    "superId": 109,
+                    "bankId": null
+                  },
+                  {
+                    "id": 111,
+                    "name": "Send Bulk SMS",
+                    "status": "Active",
+                    "menuType": "SubMenu",
+                    "url": "smsalert/bulk",
+                    "angularUrl": null,
+                    "superMenu": null,
+                    "superId": 109,
+                    "bankId": null
+                  },
+                  {
+                    "id": 113,
+                    "name": "Cancel Request",
+                    "status": "Active",
+                    "menuType": "SuperMenu",
+                    "url": "cancelrequestsuper",
+                    "angularUrl": null,
+                    "superMenu": null,
+                    "superId": 0,
+                    "bankId": null
+                  },
+                  {
+                    "id": 10,
+                    "name": "Add Commission",
+                    "status": "Active",
+                    "menuType": "SubMenu",
+                    "url": "commission/add",
+                    "angularUrl": null,
+                    "superMenu": null,
+                    "superId": 9,
+                    "bankId": null
+                  },
+                  {
+                    "id": 103,
+                    "name": "Homescreen Image",
+                    "status": "Active",
+                    "menuType": "SuperMenu",
+                    "url": "superhomescreenimage",
+                    "angularUrl": null,
+                    "superMenu": null,
+                    "superId": 0,
+                    "bankId": null
+                  },
+                  {
+                    "id": 79,
+                    "name": "Cardless Bank",
+                    "status": "Active",
+                    "menuType": "SuperMenu",
+                    "url": "supercardlessbank",
+                    "angularUrl": null,
+                    "superMenu": null,
+                    "superId": 0,
+                    "bankId": null
+                  },
+                  {
+                    "id": 55,
+                    "name": "Customer Profile",
+                    "status": "Active",
+                    "menuType": "SuperMenu",
+                    "url": "customerProfile",
+                    "angularUrl": null,
+                    "superMenu": null,
+                    "superId": 0,
+                    "bankId": null
+                  },
+                  {
+                    "id": 58,
+                    "name": "Transaction Report",
+                    "status": "Active",
+                    "menuType": "SuperMenu",
+                    "url": "transactionReport",
+                    "angularUrl": null,
+                    "superMenu": null,
+                    "superId": 0,
+                    "bankId": null
+                  },
+                  {
+                    "id": 74,
+                    "name": "SMS Log",
+                    "status": "Active",
+                    "menuType": "SuperMenu",
+                    "url": "smsLog",
+                    "angularUrl": null,
+                    "superMenu": null,
+                    "superId": 0,
+                    "bankId": null
+                  },
+                  {
+                    "id": 73,
+                    "name": "Cheque Block Request",
+                    "status": "Active",
+                    "menuType": "SubMenu",
+                    "url": "chequeblockrequest",
+                    "angularUrl": null,
+                    "superMenu": null,
+                    "superId": 71,
+                    "bankId": null
+                  },
+                  {
+                    "id": 72,
+                    "name": "Cheque Request",
+                    "status": "Active",
+                    "menuType": "SubMenu",
+                    "url": "chequerequest",
+                    "angularUrl": null,
+                    "superMenu": null,
+                    "superId": 71,
+                    "bankId": null
+                  },
+                  {
+                    "id": 68,
+                    "name": "Notice",
+                    "status": "Active",
+                    "menuType": "SuperMenu",
+                    "url": "notice",
+                    "angularUrl": null,
+                    "superMenu": null,
+                    "superId": 0,
+                    "bankId": null
+                  },
+                  {
+                    "id": 66,
+                    "name": "Sevices",
+                    "status": "Active",
+                    "menuType": "SuperMenu",
+                    "url": "services",
+                    "angularUrl": null,
+                    "superMenu": null,
+                    "superId": 0,
+                    "bankId": null
+                  },
+                  {
+                    "id": 46,
+                    "name": "List Custom Messages",
+                    "status": "Active",
+                    "menuType": "SubMenu",
+                    "url": "smsmode/list",
+                    "angularUrl": null,
+                    "superMenu": null,
+                    "superId": 44,
+                    "bankId": null
+                  },
+                  {
+                    "id": 45,
+                    "name": "Add Custom Messages",
+                    "status": "Active",
+                    "menuType": "SubMenu",
+                    "url": "smsmode/add",
+                    "angularUrl": null,
+                    "superMenu": null,
+                    "superId": 44,
+                    "bankId": null
+                  },
+                  {
+                    "id": 63,
+                    "name": "Bank Branch",
+                    "status": "Active",
+                    "menuType": "SuperMenu",
+                    "url": "bankbranch",
+                    "angularUrl": null,
+                    "superMenu": null,
+                    "superId": 0,
+                    "bankId": null
+                  },
+                  {
+                    "id": 7,
+                    "name": "List Customer",
+                    "status": "Active",
+                    "menuType": "SubMenu",
+                    "url": "customer/list",
+                    "angularUrl": null,
+                    "superMenu": null,
+                    "superId": 5,
+                    "bankId": null
+                  },
+                  {
+                    "id": 6,
+                    "name": "Add Customer",
+                    "status": "Active",
+                    "menuType": "SubMenu",
+                    "url": "customer/add",
+                    "angularUrl": "addCustomer",
+                    "superMenu": null,
+                    "superId": 5,
+                    "bankId": null
+                  },
+                  {
+                    "id": 2,
+                    "name": "Users",
+                    "status": "Active",
+                    "menuType": "SuperMenu",
+                    "url": "users",
+                    "angularUrl": null,
+                    "superMenu": null,
+                    "superId": 0,
+                    "bankId": null
+                  },
+                  {
+                    "id": 3,
+                    "name": "Add User",
+                    "status": "Active",
+                    "menuType": "SubMenu",
+                    "url": "adduser",
+                    "angularUrl": null,
+                    "superMenu": null,
+                    "superId": 2,
+                    "bankId": null
+                  },
+                  {
+                    "id": 4,
+                    "name": "List User",
+                    "status": "Active",
+                    "menuType": "SubMenu",
+                    "url": "listuser",
+                    "angularUrl": null,
+                    "superMenu": null,
+                    "superId": 2,
+                    "bankId": null
+                  },
+                  {
+                    "id": 5,
+                    "name": "Customer",
+                    "status": "Active",
+                    "menuType": "SuperMenu",
+                    "url": "customer",
+                    "angularUrl": null,
+                    "superMenu": null,
+                    "superId": 0,
+                    "bankId": null
+                  },
+                  {
+                    "id": 64,
+                    "name": "Add Branch",
+                    "status": "Active",
+                    "menuType": "SubMenu",
+                    "url": "bank/branch/add",
+                    "angularUrl": null,
+                    "superMenu": null,
+                    "superId": 63,
+                    "bankId": null
+                  },
+                  {
+                    "id": 65,
+                    "name": "List Branch",
+                    "status": "Active",
+                    "menuType": "SubMenu",
+                    "url": "bank/branch/list",
+                    "angularUrl": null,
+                    "superMenu": null,
+                    "superId": 63,
+                    "bankId": null
+                  },
+                  {
+                    "id": 44,
+                    "name": "Custom Messages",
+                    "status": "Active",
+                    "menuType": "SuperMenu",
+                    "url": "customMessages",
+                    "angularUrl": null,
+                    "superMenu": null,
+                    "superId": 0,
+                    "bankId": null
+                  },
+                  {
+                    "id": 67,
+                    "name": "List Services",
+                    "status": "Active",
+                    "menuType": "SubMenu",
+                    "url": "paymentservices",
+                    "angularUrl": null,
+                    "superMenu": null,
+                    "superId": 66,
+                    "bankId": null
+                  },
+                  {
+                    "id": 69,
+                    "name": "Add Notice",
+                    "status": "Active",
+                    "menuType": "SubMenu",
+                    "url": "notice/add",
+                    "angularUrl": null,
+                    "superMenu": null,
+                    "superId": 68,
+                    "bankId": null
+                  },
+                  {
+                    "id": 70,
+                    "name": "List Notice",
+                    "status": "Active",
+                    "menuType": "SubMenu",
+                    "url": "listNotice",
+                    "angularUrl": null,
+                    "superMenu": null,
+                    "superId": 68,
+                    "bankId": null
+                  },
+                  {
+                    "id": 71,
+                    "name": "Cheque Requests",
+                    "status": "Active",
+                    "menuType": "SuperMenu",
+                    "url": "chequerequestsuper",
+                    "angularUrl": null,
+                    "superMenu": null,
+                    "superId": 0,
+                    "bankId": null
+                  },
+                  {
+                    "id": 75,
+                    "name": "SMS Log Report",
+                    "status": "Active",
+                    "menuType": "SubMenu",
+                    "url": "getSmsReport",
+                    "angularUrl": null,
+                    "superMenu": null,
+                    "superId": 74,
+                    "bankId": null
+                  },
+                  {
+                    "id": 59,
+                    "name": "Financial Report",
+                    "status": "Active",
+                    "menuType": "SubMenu",
+                    "url": "transaction/report/financial",
+                    "angularUrl": null,
+                    "superMenu": null,
+                    "superId": 58,
+                    "bankId": null
+                  },
+                  {
+                    "id": 60,
+                    "name": "Non Financial Report",
+                    "status": "Active",
+                    "menuType": "SubMenu",
+                    "url": "transaction/report/nonfinancial",
+                    "angularUrl": null,
+                    "superMenu": null,
+                    "superId": 58,
+                    "bankId": null
+                  },
+                  {
+                    "id": 56,
+                    "name": "Add Customer Profile",
+                    "status": "Active",
+                    "menuType": "SubMenu",
+                    "url": "customerProfile/add",
+                    "angularUrl": null,
+                    "superMenu": null,
+                    "superId": 55,
+                    "bankId": null
+                  },
+                  {
+                    "id": 57,
+                    "name": "List Customer Profile",
+                    "status": "Active",
+                    "menuType": "SubMenu",
+                    "url": "customerProfile/list",
+                    "angularUrl": null,
+                    "superMenu": null,
+                    "superId": 55,
+                    "bankId": null
+                  },
+                  {
+                    "id": 80,
+                    "name": "Add Cardless Bank",
+                    "status": "Active",
+                    "menuType": "SubMenu",
+                    "url": "cardlessbank/add",
+                    "angularUrl": null,
+                    "superMenu": null,
+                    "superId": 79,
+                    "bankId": null
+                  },
+                  {
+                    "id": 102,
+                    "name": "Renew Customer",
+                    "status": "Active",
+                    "menuType": "SubMenu",
+                    "url": "customer/list/expired",
+                    "angularUrl": null,
+                    "superMenu": null,
+                    "superId": 5,
+                    "bankId": null
+                  },
+                  {
+                    "id": 104,
+                    "name": "Add Homescreen Image",
+                    "status": "Active",
+                    "menuType": "SubMenu",
+                    "url": "homescreenimage",
+                    "angularUrl": null,
+                    "superMenu": null,
+                    "superId": 103,
+                    "bankId": null
+                  },
+                  {
+                    "id": 9,
+                    "name": "Commission",
+                    "status": "Active",
+                    "menuType": "SuperMenu",
+                    "url": "commission",
+                    "angularUrl": null,
+                    "superMenu": null,
+                    "superId": 0,
+                    "bankId": null
+                  },
+                  {
+                    "id": 114,
+                    "name": "List Cancel Request",
+                    "status": "Active",
+                    "menuType": "SubMenu",
+                    "url": "cancelrequets",
+                    "angularUrl": null,
+                    "superMenu": null,
+                    "superId": 113,
+                    "bankId": null
+                  },
+                  {
+                    "id": 109,
+                    "name": "SMS Alert",
+                    "status": "Active",
+                    "menuType": "SuperMenu",
+                    "url": "smsalert",
+                    "angularUrl": null,
+                    "superMenu": null,
+                    "superId": 0,
+                    "bankId": null
+                  },
+                  {
+                    "id": 118,
+                    "name": "Loan App",
+                    "status": "Active",
+                    "menuType": "SuperMenu",
+                    "url": "loanapp",
+                    "angularUrl": null,
+                    "superMenu": null,
+                    "superId": 0,
+                    "bankId": null
+                  },
+                  {
+                    "id": 121,
+                    "name": "Service App",
+                    "status": "Active",
+                    "menuType": "SuperMenu",
+                    "url": "serviceapp",
+                    "angularUrl": null,
+                    "superMenu": null,
+                    "superId": 0,
+                    "bankId": null
+                  },
+                  {
+                    "id": 115,
+                    "name": "Product App",
+                    "status": "Active",
+                    "menuType": "SuperMenu",
+                    "url": "productapp",
+                    "angularUrl": null,
+                    "superMenu": null,
+                    "superId": 0,
+                    "bankId": null
+                  },
+                  {
+                    "id": 88,
+                    "name": "Notifications",
+                    "status": "Active",
+                    "menuType": "SuperMenu",
+                    "url": "supernotifications",
+                    "angularUrl": null,
+                    "superMenu": null,
+                    "superId": 0,
+                    "bankId": null
+                  },
+                  {
+                    "id": 86,
+                    "name": "Add Notification Group",
+                    "status": "Active",
+                    "menuType": "SubMenu",
+                    "url": "notificationGroup/add",
+                    "angularUrl": null,
+                    "superMenu": null,
+                    "superId": 85,
+                    "bankId": null
+                  },
+                  {
+                    "id": 87,
+                    "name": "List Notification Group",
+                    "status": "Active",
+                    "menuType": "SubMenu",
+                    "url": "notificationGroup/list",
+                    "angularUrl": null,
+                    "superMenu": null,
+                    "superId": 85,
+                    "bankId": null
+                  },
+                  {
+                    "id": 93,
+                    "name": "Reports",
+                    "status": "Active",
+                    "menuType": "SuperMenu",
+                    "url": "reports",
+                    "angularUrl": null,
+                    "superMenu": null,
+                    "superId": 0,
+                    "bankId": null
+                  },
+                  {
+                    "id": 132,
+                    "name": "Add Local Merchant",
+                    "status": "Active",
+                    "menuType": "SubMenu",
+                    "url": "localmerchant/add",
+                    "angularUrl": null,
+                    "superMenu": null,
+                    "superId": 15,
+                    "bankId": null
+                  },
+                  {
+                    "id": 133,
+                    "name": "List Local Merchant",
+                    "status": "Active",
+                    "menuType": "SubMenu",
+                    "url": "localmerchant/list",
+                    "angularUrl": null,
+                    "superMenu": null,
+                    "superId": 15,
+                    "bankId": null
+                  },
+                  {
+                    "id": 155,
+                    "name": "Discount Outlet",
+                    "status": "Active",
+                    "menuType": "SuperMenu",
+                    "url": "discountapp",
+                    "angularUrl": null,
+                    "superMenu": null,
+                    "superId": 0,
+                    "bankId": null
+                  },
+                  {
+                    "id": 158,
+                    "name": "Customer Signup",
+                    "status": "Active",
+                    "menuType": "SubMenu",
+                    "url": "customer/signup/list",
+                    "angularUrl": null,
+                    "superMenu": null,
+                    "superId": 5,
+                    "bankId": null
+                  },
+                  {
+                    "id": 163,
+                    "name": "Setup",
+                    "status": "Active",
+                    "menuType": "SubMenu",
+                    "url": "customer/signup/setup/list",
+                    "angularUrl": null,
+                    "superMenu": null,
+                    "superId": 162,
+                    "bankId": null
+                  },
+                  {
+                    "id": 166,
+                    "name": "Calendar",
+                    "status": "Active",
+                    "menuType": "SuperMenu",
+                    "url": "Calendar",
+                    "angularUrl": null,
+                    "superMenu": null,
+                    "superId": 0,
+                    "bankId": null
+                  },
+                  {
+                    "id": 180,
+                    "name": "QR Settlement",
+                    "status": "Active",
+                    "menuType": "SuperMenu",
+                    "url": "superqrsettlement",
+                    "angularUrl": null,
+                    "superMenu": null,
+                    "superId": 0,
+                    "bankId": null
+                  },
+                  {
+                    "id": 189,
+                    "name": "FonePay Merchant",
+                    "status": "Active",
+                    "menuType": "SubMenu",
+                    "url": "bank/merchant/fonepay",
+                    "angularUrl": null,
+                    "superMenu": null,
+                    "superId": 186,
+                    "bankId": null
+                  },
+                  {
+                    "id": 188,
+                    "name": "Union Pay Merchant",
+                    "status": "Active",
+                    "menuType": "SubMenu",
+                    "url": "bank/merchant/unionpay",
+                    "angularUrl": null,
+                    "superMenu": null,
+                    "superId": 186,
+                    "bankId": null
+                  },
+                  {
+                    "id": 134,
+                    "name": "Request Report",
+                    "status": "Active",
+                    "menuType": "SuperMenu",
+                    "url": "requestreport",
+                    "angularUrl": null,
+                    "superMenu": null,
+                    "superId": 0,
+                    "bankId": null
+                  },
+                  {
+                    "id": 193,
+                    "name": "List KYC",
+                    "status": "Active",
+                    "menuType": "SubMenu",
+                    "url": "getUserImageAndCitizenship",
+                    "angularUrl": null,
+                    "superMenu": null,
+                    "superId": 192,
+                    "bankId": null
+                  },
+                  {
+                    "id": 194,
+                    "name": "Add KYC",
+                    "status": "Active",
+                    "menuType": "SubMenu",
+                    "url": "addUserImageAndCitizenship",
+                    "angularUrl": null,
+                    "superMenu": null,
+                    "superId": 192,
+                    "bankId": null
+                  },
+                  {
+                    "id": 196,
+                    "name": "View Reports",
+                    "status": "Active",
+                    "menuType": "SubMenu",
+                    "url": "adaptiveReport",
+                    "angularUrl": null,
+                    "superMenu": null,
+                    "superId": 195,
+                    "bankId": null
+                  },
+                  {
+                    "id": 208,
+                    "name": "Auto Report",
+                    "status": "Active",
+                    "menuType": "SubMenu",
+                    "url": "externalqr/db",
+                    "angularUrl": null,
+                    "superMenu": null,
+                    "superId": 180,
+                    "bankId": null
+                  },
+                  {
+                    "id": 207,
+                    "name": "Auto Settlement",
+                    "status": "Active",
+                    "menuType": "SubMenu",
+                    "url": "externalqr/setup",
+                    "angularUrl": null,
+                    "superMenu": null,
+                    "superId": 180,
+                    "bankId": null
+                  },
+                  {
+                    "id": 19,
+                    "name": "List Service",
+                    "status": "Active",
+                    "menuType": "SubMenu",
+                    "url": "merchant/service/list",
+                    "angularUrl": null,
+                    "superMenu": null,
+                    "superId": 15,
+                    "bankId": null
+                  },
+                  {
+                    "id": 266,
+                    "name": "CustomizeService",
+                    "status": "Active",
+                    "menuType": "SuperMenu",
+                    "url": "customizeService",
+                    "angularUrl": null,
+                    "superMenu": null,
+                    "superId": 0,
+                    "bankId": null
+                  },
+                  {
+                    "id": 285,
+                    "name": "TestIsmart",
+                    "status": "Active",
+                    "menuType": "SubMenu",
+                    "url": "/transaction/report/customeMenuService?serviceType=ARS&serviceType=KUKL&serviceType=local_government_payment&serviceType=movie_ticket_booking",
+                    "angularUrl": null,
+                    "superMenu": null,
+                    "superId": 266,
+                    "bankId": 2
+                  }
+                ],
+                "userType": null
+              }
+            }
+          }

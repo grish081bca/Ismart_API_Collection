@@ -1,0 +1,484 @@
+info:
+  name: list-bank-branch
+  type: http
+  seq: 1
+
+http:
+  method: GET
+  url: http://localhost:8080/rest/bank/branch/list
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: false
+
+examples:
+  - name: user-administrastor
+    request:
+      url: http://localhost:8080/rest/bank/branch/list
+      method: GET
+    response:
+      status: 200
+      statusText: OK
+      headers:
+        - name: Access-Control-Allow-Origin
+          value: "*"
+        - name: Access-Control-Allow-Methods
+          value: GET, POST, PUT, DELETE, OPTIONS
+        - name: Access-Control-Allow-Headers
+          value: Content-Type, Authorization, X-Passkey-Token
+        - name: Access-Control-Allow-Credentials
+          value: "true"
+        - name: Access-Control-Max-Age
+          value: "3600"
+        - name: Allow
+          value: GET, HEAD, POST, PUT, DELETE, OPTIONS, PATCH
+        - name: X-Frame-Options
+          value: SAMEORIGIN
+        - name: Content-Type
+          value: application/json;charset=UTF-8
+        - name: Transfer-Encoding
+          value: chunked
+        - name: Date
+          value: Thu, 03 Dec 2026 11:30:13 GMT
+      body:
+        type: json
+        data: |-
+          {
+            "status": "Success",
+            "code": "M0000",
+            "message": "Bank branch list fetched successfully",
+            "details": null,
+            "detail": {
+              "isBank": true,
+              "bankList": [
+                {
+                  "id": 96,
+                  "name": "AArati",
+                  "address": "bhaktapur ",
+                  "swiftCode": "Arati001"
+                },
+                {
+                  "id": 100,
+                  "name": "Abc Saving & Credit Co-operative Ltd.",
+                  "address": "Kathmandu-32, Chabhel",
+                  "swiftCode": "ABC"
+                },
+                {
+                  "id": 95,
+                  "name": "Bachat Saving & Credit Co-operative Ltd",
+                  "address": "Kahmandu ",
+                  "swiftCode": "BACHAT"
+                },
+                {
+                  "id": 105,
+                  "name": "CBSMOCKAPI",
+                  "address": "Kathmandu",
+                  "swiftCode": "002"
+                },
+                {
+                  "id": 97,
+                  "name": "Copas",
+                  "address": "Kathmandu",
+                  "swiftCode": "101"
+                },
+                {
+                  "id": 98,
+                  "name": "COPAS Co-operative",
+                  "address": "Kathmandu",
+                  "swiftCode": "COPASCBS"
+                },
+                {
+                  "id": 104,
+                  "name": "Easy Software Pvt. Ltd",
+                  "address": "Kathmandu",
+                  "swiftCode": "test"
+                },
+                {
+                  "id": 91,
+                  "name": "FinnAct coops pvt ltd",
+                  "address": "Kathmandu",
+                  "swiftCode": "FINNACT"
+                },
+                {
+                  "id": 92,
+                  "name": "GlobalTest",
+                  "address": "Kathmandu",
+                  "swiftCode": "GlobalTest"
+                },
+                {
+                  "id": 2,
+                  "name": "iSmart COOP, Damak, SWIFT: ISMART, CP: Channakya1",
+                  "address": "Damak",
+                  "swiftCode": "ISMART"
+                },
+                {
+                  "id": 93,
+                  "name": "nic asia ",
+                  "address": "bhaktapur ",
+                  "swiftCode": "NICASIA"
+                },
+                {
+                  "id": 94,
+                  "name": "NICASIA",
+                  "address": "bhaktapur",
+                  "swiftCode": "NICASIA002"
+                },
+                {
+                  "id": 99,
+                  "name": "Oxpan",
+                  "address": "Kathmandu",
+                  "swiftCode": "OXPAN"
+                },
+                {
+                  "id": 89,
+                  "name": "PREM007",
+                  "address": "Kathmandu",
+                  "swiftCode": "PREM"
+                },
+                {
+                  "id": 106,
+                  "name": "Progress Maharjanads",
+                  "address": "Bhaktapur Road, Changunarayan 44801",
+                  "swiftCode": "PROGRESSSasd"
+                },
+                {
+                  "id": 101,
+                  "name": "Ranjan Saving & Credit Co-operative Ltd",
+                  "address": "Damak-9, Jhapa ",
+                  "swiftCode": "RJN"
+                },
+                {
+                  "id": 102,
+                  "name": "Ritej Saving & Credit Cooperative Ltd",
+                  "address": "Damak-9,Jhapa",
+                  "swiftCode": "RITEJ"
+                },
+                {
+                  "id": 103,
+                  "name": "Shree Saving & Credit Cooperative Ltd.",
+                  "address": "Gathaghar, Kathmandu",
+                  "swiftCode": "SHREE"
+                },
+                {
+                  "id": 90,
+                  "name": "Synergy saving and credit cooperative",
+                  "address": "Kathmandu",
+                  "swiftCode": "SYNERGY"
+                },
+                {
+                  "id": 6,
+                  "name": "TEST 2",
+                  "address": "Ktm",
+                  "swiftCode": "GORKHA"
+                },
+                {
+                  "id": 107,
+                  "name": "thisisthetestbank",
+                  "address": "kirtipur,Kathmandu",
+                  "swiftCode": "PADEKOMOMO"
+                }
+              ],
+              "bankId": null,
+              "branchName": null,
+              "branchCode": null,
+              "pageData": {
+                "object": [
+                  {
+                    "id": 1,
+                    "name": "iSmart HeadOffice",
+                    "address": "Damak",
+                    "branchCode": "001",
+                    "bank": "iSmart COOP, Damak, SWIFT: ISMART, CP: Channakya1",
+                    "city": "Kathmandu",
+                    "checker": true,
+                    "maker": true,
+                    "state": "Province No. 3",
+                    "bankId": 2,
+                    "bankCode": "ISMART",
+                    "cbsBranchCode": "001",
+                    "email": "bishnumaharjanb3u@gmail.com",
+                    "branchId": "Kankai HQ",
+                    "latitude": "27.69271003",
+                    "longitude": "85.3283658",
+                    "nchl": "1",
+                    "fax": "",
+                    "telephoneNumber": "9843731828",
+                    "branchManager": "Umesh Giri",
+                    "createdDate": "2017-08-21 07:20:20.0"
+                  },
+                  {
+                    "id": 2,
+                    "name": "NCL001 HQ",
+                    "address": "damak",
+                    "branchCode": "001",
+                    "bank": "Navajeevan Coop",
+                    "city": "Kathmandu",
+                    "checker": false,
+                    "maker": false,
+                    "state": "Province No. 3",
+                    "bankId": 1,
+                    "bankCode": "NCL001",
+                    "cbsBranchCode": "001",
+                    "email": "sameer.khanal545@gmail.com",
+                    "branchId": "NCL001",
+                    "latitude": "28.704969371115855",
+                    "longitude": "80.5774459880589",
+                    "nchl": "",
+                    "fax": "",
+                    "telephoneNumber": "",
+                    "branchManager": "",
+                    "createdDate": "2017-08-21 07:46:34.0"
+                  },
+                  {
+                    "id": 3,
+                    "name": "ICFC HeadOffice",
+                    "address": "Naxal, Kathmandu",
+                    "branchCode": "001",
+                    "bank": "ICFC Finance Limited",
+                    "city": "Kathmandu",
+                    "checker": true,
+                    "maker": true,
+                    "state": "Province No. 3",
+                    "bankId": 3,
+                    "bankCode": "xyz",
+                    "cbsBranchCode": "001",
+                    "email": "sameer.khanal545@gmail.com",
+                    "branchId": "ICFC HQ",
+                    "createdDate": "2017-09-14 02:00:15.0"
+                  },
+                  {
+                    "id": 4,
+                    "name": "HeadOffice",
+                    "address": "Lamki, Kailali",
+                    "branchCode": "001",
+                    "bank": "Kisan Bahuudeshiya Sahakari Sanstha Ltd.",
+                    "city": "Kathmandu",
+                    "checker": true,
+                    "maker": true,
+                    "state": "Province No. 3",
+                    "bankId": 4,
+                    "bankCode": "KISAN",
+                    "cbsBranchCode": "001",
+                    "email": "bishnu@hamrotech.com.np",
+                    "branchId": "KISAN",
+                    "createdDate": "2017-10-16 06:37:29.0"
+                  },
+                  {
+                    "id": 18,
+                    "name": "Kapilvastu",
+                    "address": "Kapilvastu",
+                    "branchCode": "001",
+                    "bank": "Unnati Sahakarya Laghubitta Bittiya Sanstha Limited",
+                    "city": "Kathmandu",
+                    "checker": false,
+                    "maker": false,
+                    "state": "Province No. 3",
+                    "bankId": 88,
+                    "bankCode": "UNNATI",
+                    "cbsBranchCode": "001",
+                    "email": "mbank.technologies@gmail.com",
+                    "branchId": "UNNATI001",
+                    "latitude": "",
+                    "longitude": "",
+                    "info": "",
+                    "nchl": "",
+                    "fax": "",
+                    "telephoneNumber": "",
+                    "branchManager": "",
+                    "createdDate": "2022-04-18 12:32:10.0"
+                  },
+                  {
+                    "id": 6,
+                    "name": "HeadOffice",
+                    "address": "Banepa, Kavre",
+                    "branchCode": "001",
+                    "bank": "TEST 2",
+                    "city": "Kathmandu",
+                    "checker": true,
+                    "maker": true,
+                    "state": "Province No. 3",
+                    "bankId": 6,
+                    "bankCode": "GORKHA",
+                    "cbsBranchCode": "001",
+                    "email": "bishnu_b3u@hotmail.com",
+                    "branchId": "GORKHA",
+                    "latitude": "",
+                    "longitude": "",
+                    "createdDate": "2017-10-24 06:32:42.0"
+                  },
+                  {
+                    "id": 7,
+                    "name": "HQ",
+                    "address": "New Baneshwor",
+                    "branchCode": "001",
+                    "bank": "Hillbird Saving & credit Cooperative Ltd.",
+                    "city": "Kathmandu",
+                    "checker": true,
+                    "maker": true,
+                    "state": "Province No. 3",
+                    "bankId": 7,
+                    "bankCode": "Hillbird",
+                    "cbsBranchCode": "001",
+                    "email": "sameer.khanal@threemonk.com",
+                    "branchId": "Hill bird HQ",
+                    "createdDate": "2017-12-03 04:15:30.0"
+                  },
+                  {
+                    "id": 12,
+                    "name": "Test Branch",
+                    "address": "Test Address",
+                    "branchCode": "001",
+                    "bank": "Progressive",
+                    "city": "Kathmandu",
+                    "checker": true,
+                    "maker": true,
+                    "state": "Province No. 3",
+                    "bankId": 12,
+                    "bankCode": "PRGG",
+                    "cbsBranchCode": "001",
+                    "email": "rustam.niraula@threemonk.com",
+                    "branchId": "PRGG001",
+                    "latitude": "82.898456132",
+                    "longitude": "54.89456132",
+                    "info": "wesxdrcftvgbhnzwzsexdcfvgbhnj",
+                    "createdDate": "2019-04-16 01:04:43.0"
+                  },
+                  {
+                    "id": 14,
+                    "name": "Head OFFICE",
+                    "address": "Dahachok Atirikta Hulak",
+                    "branchCode": "001",
+                    "bank": "PREMIUM UAT",
+                    "city": "Kathmandu",
+                    "checker": true,
+                    "maker": true,
+                    "state": "Province No. 3",
+                    "bankId": 83,
+                    "bankCode": "PREMIUM",
+                    "cbsBranchCode": "001",
+                    "email": "umeshgiriplay@gmail.com",
+                    "branchId": "1",
+                    "latitude": "11",
+                    "longitude": "11",
+                    "info": "111",
+                    "nchl": "12",
+                    "fax": "1111111111",
+                    "telephoneNumber": "9843731828",
+                    "branchManager": "11qwdascsd",
+                    "createdDate": "2021-06-30 15:44:19.0"
+                  },
+                  {
+                    "id": 11,
+                    "name": "Head Office",
+                    "address": "Civil Bank Address",
+                    "branchCode": "001",
+                    "bank": "test",
+                    "city": "Kathmandu",
+                    "checker": true,
+                    "maker": true,
+                    "state": "Province No. 3",
+                    "bankId": 11,
+                    "bankCode": "CIVIL_BANK",
+                    "cbsBranchCode": "001",
+                    "email": "rustam.niraula@threemonk.com",
+                    "branchId": "CIVIL001",
+                    "latitude": "80.51456465456",
+                    "longitude": "81.56456156456",
+                    "info": "wesxdrcftvgbhnzwzsexdcfvgbhnj",
+                    "createdDate": "2019-04-11 02:43:06.0"
+                  }
+                ],
+                "objects": null,
+                "currentPage": 1,
+                "pageList": [
+                  1,
+                  2,
+                  3,
+                  4
+                ],
+                "lastpage": 4,
+                "totalResults": 0
+              }
+            }
+          }
+  - name: user-bank
+    request:
+      url: http://localhost:8080/rest/bank/branch/list
+      method: GET
+    response:
+      status: 200
+      statusText: OK
+      headers:
+        - name: Access-Control-Allow-Origin
+          value: "*"
+        - name: Access-Control-Allow-Methods
+          value: GET, POST, PUT, DELETE, OPTIONS
+        - name: Access-Control-Allow-Headers
+          value: Content-Type, Authorization, X-Passkey-Token
+        - name: Access-Control-Allow-Credentials
+          value: "true"
+        - name: Access-Control-Max-Age
+          value: "3600"
+        - name: Allow
+          value: GET, HEAD, POST, PUT, DELETE, OPTIONS, PATCH
+        - name: X-Frame-Options
+          value: SAMEORIGIN
+        - name: Content-Type
+          value: application/json;charset=UTF-8
+        - name: Transfer-Encoding
+          value: chunked
+        - name: Date
+          value: Thu, 03 Dec 2026 11:31:43 GMT
+      body:
+        type: json
+        data: |-
+          {
+            "status": "Success",
+            "code": "M0000",
+            "message": "Bank branch list fetched successfully",
+            "details": null,
+            "detail": {
+              "bankId": 97,
+              "branchName": null,
+              "branchCode": null,
+              "pageData": {
+                "object": [
+                  {
+                    "id": 26,
+                    "name": "Copas",
+                    "address": "Kathmandu",
+                    "branchCode": "001",
+                    "bank": "Copas",
+                    "city": "Kathmandu",
+                    "checker": true,
+                    "maker": true,
+                    "state": "Province No. 3",
+                    "bankId": 97,
+                    "bankCode": "101",
+                    "cbsBranchCode": "001",
+                    "email": "Sandeep.mn10@gmail.com",
+                    "branchId": "12",
+                    "latitude": "12",
+                    "longitude": "213",
+                    "info": "1",
+                    "nchl": "101",
+                    "fax": "21",
+                    "telephoneNumber": "9840144921",
+                    "branchManager": "21",
+                    "createdDate": "2024-03-28 09:53:49.0"
+                  }
+                ],
+                "objects": null,
+                "currentPage": 1,
+                "pageList": [
+                  1
+                ],
+                "lastpage": 1,
+                "totalResults": 0
+              }
+            }
+          }

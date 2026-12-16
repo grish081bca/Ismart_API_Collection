@@ -1,0 +1,51 @@
+info:
+  name: edit-merchant
+  type: http
+  seq: 13
+
+http:
+  method: POST
+  url: http://localhost:8080/rest/merchant/edit
+  body:
+    type: json
+    data: "   {\r
+
+      \     \"id\": 3,\r
+
+      \     \"name\": \"Khalti\",\r
+
+      \     \"merchantCode\": \"KL\",\r
+
+      \     \"state\": \"Province No. 3\",\r
+
+      \     \"city\": \"Kathmandu\",\r
+
+      \     \"address\": \"New Baneshwor\",\r
+
+      \     \"description\": \"Khalti for merchant payment edited via REST\",\r
+
+      \     \"status\": \"Active\",\r
+
+      \     \"merchantType\": \"global_merchant\",\r
+
+      \     \"apiUrl\": \"https://uatservices.khalti.com/api\",\r
+
+      \     \"apiUsername\": \"infoo@devanasoft.com.np\",\r
+
+      \     \"apiPassword\": \"\",\r
+
+      \     \"extraField1\": \"C5KUkJA4XmhKF3w2JNdF\",\r
+
+      \     \"extraField2\": \"test_secret_key_1d29d207d34b4f73aa34cb24279b15c1\",\r
+
+      \     \"extraField3\": \"live_public_key_d34ed2a9c09f4657b925e3531d150b89\"\r
+
+      \   }"
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: false

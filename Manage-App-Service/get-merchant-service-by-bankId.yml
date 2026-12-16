@@ -1,0 +1,1817 @@
+info:
+  name: get-merchant-service-by-bankId
+  type: http
+  seq: 8
+
+http:
+  method: GET
+  url: http://localhost:8080/rest/appServiceManagement/merchantService/bank/1
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: false
+
+examples:
+  - name: success
+    request:
+      url: http://localhost:8080/rest/appServiceManagement/merchantService/bank/2
+      method: GET
+    response:
+      status: 200
+      statusText: OK
+      headers:
+        - name: Access-Control-Allow-Origin
+          value: "*"
+        - name: Access-Control-Allow-Methods
+          value: GET, POST, PUT, DELETE, OPTIONS
+        - name: Access-Control-Allow-Headers
+          value: Content-Type, Authorization, X-Passkey-Token
+        - name: Access-Control-Allow-Credentials
+          value: "true"
+        - name: Access-Control-Max-Age
+          value: "3600"
+        - name: Allow
+          value: GET, HEAD, POST, PUT, DELETE, OPTIONS, PATCH
+        - name: X-Frame-Options
+          value: SAMEORIGIN
+        - name: Content-Type
+          value: application/json;charset=UTF-8
+        - name: Transfer-Encoding
+          value: chunked
+        - name: Date
+          value: Wed, 02 Dec 2026 09:32:38 GMT
+      body:
+        type: json
+        data: |-
+          {
+            "status": "Success",
+            "code": "M0000",
+            "message": "Bank Merchant Services fetched successfully",
+            "details": null,
+            "detail": [
+              {
+                "id": 147,
+                "merchantServiceId": 1,
+                "merchantServiceName": "NCELL TOPUP",
+                "bankId": 2,
+                "bankName": "iSmart COOP, Damak, SWIFT: ISMART, CP: Channakya1",
+                "merchantId": 3,
+                "status": "Inactive",
+                "linkedBankName": null
+              },
+              {
+                "id": 148,
+                "merchantServiceId": 2,
+                "merchantServiceName": "NTC PREPAID TOPUP",
+                "bankId": 2,
+                "bankName": "iSmart COOP, Damak, SWIFT: ISMART, CP: Channakya1",
+                "merchantId": null,
+                "status": "Inactive",
+                "linkedBankName": null
+              },
+              {
+                "id": 149,
+                "merchantServiceId": 3,
+                "merchantServiceName": "NTC POSTPAID TOPUP",
+                "bankId": 2,
+                "bankName": "iSmart COOP, Damak, SWIFT: ISMART, CP: Channakya1",
+                "merchantId": null,
+                "status": "Inactive",
+                "linkedBankName": null
+              },
+              {
+                "id": 150,
+                "merchantServiceId": 4,
+                "merchantServiceName": "NEA",
+                "bankId": 2,
+                "bankName": "iSmart COOP, Damak, SWIFT: ISMART, CP: Channakya1",
+                "merchantId": null,
+                "status": "Inactive",
+                "linkedBankName": null
+              },
+              {
+                "id": 151,
+                "merchantServiceId": 5,
+                "merchantServiceName": "WORLD LINK",
+                "bankId": 2,
+                "bankName": "iSmart COOP, Damak, SWIFT: ISMART, CP: Channakya1",
+                "merchantId": 1,
+                "status": "Active",
+                "linkedBankName": null
+              },
+              {
+                "id": 152,
+                "merchantServiceId": 6,
+                "merchantServiceName": "SmartCell",
+                "bankId": 2,
+                "bankName": "iSmart COOP, Damak, SWIFT: ISMART, CP: Channakya1",
+                "merchantId": 1,
+                "status": "Active",
+                "linkedBankName": null
+              },
+              {
+                "id": 153,
+                "merchantServiceId": 7,
+                "merchantServiceName": "Dish home",
+                "bankId": 2,
+                "bankName": "iSmart COOP, Damak, SWIFT: ISMART, CP: Channakya1",
+                "merchantId": 1,
+                "status": "Active",
+                "linkedBankName": null
+              },
+              {
+                "id": 154,
+                "merchantServiceId": 8,
+                "merchantServiceName": "Vianet",
+                "bankId": 2,
+                "bankName": "iSmart COOP, Damak, SWIFT: ISMART, CP: Channakya1",
+                "merchantId": 1,
+                "status": "Active",
+                "linkedBankName": null
+              },
+              {
+                "id": 155,
+                "merchantServiceId": 9,
+                "merchantServiceName": "Airlines Ticket Booking",
+                "bankId": 2,
+                "bankName": "iSmart COOP, Damak, SWIFT: ISMART, CP: Channakya1",
+                "merchantId": 1,
+                "status": "Active",
+                "linkedBankName": null
+              },
+              {
+                "id": 156,
+                "merchantServiceId": 10,
+                "merchantServiceName": "demo2",
+                "bankId": 2,
+                "bankName": "iSmart COOP, Damak, SWIFT: ISMART, CP: Channakya1",
+                "merchantId": 1,
+                "status": "Active",
+                "linkedBankName": null
+              },
+              {
+                "id": 157,
+                "merchantServiceId": 11,
+                "merchantServiceName": "Khanepani",
+                "bankId": 2,
+                "bankName": "iSmart COOP, Damak, SWIFT: ISMART, CP: Channakya1",
+                "merchantId": 1,
+                "status": "Active",
+                "linkedBankName": null
+              },
+              {
+                "id": 158,
+                "merchantServiceId": 12,
+                "merchantServiceName": "SUBISU",
+                "bankId": 2,
+                "bankName": "iSmart COOP, Damak, SWIFT: ISMART, CP: Channakya1",
+                "merchantId": 1,
+                "status": "Active",
+                "linkedBankName": null
+              },
+              {
+                "id": 159,
+                "merchantServiceId": 13,
+                "merchantServiceName": "Movie",
+                "bankId": 2,
+                "bankName": "iSmart COOP, Damak, SWIFT: ISMART, CP: Channakya1",
+                "merchantId": 1,
+                "status": "Active",
+                "linkedBankName": null
+              },
+              {
+                "id": 160,
+                "merchantServiceId": 14,
+                "merchantServiceName": "Insurance",
+                "bankId": 2,
+                "bankName": "iSmart COOP, Damak, SWIFT: ISMART, CP: Channakya1",
+                "merchantId": 3,
+                "status": "Active",
+                "linkedBankName": null
+              },
+              {
+                "id": 161,
+                "merchantServiceId": 15,
+                "merchantServiceName": "KHINIPANI",
+                "bankId": 2,
+                "bankName": "iSmart COOP, Damak, SWIFT: ISMART, CP: Channakya1",
+                "merchantId": 3,
+                "status": "Active",
+                "linkedBankName": null
+              },
+              {
+                "id": 162,
+                "merchantServiceId": 30,
+                "merchantServiceName": "Arrownet",
+                "bankId": 2,
+                "bankName": "iSmart COOP, Damak, SWIFT: ISMART, CP: Channakya1",
+                "merchantId": 3,
+                "status": "Active",
+                "linkedBankName": null
+              },
+              {
+                "id": 163,
+                "merchantServiceId": 31,
+                "merchantServiceName": "Barahi Internet ",
+                "bankId": 2,
+                "bankName": "iSmart COOP, Damak, SWIFT: ISMART, CP: Channakya1",
+                "merchantId": 3,
+                "status": "Active",
+                "linkedBankName": null
+              },
+              {
+                "id": 164,
+                "merchantServiceId": 17,
+                "merchantServiceName": "KASPERSKY",
+                "bankId": 2,
+                "bankName": "iSmart COOP, Damak, SWIFT: ISMART, CP: Channakya1",
+                "merchantId": 3,
+                "status": "Active",
+                "linkedBankName": null
+              },
+              {
+                "id": 165,
+                "merchantServiceId": 18,
+                "merchantServiceName": "OYO",
+                "bankId": 2,
+                "bankName": "iSmart COOP, Damak, SWIFT: ISMART, CP: Channakya1",
+                "merchantId": 3,
+                "status": "Active",
+                "linkedBankName": null
+              },
+              {
+                "id": 166,
+                "merchantServiceId": 19,
+                "merchantServiceName": "HETAUDA_KHANIPANI",
+                "bankId": 2,
+                "bankName": "iSmart COOP, Damak, SWIFT: ISMART, CP: Channakya1",
+                "merchantId": 3,
+                "status": "Active",
+                "linkedBankName": null
+              },
+              {
+                "id": 167,
+                "merchantServiceId": 51,
+                "merchantServiceName": "test",
+                "bankId": 2,
+                "bankName": "iSmart COOP, Damak, SWIFT: ISMART, CP: Channakya1",
+                "merchantId": 3,
+                "status": "Active",
+                "linkedBankName": null
+              },
+              {
+                "id": 168,
+                "merchantServiceId": 21,
+                "merchantServiceName": "NET TV",
+                "bankId": 2,
+                "bankName": "iSmart COOP, Damak, SWIFT: ISMART, CP: Channakya1",
+                "merchantId": 3,
+                "status": "Active",
+                "linkedBankName": null
+              },
+              {
+                "id": 169,
+                "merchantServiceId": 22,
+                "merchantServiceName": "QPAY",
+                "bankId": 2,
+                "bankName": "iSmart COOP, Damak, SWIFT: ISMART, CP: Channakya1",
+                "merchantId": 3,
+                "status": "Active",
+                "linkedBankName": null
+              },
+              {
+                "id": 170,
+                "merchantServiceId": 23,
+                "merchantServiceName": "Bank Transfer",
+                "bankId": 2,
+                "bankName": "iSmart COOP, Damak, SWIFT: ISMART, CP: Channakya1",
+                "merchantId": 23,
+                "status": "Active",
+                "linkedBankName": null
+              },
+              {
+                "id": 171,
+                "merchantServiceId": 26,
+                "merchantServiceName": "nLoad",
+                "bankId": 2,
+                "bankName": "iSmart COOP, Damak, SWIFT: ISMART, CP: Channakya1",
+                "merchantId": 3,
+                "status": "Active",
+                "linkedBankName": null
+              },
+              {
+                "id": 172,
+                "merchantServiceId": 27,
+                "merchantServiceName": "Web Surfer  internet",
+                "bankId": 2,
+                "bankName": "iSmart COOP, Damak, SWIFT: ISMART, CP: Channakya1",
+                "merchantId": 3,
+                "status": "Active",
+                "linkedBankName": null
+              },
+              {
+                "id": 173,
+                "merchantServiceId": 28,
+                "merchantServiceName": "Classic Tech",
+                "bankId": 2,
+                "bankName": "iSmart COOP, Damak, SWIFT: ISMART, CP: Channakya1",
+                "merchantId": 3,
+                "status": "Active",
+                "linkedBankName": null
+              },
+              {
+                "id": 174,
+                "merchantServiceId": 29,
+                "merchantServiceName": "Techminds",
+                "bankId": 2,
+                "bankName": "iSmart COOP, Damak, SWIFT: ISMART, CP: Channakya1",
+                "merchantId": 3,
+                "status": "Active",
+                "linkedBankName": null
+              },
+              {
+                "id": 175,
+                "merchantServiceId": 32,
+                "merchantServiceName": "Broadlink Internet",
+                "bankId": 2,
+                "bankName": "iSmart COOP, Damak, SWIFT: ISMART, CP: Channakya1",
+                "merchantId": 3,
+                "status": "Active",
+                "linkedBankName": null
+              },
+              {
+                "id": 176,
+                "merchantServiceId": 33,
+                "merchantServiceName": "Reliant Techno",
+                "bankId": 2,
+                "bankName": "iSmart COOP, Damak, SWIFT: ISMART, CP: Channakya1",
+                "merchantId": 3,
+                "status": "Active",
+                "linkedBankName": null
+              },
+              {
+                "id": 177,
+                "merchantServiceId": 34,
+                "merchantServiceName": "Sunfarmer",
+                "bankId": 2,
+                "bankName": "iSmart COOP, Damak, SWIFT: ISMART, CP: Channakya1",
+                "merchantId": 3,
+                "status": "Active",
+                "linkedBankName": null
+              },
+              {
+                "id": 178,
+                "merchantServiceId": 38,
+                "merchantServiceName": "Virtual Network",
+                "bankId": 2,
+                "bankName": "iSmart COOP, Damak, SWIFT: ISMART, CP: Channakya1",
+                "merchantId": 3,
+                "status": "Active",
+                "linkedBankName": null
+              },
+              {
+                "id": 179,
+                "merchantServiceId": 39,
+                "merchantServiceName": "Web Network",
+                "bankId": 2,
+                "bankName": "iSmart COOP, Damak, SWIFT: ISMART, CP: Channakya1",
+                "merchantId": 3,
+                "status": "Active",
+                "linkedBankName": null
+              },
+              {
+                "id": 180,
+                "merchantServiceId": 37,
+                "merchantServiceName": "Royal Network",
+                "bankId": 2,
+                "bankName": "iSmart COOP, Damak, SWIFT: ISMART, CP: Channakya1",
+                "merchantId": 3,
+                "status": "Active",
+                "linkedBankName": null
+              },
+              {
+                "id": 181,
+                "merchantServiceId": 40,
+                "merchantServiceName": "Pokhara Internet",
+                "bankId": 2,
+                "bankName": "iSmart COOP, Damak, SWIFT: ISMART, CP: Channakya1",
+                "merchantId": 3,
+                "status": "Active",
+                "linkedBankName": null
+              },
+              {
+                "id": 182,
+                "merchantServiceId": 41,
+                "merchantServiceName": "East Link",
+                "bankId": 2,
+                "bankName": "iSmart COOP, Damak, SWIFT: ISMART, CP: Channakya1",
+                "merchantId": 3,
+                "status": "Active",
+                "linkedBankName": null
+              },
+              {
+                "id": 183,
+                "merchantServiceId": 42,
+                "merchantServiceName": "Alisha Communication",
+                "bankId": 2,
+                "bankName": "iSmart COOP, Damak, SWIFT: ISMART, CP: Channakya1",
+                "merchantId": 3,
+                "status": "Active",
+                "linkedBankName": null
+              },
+              {
+                "id": 184,
+                "merchantServiceId": 43,
+                "merchantServiceName": "Infonet",
+                "bankId": 2,
+                "bankName": "iSmart COOP, Damak, SWIFT: ISMART, CP: Channakya1",
+                "merchantId": 3,
+                "status": "Active",
+                "linkedBankName": null
+              },
+              {
+                "id": 185,
+                "merchantServiceId": 44,
+                "merchantServiceName": "Metro Link",
+                "bankId": 2,
+                "bankName": "iSmart COOP, Damak, SWIFT: ISMART, CP: Channakya1",
+                "merchantId": 3,
+                "status": "Active",
+                "linkedBankName": null
+              },
+              {
+                "id": 186,
+                "merchantServiceId": 45,
+                "merchantServiceName": "cdfgvbhjnk",
+                "bankId": 2,
+                "bankName": "iSmart COOP, Damak, SWIFT: ISMART, CP: Channakya1",
+                "merchantId": 3,
+                "status": "Active",
+                "linkedBankName": null
+              },
+              {
+                "id": 187,
+                "merchantServiceId": 46,
+                "merchantServiceName": "Sky Internet",
+                "bankId": 2,
+                "bankName": "iSmart COOP, Damak, SWIFT: ISMART, CP: Channakya1",
+                "merchantId": 3,
+                "status": "Active",
+                "linkedBankName": null
+              },
+              {
+                "id": 188,
+                "merchantServiceId": 47,
+                "merchantServiceName": "NT WiMax",
+                "bankId": 2,
+                "bankName": "iSmart COOP, Damak, SWIFT: ISMART, CP: Channakya1",
+                "merchantId": 3,
+                "status": "Active",
+                "linkedBankName": null
+              },
+              {
+                "id": 189,
+                "merchantServiceId": 48,
+                "merchantServiceName": "NT FTTH",
+                "bankId": 2,
+                "bankName": "iSmart COOP, Damak, SWIFT: ISMART, CP: Channakya1",
+                "merchantId": 13,
+                "status": "Active",
+                "linkedBankName": null
+              },
+              {
+                "id": 190,
+                "merchantServiceId": 49,
+                "merchantServiceName": "Loop Network",
+                "bankId": 2,
+                "bankName": "iSmart COOP, Damak, SWIFT: ISMART, CP: Channakya1",
+                "merchantId": 13,
+                "status": "Active",
+                "linkedBankName": null
+              },
+              {
+                "id": 191,
+                "merchantServiceId": 50,
+                "merchantServiceName": "PRABHU TV",
+                "bankId": 2,
+                "bankName": "iSmart COOP, Damak, SWIFT: ISMART, CP: Channakya1",
+                "merchantId": 13,
+                "status": "Active",
+                "linkedBankName": null
+              },
+              {
+                "id": 192,
+                "merchantServiceId": 73,
+                "merchantServiceName": "Credit Card Payment",
+                "bankId": 2,
+                "bankName": "iSmart COOP, Damak, SWIFT: ISMART, CP: Channakya1",
+                "merchantId": 13,
+                "status": "Active",
+                "linkedBankName": null
+              },
+              {
+                "id": 193,
+                "merchantServiceId": 52,
+                "merchantServiceName": "testgvyuhj",
+                "bankId": 2,
+                "bankName": "iSmart COOP, Damak, SWIFT: ISMART, CP: Channakya1",
+                "merchantId": 13,
+                "status": "Active",
+                "linkedBankName": null
+              },
+              {
+                "id": 194,
+                "merchantServiceId": 53,
+                "merchantServiceName": "Sky Tv",
+                "bankId": 2,
+                "bankName": "iSmart COOP, Damak, SWIFT: ISMART, CP: Channakya1",
+                "merchantId": 13,
+                "status": "Active",
+                "linkedBankName": null
+              },
+              {
+                "id": 195,
+                "merchantServiceId": 54,
+                "merchantServiceName": "Mero Tv",
+                "bankId": 2,
+                "bankName": "iSmart COOP, Damak, SWIFT: ISMART, CP: Channakya1",
+                "merchantId": 12,
+                "status": "Active",
+                "linkedBankName": null
+              },
+              {
+                "id": 196,
+                "merchantServiceId": 55,
+                "merchantServiceName": "Max Tv",
+                "bankId": 2,
+                "bankName": "iSmart COOP, Damak, SWIFT: ISMART, CP: Channakya1",
+                "merchantId": 14,
+                "status": "Active",
+                "linkedBankName": null
+              },
+              {
+                "id": 197,
+                "merchantServiceId": 56,
+                "merchantServiceName": "PRABHU TV OTT",
+                "bankId": 2,
+                "bankName": "iSmart COOP, Damak, SWIFT: ISMART, CP: Channakya1",
+                "merchantId": 14,
+                "status": "Active",
+                "linkedBankName": null
+              },
+              {
+                "id": 198,
+                "merchantServiceId": 57,
+                "merchantServiceName": "Sim Tv",
+                "bankId": 2,
+                "bankName": "iSmart COOP, Damak, SWIFT: ISMART, CP: Channakya1",
+                "merchantId": 14,
+                "status": "Active",
+                "linkedBankName": null
+              },
+              {
+                "id": 199,
+                "merchantServiceId": 58,
+                "merchantServiceName": "Ultranet Communication",
+                "bankId": 2,
+                "bankName": "iSmart COOP, Damak, SWIFT: ISMART, CP: Channakya1",
+                "merchantId": 14,
+                "status": "Active",
+                "linkedBankName": null
+              },
+              {
+                "id": 200,
+                "merchantServiceId": 59,
+                "merchantServiceName": "Nepal Life Insurance",
+                "bankId": 2,
+                "bankName": "iSmart COOP, Damak, SWIFT: ISMART, CP: Channakya1",
+                "merchantId": null,
+                "status": "Active",
+                "linkedBankName": null
+              },
+              {
+                "id": 201,
+                "merchantServiceId": 60,
+                "merchantServiceName": "Prabhu Life Insurance",
+                "bankId": 2,
+                "bankName": "iSmart COOP, Damak, SWIFT: ISMART, CP: Channakya1",
+                "merchantId": 14,
+                "status": "Active",
+                "linkedBankName": null
+              },
+              {
+                "id": 202,
+                "merchantServiceId": 61,
+                "merchantServiceName": "Reliance Life Insurance",
+                "bankId": 2,
+                "bankName": "iSmart COOP, Damak, SWIFT: ISMART, CP: Channakya1",
+                "merchantId": 12,
+                "status": "Active",
+                "linkedBankName": null
+              },
+              {
+                "id": 203,
+                "merchantServiceId": 62,
+                "merchantServiceName": "Sura Lilfe Insurance",
+                "bankId": 2,
+                "bankName": "iSmart COOP, Damak, SWIFT: ISMART, CP: Channakya1",
+                "merchantId": 12,
+                "status": "Active",
+                "linkedBankName": null
+              },
+              {
+                "id": 204,
+                "merchantServiceId": 63,
+                "merchantServiceName": "Jyoti Life Insurace",
+                "bankId": 2,
+                "bankName": "iSmart COOP, Damak, SWIFT: ISMART, CP: Channakya1",
+                "merchantId": 12,
+                "status": "Active",
+                "linkedBankName": null
+              },
+              {
+                "id": 205,
+                "merchantServiceId": 64,
+                "merchantServiceName": "Union Life Insurance",
+                "bankId": 2,
+                "bankName": "iSmart COOP, Damak, SWIFT: ISMART, CP: Channakya1",
+                "merchantId": 12,
+                "status": "Active",
+                "linkedBankName": null
+              },
+              {
+                "id": 206,
+                "merchantServiceId": 65,
+                "merchantServiceName": "Prabhu Insurance Non Life",
+                "bankId": 2,
+                "bankName": "iSmart COOP, Damak, SWIFT: ISMART, CP: Channakya1",
+                "merchantId": 12,
+                "status": "Active",
+                "linkedBankName": null
+              },
+              {
+                "id": 207,
+                "merchantServiceId": 66,
+                "merchantServiceName": "Premier Insurance",
+                "bankId": 2,
+                "bankName": "iSmart COOP, Damak, SWIFT: ISMART, CP: Channakya1",
+                "merchantId": 12,
+                "status": "Active",
+                "linkedBankName": null
+              },
+              {
+                "id": 208,
+                "merchantServiceId": 67,
+                "merchantServiceName": "Sagarmatha Insurance",
+                "bankId": 2,
+                "bankName": "iSmart COOP, Damak, SWIFT: ISMART, CP: Channakya1",
+                "merchantId": 12,
+                "status": "Active",
+                "linkedBankName": null
+              },
+              {
+                "id": 209,
+                "merchantServiceId": 68,
+                "merchantServiceName": "NLG Insurance",
+                "bankId": 2,
+                "bankName": "iSmart COOP, Damak, SWIFT: ISMART, CP: Channakya1",
+                "merchantId": 12,
+                "status": "Active",
+                "linkedBankName": null
+              },
+              {
+                "id": 210,
+                "merchantServiceId": 69,
+                "merchantServiceName": "Ajod Insurance",
+                "bankId": 2,
+                "bankName": "iSmart COOP, Damak, SWIFT: ISMART, CP: Channakya1",
+                "merchantId": 12,
+                "status": "Active",
+                "linkedBankName": null
+              },
+              {
+                "id": 211,
+                "merchantServiceId": 70,
+                "merchantServiceName": "General Insurance",
+                "bankId": 2,
+                "bankName": "iSmart COOP, Damak, SWIFT: ISMART, CP: Channakya1",
+                "merchantId": 12,
+                "status": "Active",
+                "linkedBankName": null
+              },
+              {
+                "id": 212,
+                "merchantServiceId": 71,
+                "merchantServiceName": "Siddhartha Insurance Non Life",
+                "bankId": 2,
+                "bankName": "iSmart COOP, Damak, SWIFT: ISMART, CP: Channakya1",
+                "merchantId": 12,
+                "status": "Active",
+                "linkedBankName": null
+              },
+              {
+                "id": 213,
+                "merchantServiceId": 72,
+                "merchantServiceName": "Himalayan General Insurance Non Life",
+                "bankId": 2,
+                "bankName": "iSmart COOP, Damak, SWIFT: ISMART, CP: Channakya1",
+                "merchantId": 13,
+                "status": "Active",
+                "linkedBankName": null
+              },
+              {
+                "id": 214,
+                "merchantServiceId": 75,
+                "merchantServiceName": "Ncell Data Pack",
+                "bankId": 2,
+                "bankName": "iSmart COOP, Damak, SWIFT: ISMART, CP: Channakya1",
+                "merchantId": 13,
+                "status": "Active",
+                "linkedBankName": null
+              },
+              {
+                "id": 215,
+                "merchantServiceId": 76,
+                "merchantServiceName": "Prabhu Capital/Demat",
+                "bankId": 2,
+                "bankName": "iSmart COOP, Damak, SWIFT: ISMART, CP: Channakya1",
+                "merchantId": 13,
+                "status": "Active",
+                "linkedBankName": null
+              },
+              {
+                "id": 216,
+                "merchantServiceId": 77,
+                "merchantServiceName": "Broker Payment",
+                "bankId": 2,
+                "bankName": "iSmart COOP, Damak, SWIFT: ISMART, CP: Channakya1",
+                "merchantId": 14,
+                "status": "Active",
+                "linkedBankName": null
+              },
+              {
+                "id": 217,
+                "merchantServiceId": 78,
+                "merchantServiceName": "First Link Internet",
+                "bankId": 2,
+                "bankName": "iSmart COOP, Damak, SWIFT: ISMART, CP: Channakya1",
+                "merchantId": 9,
+                "status": "Active",
+                "linkedBankName": null
+              },
+              {
+                "id": 218,
+                "merchantServiceId": 79,
+                "merchantServiceName": "REMITTANCE",
+                "bankId": 2,
+                "bankName": "iSmart COOP, Damak, SWIFT: ISMART, CP: Channakya1",
+                "merchantId": 9,
+                "status": "Active",
+                "linkedBankName": null
+              },
+              {
+                "id": 219,
+                "merchantServiceId": 80,
+                "merchantServiceName": "COOP TRANSFER",
+                "bankId": 2,
+                "bankName": "iSmart COOP, Damak, SWIFT: ISMART, CP: Channakya1",
+                "merchantId": 9,
+                "status": "Active",
+                "linkedBankName": null
+              },
+              {
+                "id": 222,
+                "merchantServiceId": 81,
+                "merchantServiceName": "Sunrise Capital/Demat",
+                "bankId": 2,
+                "bankName": "iSmart COOP, Damak, SWIFT: ISMART, CP: Channakya1",
+                "merchantId": 9,
+                "status": "Active",
+                "linkedBankName": null
+              },
+              {
+                "id": 225,
+                "merchantServiceId": 82,
+                "merchantServiceName": "Laxmi Capital/Demat",
+                "bankId": 2,
+                "bankName": "iSmart COOP, Damak, SWIFT: ISMART, CP: Channakya1",
+                "merchantId": 9,
+                "status": "Active",
+                "linkedBankName": null
+              },
+              {
+                "id": 228,
+                "merchantServiceId": 83,
+                "merchantServiceName": "Sanima Capital/Demat",
+                "bankId": 2,
+                "bankName": "iSmart COOP, Damak, SWIFT: ISMART, CP: Channakya1",
+                "merchantId": 9,
+                "status": "Active",
+                "linkedBankName": null
+              },
+              {
+                "id": 231,
+                "merchantServiceId": 84,
+                "merchantServiceName": "NIC Asia Capital/Demat",
+                "bankId": 2,
+                "bankName": "iSmart COOP, Damak, SWIFT: ISMART, CP: Channakya1",
+                "merchantId": 9,
+                "status": "Active",
+                "linkedBankName": null
+              },
+              {
+                "id": 234,
+                "merchantServiceId": 85,
+                "merchantServiceName": "Siddhartha  Capital/Demat",
+                "bankId": 2,
+                "bankName": "iSmart COOP, Damak, SWIFT: ISMART, CP: Channakya1",
+                "merchantId": 9,
+                "status": "Active",
+                "linkedBankName": null
+              },
+              {
+                "id": 237,
+                "merchantServiceId": 86,
+                "merchantServiceName": "Premier Securities Capital",
+                "bankId": 2,
+                "bankName": "iSmart COOP, Damak, SWIFT: ISMART, CP: Channakya1",
+                "merchantId": 9,
+                "status": "Active",
+                "linkedBankName": null
+              },
+              {
+                "id": 240,
+                "merchantServiceId": 87,
+                "merchantServiceName": "Primo Securities Capital",
+                "bankId": 2,
+                "bankName": "iSmart COOP, Damak, SWIFT: ISMART, CP: Channakya1",
+                "merchantId": 10,
+                "status": "Active",
+                "linkedBankName": null
+              },
+              {
+                "id": 243,
+                "merchantServiceId": 88,
+                "merchantServiceName": "Imperial Securities Capital",
+                "bankId": 2,
+                "bankName": "iSmart COOP, Damak, SWIFT: ISMART, CP: Channakya1",
+                "merchantId": 10,
+                "status": "Active",
+                "linkedBankName": null
+              },
+              {
+                "id": 246,
+                "merchantServiceId": 89,
+                "merchantServiceName": "Dipshikha Dhitopatra",
+                "bankId": 2,
+                "bankName": "iSmart COOP, Damak, SWIFT: ISMART, CP: Channakya1",
+                "merchantId": 10,
+                "status": "Active",
+                "linkedBankName": null
+              },
+              {
+                "id": 249,
+                "merchantServiceId": 90,
+                "merchantServiceName": "Civil Capital",
+                "bankId": 2,
+                "bankName": "iSmart COOP, Damak, SWIFT: ISMART, CP: Channakya1",
+                "merchantId": 9,
+                "status": "Active",
+                "linkedBankName": null
+              },
+              {
+                "id": 252,
+                "merchantServiceId": 91,
+                "merchantServiceName": "Online Securities",
+                "bankId": 2,
+                "bankName": "iSmart COOP, Damak, SWIFT: ISMART, CP: Channakya1",
+                "merchantId": 9,
+                "status": "Active",
+                "linkedBankName": null
+              },
+              {
+                "id": 255,
+                "merchantServiceId": 92,
+                "merchantServiceName": "Crystal Kanchanjunga",
+                "bankId": 2,
+                "bankName": "iSmart COOP, Damak, SWIFT: ISMART, CP: Channakya1",
+                "merchantId": 10,
+                "status": "Active",
+                "linkedBankName": null
+              },
+              {
+                "id": 258,
+                "merchantServiceId": 93,
+                "merchantServiceName": "Muktinath Capital",
+                "bankId": 2,
+                "bankName": "iSmart COOP, Damak, SWIFT: ISMART, CP: Channakya1",
+                "merchantId": 10,
+                "status": "Active",
+                "linkedBankName": null
+              },
+              {
+                "id": 261,
+                "merchantServiceId": 94,
+                "merchantServiceName": "Secured Securities",
+                "bankId": 2,
+                "bankName": "iSmart COOP, Damak, SWIFT: ISMART, CP: Channakya1",
+                "merchantId": 10,
+                "status": "Active",
+                "linkedBankName": null
+              },
+              {
+                "id": 264,
+                "merchantServiceId": 95,
+                "merchantServiceName": "National Merchant Banker",
+                "bankId": 2,
+                "bankName": "iSmart COOP, Damak, SWIFT: ISMART, CP: Channakya1",
+                "merchantId": 22,
+                "status": "Active",
+                "linkedBankName": null
+              },
+              {
+                "id": 267,
+                "merchantServiceId": 96,
+                "merchantServiceName": "Abc Securities",
+                "bankId": 2,
+                "bankName": "iSmart COOP, Damak, SWIFT: ISMART, CP: Channakya1",
+                "merchantId": 10,
+                "status": "Active",
+                "linkedBankName": null
+              },
+              {
+                "id": 270,
+                "merchantServiceId": 97,
+                "merchantServiceName": "Naasa  Securities",
+                "bankId": 2,
+                "bankName": "iSmart COOP, Damak, SWIFT: ISMART, CP: Channakya1",
+                "merchantId": 10,
+                "status": "Active",
+                "linkedBankName": null
+              },
+              {
+                "id": 273,
+                "merchantServiceId": 98,
+                "merchantServiceName": "South Asian Bulls Securities",
+                "bankId": 2,
+                "bankName": "iSmart COOP, Damak, SWIFT: ISMART, CP: Channakya1",
+                "merchantId": 12,
+                "status": "Active",
+                "linkedBankName": null
+              },
+              {
+                "id": 276,
+                "merchantServiceId": 99,
+                "merchantServiceName": "Himalayan Capital",
+                "bankId": 2,
+                "bankName": "iSmart COOP, Damak, SWIFT: ISMART, CP: Channakya1",
+                "merchantId": 8,
+                "status": "Active",
+                "linkedBankName": null
+              },
+              {
+                "id": 279,
+                "merchantServiceId": 100,
+                "merchantServiceName": "KCL Astute ",
+                "bankId": 2,
+                "bankName": "iSmart COOP, Damak, SWIFT: ISMART, CP: Channakya1",
+                "merchantId": 8,
+                "status": "Active",
+                "linkedBankName": null
+              },
+              {
+                "id": 282,
+                "merchantServiceId": 101,
+                "merchantServiceName": "Bhrikuti Stock",
+                "bankId": 2,
+                "bankName": "iSmart COOP, Damak, SWIFT: ISMART, CP: Channakya1",
+                "merchantId": 8,
+                "status": "Active",
+                "linkedBankName": null
+              },
+              {
+                "id": 285,
+                "merchantServiceId": 102,
+                "merchantServiceName": "Nabil Capital",
+                "bankId": 2,
+                "bankName": "iSmart COOP, Damak, SWIFT: ISMART, CP: Channakya1",
+                "merchantId": 8,
+                "status": "Active",
+                "linkedBankName": null
+              },
+              {
+                "id": 288,
+                "merchantServiceId": 103,
+                "merchantServiceName": "Nibl Capital",
+                "bankId": 2,
+                "bankName": "iSmart COOP, Damak, SWIFT: ISMART, CP: Channakya1",
+                "merchantId": 8,
+                "status": "Active",
+                "linkedBankName": null
+              },
+              {
+                "id": 291,
+                "merchantServiceId": 104,
+                "merchantServiceName": "Agrawal Securities",
+                "bankId": 2,
+                "bankName": "iSmart COOP, Damak, SWIFT: ISMART, CP: Channakya1",
+                "merchantId": 8,
+                "status": "Active",
+                "linkedBankName": null
+              },
+              {
+                "id": 294,
+                "merchantServiceId": 105,
+                "merchantServiceName": "Trishul Securities",
+                "bankId": 2,
+                "bankName": "iSmart COOP, Damak, SWIFT: ISMART, CP: Channakya1",
+                "merchantId": 8,
+                "status": "Active",
+                "linkedBankName": null
+              },
+              {
+                "id": 297,
+                "merchantServiceId": 106,
+                "merchantServiceName": "BOK Capital",
+                "bankId": 2,
+                "bankName": "iSmart COOP, Damak, SWIFT: ISMART, CP: Channakya1",
+                "merchantId": 8,
+                "status": "Active",
+                "linkedBankName": null
+              },
+              {
+                "id": 300,
+                "merchantServiceId": 107,
+                "merchantServiceName": "Deevyaa Securities",
+                "bankId": 2,
+                "bankName": "iSmart COOP, Damak, SWIFT: ISMART, CP: Channakya1",
+                "merchantId": 8,
+                "status": "Active",
+                "linkedBankName": null
+              },
+              {
+                "id": 303,
+                "merchantServiceId": 108,
+                "merchantServiceName": "Kumari Capital",
+                "bankId": 2,
+                "bankName": "iSmart COOP, Damak, SWIFT: ISMART, CP: Channakya1",
+                "merchantId": 8,
+                "status": "Active",
+                "linkedBankName": null
+              },
+              {
+                "id": 306,
+                "merchantServiceId": 109,
+                "merchantServiceName": "Dakshinkali Securities DEMAT ",
+                "bankId": 2,
+                "bankName": "iSmart COOP, Damak, SWIFT: ISMART, CP: Channakya1",
+                "merchantId": 8,
+                "status": "Active",
+                "linkedBankName": null
+              },
+              {
+                "id": 309,
+                "merchantServiceId": 110,
+                "merchantServiceName": " Dynamic Securities DEMAT ",
+                "bankId": 2,
+                "bankName": "iSmart COOP, Damak, SWIFT: ISMART, CP: Channakya1",
+                "merchantId": 12,
+                "status": "Active",
+                "linkedBankName": null
+              },
+              {
+                "id": 312,
+                "merchantServiceId": 111,
+                "merchantServiceName": "Kriti Capital",
+                "bankId": 2,
+                "bankName": "iSmart COOP, Damak, SWIFT: ISMART, CP: Channakya1",
+                "merchantId": 14,
+                "status": "Active",
+                "linkedBankName": null
+              },
+              {
+                "id": 315,
+                "merchantServiceId": 112,
+                "merchantServiceName": "Vision Securities",
+                "bankId": 2,
+                "bankName": "iSmart COOP, Damak, SWIFT: ISMART, CP: Channakya1",
+                "merchantId": 7,
+                "status": "Active",
+                "linkedBankName": null
+              },
+              {
+                "id": 318,
+                "merchantServiceId": 113,
+                "merchantServiceName": "Tootle",
+                "bankId": 2,
+                "bankName": "iSmart COOP, Damak, SWIFT: ISMART, CP: Channakya1",
+                "merchantId": 7,
+                "status": "Active",
+                "linkedBankName": null
+              },
+              {
+                "id": 321,
+                "merchantServiceId": 114,
+                "merchantServiceName": "REMITTANCE_INCOMMING",
+                "bankId": 2,
+                "bankName": "iSmart COOP, Damak, SWIFT: ISMART, CP: Channakya1",
+                "merchantId": 7,
+                "status": "Active",
+                "linkedBankName": null
+              },
+              {
+                "id": 324,
+                "merchantServiceId": 115,
+                "merchantServiceName": "Fonepay QR",
+                "bankId": 2,
+                "bankName": "iSmart COOP, Damak, SWIFT: ISMART, CP: Channakya1",
+                "merchantId": null,
+                "status": "Active",
+                "linkedBankName": null
+              },
+              {
+                "id": 327,
+                "merchantServiceId": 116,
+                "merchantServiceName": "ADSL UNLIMITED",
+                "bankId": 2,
+                "bankName": "iSmart COOP, Damak, SWIFT: ISMART, CP: Channakya1",
+                "merchantId": 7,
+                "status": "Active",
+                "linkedBankName": null
+              },
+              {
+                "id": 330,
+                "merchantServiceId": 117,
+                "merchantServiceName": "ADSL VOLUME",
+                "bankId": 2,
+                "bankName": "iSmart COOP, Damak, SWIFT: ISMART, CP: Channakya1",
+                "merchantId": 7,
+                "status": "Active",
+                "linkedBankName": null
+              },
+              {
+                "id": 333,
+                "merchantServiceId": 118,
+                "merchantServiceName": "PSTN (LANDLINE)",
+                "bankId": 2,
+                "bankName": "iSmart COOP, Damak, SWIFT: ISMART, CP: Channakya1",
+                "merchantId": 7,
+                "status": "Active",
+                "linkedBankName": null
+              },
+              {
+                "id": 447,
+                "merchantServiceId": 119,
+                "merchantServiceName": "Nepal DP DEMAT",
+                "bankId": 2,
+                "bankName": "iSmart COOP, Damak, SWIFT: ISMART, CP: Channakya1",
+                "merchantId": 7,
+                "status": "Active",
+                "linkedBankName": null
+              },
+              {
+                "id": 451,
+                "merchantServiceId": 120,
+                "merchantServiceName": "Nepal SBI Bank DEMAT",
+                "bankId": 2,
+                "bankName": "iSmart COOP, Damak, SWIFT: ISMART, CP: Channakya1",
+                "merchantId": 22,
+                "status": "Active",
+                "linkedBankName": null
+              },
+              {
+                "id": 455,
+                "merchantServiceId": 121,
+                "merchantServiceName": "Provident Merchant DEMAT",
+                "bankId": 2,
+                "bankName": "iSmart COOP, Damak, SWIFT: ISMART, CP: Channakya1",
+                "merchantId": 6,
+                "status": "Active",
+                "linkedBankName": null
+              },
+              {
+                "id": 459,
+                "merchantServiceId": 122,
+                "merchantServiceName": "Sewa Securities DEMAT",
+                "bankId": 2,
+                "bankName": "iSmart COOP, Damak, SWIFT: ISMART, CP: Channakya1",
+                "merchantId": 7,
+                "status": "Active",
+                "linkedBankName": null
+              },
+              {
+                "id": 463,
+                "merchantServiceId": 123,
+                "merchantServiceName": "NMB Capital DEMAT",
+                "bankId": 2,
+                "bankName": "iSmart COOP, Damak, SWIFT: ISMART, CP: Channakya1",
+                "merchantId": 6,
+                "status": "Active",
+                "linkedBankName": null
+              },
+              {
+                "id": 467,
+                "merchantServiceId": 124,
+                "merchantServiceName": "Wealth Management DEMAT",
+                "bankId": 2,
+                "bankName": "iSmart COOP, Damak, SWIFT: ISMART, CP: Channakya1",
+                "merchantId": 6,
+                "status": "Active",
+                "linkedBankName": null
+              },
+              {
+                "id": 471,
+                "merchantServiceId": 125,
+                "merchantServiceName": "Sundhara Securities DEMAT",
+                "bankId": 2,
+                "bankName": "iSmart COOP, Damak, SWIFT: ISMART, CP: Channakya1",
+                "merchantId": 6,
+                "status": "Active",
+                "linkedBankName": null
+              },
+              {
+                "id": 475,
+                "merchantServiceId": 126,
+                "merchantServiceName": "Revenue Payment",
+                "bankId": 2,
+                "bankName": "iSmart COOP, Damak, SWIFT: ISMART, CP: Channakya1",
+                "merchantId": 6,
+                "status": "Active",
+                "linkedBankName": null
+              },
+              {
+                "id": 479,
+                "merchantServiceId": 127,
+                "merchantServiceName": "Traffic Fine",
+                "bankId": 2,
+                "bankName": "iSmart COOP, Damak, SWIFT: ISMART, CP: Channakya1",
+                "merchantId": 6,
+                "status": "Active",
+                "linkedBankName": null
+              },
+              {
+                "id": 483,
+                "merchantServiceId": 128,
+                "merchantServiceName": "Fonepay QR Settlement",
+                "bankId": 2,
+                "bankName": "iSmart COOP, Damak, SWIFT: ISMART, CP: Channakya1",
+                "merchantId": 6,
+                "status": "Active",
+                "linkedBankName": null
+              },
+              {
+                "id": 487,
+                "merchantServiceId": 129,
+                "merchantServiceName": "WATERMARK",
+                "bankId": 2,
+                "bankName": "iSmart COOP, Damak, SWIFT: ISMART, CP: Channakya1",
+                "merchantId": 6,
+                "status": "Active",
+                "linkedBankName": null
+              },
+              {
+                "id": 491,
+                "merchantServiceId": 130,
+                "merchantServiceName": "erghe",
+                "bankId": 2,
+                "bankName": "iSmart COOP, Damak, SWIFT: ISMART, CP: Channakya1",
+                "merchantId": 6,
+                "status": "Active",
+                "linkedBankName": null
+              },
+              {
+                "id": 494,
+                "merchantServiceId": 131,
+                "merchantServiceName": "Market",
+                "bankId": 2,
+                "bankName": "iSmart COOP, Damak, SWIFT: ISMART, CP: Channakya1",
+                "merchantId": 6,
+                "status": "Active",
+                "linkedBankName": null
+              },
+              {
+                "id": 622,
+                "merchantServiceId": 132,
+                "merchantServiceName": "Bus Sewa",
+                "bankId": 2,
+                "bankName": "iSmart COOP, Damak, SWIFT: ISMART, CP: Channakya1",
+                "merchantId": 14,
+                "status": "Active",
+                "linkedBankName": null
+              },
+              {
+                "id": 627,
+                "merchantServiceId": 133,
+                "merchantServiceName": "Pathao",
+                "bankId": 2,
+                "bankName": "iSmart COOP, Damak, SWIFT: ISMART, CP: Channakya1",
+                "merchantId": 14,
+                "status": "Active",
+                "linkedBankName": null
+              },
+              {
+                "id": 632,
+                "merchantServiceId": 134,
+                "merchantServiceName": "Ntc Data Pack",
+                "bankId": 2,
+                "bankName": "iSmart COOP, Damak, SWIFT: ISMART, CP: Channakya1",
+                "merchantId": 14,
+                "status": "Active",
+                "linkedBankName": null
+              },
+              {
+                "id": 637,
+                "merchantServiceId": 135,
+                "merchantServiceName": "School Fee",
+                "bankId": 2,
+                "bankName": "iSmart COOP, Damak, SWIFT: ISMART, CP: Channakya1",
+                "merchantId": 14,
+                "status": "Active",
+                "linkedBankName": null
+              },
+              {
+                "id": 898,
+                "merchantServiceId": 136,
+                "merchantServiceName": "Neco Insurance",
+                "bankId": 2,
+                "bankName": "iSmart COOP, Damak, SWIFT: ISMART, CP: Channakya1",
+                "merchantId": 14,
+                "status": "Active",
+                "linkedBankName": null
+              },
+              {
+                "id": 905,
+                "merchantServiceId": 137,
+                "merchantServiceName": "Shikhar Insurance",
+                "bankId": 2,
+                "bankName": "iSmart COOP, Damak, SWIFT: ISMART, CP: Channakya1",
+                "merchantId": 5,
+                "status": "Active",
+                "linkedBankName": null
+              },
+              {
+                "id": 912,
+                "merchantServiceId": 138,
+                "merchantServiceName": "Prime Life Insurance",
+                "bankId": 2,
+                "bankName": "iSmart COOP, Damak, SWIFT: ISMART, CP: Channakya1",
+                "merchantId": 5,
+                "status": "Active",
+                "linkedBankName": null
+              },
+              {
+                "id": 919,
+                "merchantServiceId": 139,
+                "merchantServiceName": "Sanima Life Insurance",
+                "bankId": 2,
+                "bankName": "iSmart COOP, Damak, SWIFT: ISMART, CP: Channakya1",
+                "merchantId": 5,
+                "status": "Active",
+                "linkedBankName": null
+              },
+              {
+                "id": 926,
+                "merchantServiceId": 140,
+                "merchantServiceName": "Mahalaxmi Insurance",
+                "bankId": 2,
+                "bankName": "iSmart COOP, Damak, SWIFT: ISMART, CP: Channakya1",
+                "merchantId": 5,
+                "status": "Active",
+                "linkedBankName": null
+              },
+              {
+                "id": 933,
+                "merchantServiceId": 141,
+                "merchantServiceName": "Sanima General Insurance",
+                "bankId": 2,
+                "bankName": "iSmart COOP, Damak, SWIFT: ISMART, CP: Channakya1",
+                "merchantId": 5,
+                "status": "Active",
+                "linkedBankName": null
+              },
+              {
+                "id": 940,
+                "merchantServiceId": 142,
+                "merchantServiceName": "CRO",
+                "bankId": 2,
+                "bankName": "iSmart COOP, Damak, SWIFT: ISMART, CP: Channakya1",
+                "merchantId": 14,
+                "status": "Active",
+                "linkedBankName": null
+              },
+              {
+                "id": 947,
+                "merchantServiceId": 143,
+                "merchantServiceName": "Department Of Customs",
+                "bankId": 2,
+                "bankName": "iSmart COOP, Damak, SWIFT: ISMART, CP: Channakya1",
+                "merchantId": 15,
+                "status": "Active",
+                "linkedBankName": null
+              },
+              {
+                "id": 954,
+                "merchantServiceId": 144,
+                "merchantServiceName": "IRD",
+                "bankId": 2,
+                "bankName": "iSmart COOP, Damak, SWIFT: ISMART, CP: Channakya1",
+                "merchantId": 1,
+                "status": "Inactive",
+                "linkedBankName": null
+              },
+              {
+                "id": 961,
+                "merchantServiceId": 145,
+                "merchantServiceName": "Loksewa",
+                "bankId": 2,
+                "bankName": "iSmart COOP, Damak, SWIFT: ISMART, CP: Channakya1",
+                "merchantId": 4,
+                "status": "Active",
+                "linkedBankName": null
+              },
+              {
+                "id": 968,
+                "merchantServiceId": 146,
+                "merchantServiceName": "Passport",
+                "bankId": 2,
+                "bankName": "iSmart COOP, Damak, SWIFT: ISMART, CP: Channakya1",
+                "merchantId": 4,
+                "status": "Active",
+                "linkedBankName": null
+              },
+              {
+                "id": 1393,
+                "merchantServiceId": 147,
+                "merchantServiceName": "Market(AIMS_Shop)",
+                "bankId": 2,
+                "bankName": "iSmart COOP, Damak, SWIFT: ISMART, CP: Channakya1",
+                "merchantId": 4,
+                "status": "Active",
+                "linkedBankName": null
+              },
+              {
+                "id": 1684,
+                "merchantServiceId": 148,
+                "merchantServiceName": "Bluebook Renewal",
+                "bankId": 2,
+                "bankName": "iSmart COOP, Damak, SWIFT: ISMART, CP: Channakya1",
+                "merchantId": 4,
+                "status": "Active",
+                "linkedBankName": null
+              },
+              {
+                "id": 1696,
+                "merchantServiceId": 149,
+                "merchantServiceName": "Social Welfare Council",
+                "bankId": 2,
+                "bankName": "iSmart COOP, Damak, SWIFT: ISMART, CP: Channakya1",
+                "merchantId": 4,
+                "status": "Active",
+                "linkedBankName": null
+              },
+              {
+                "id": 1708,
+                "merchantServiceId": 150,
+                "merchantServiceName": "Social Security Fund",
+                "bankId": 2,
+                "bankName": "iSmart COOP, Damak, SWIFT: ISMART, CP: Channakya1",
+                "merchantId": 1,
+                "status": "Active",
+                "linkedBankName": null
+              },
+              {
+                "id": 1720,
+                "merchantServiceId": 151,
+                "merchantServiceName": "CIT Pension",
+                "bankId": 2,
+                "bankName": "iSmart COOP, Damak, SWIFT: ISMART, CP: Channakya1",
+                "merchantId": 1,
+                "status": "Active",
+                "linkedBankName": null
+              },
+              {
+                "id": 1732,
+                "merchantServiceId": 152,
+                "merchantServiceName": "Midas Education",
+                "bankId": 2,
+                "bankName": "iSmart COOP, Damak, SWIFT: ISMART, CP: Channakya1",
+                "merchantId": 1,
+                "status": "Active",
+                "linkedBankName": null
+              },
+              {
+                "id": 1744,
+                "merchantServiceId": 153,
+                "merchantServiceName": "Connect Plus Education",
+                "bankId": 2,
+                "bankName": "iSmart COOP, Damak, SWIFT: ISMART, CP: Channakya1",
+                "merchantId": 1,
+                "status": "Active",
+                "linkedBankName": null
+              },
+              {
+                "id": 1756,
+                "merchantServiceId": 154,
+                "merchantServiceName": "Bright Free payment",
+                "bankId": 2,
+                "bankName": "iSmart COOP, Damak, SWIFT: ISMART, CP: Channakya1",
+                "merchantId": 1,
+                "status": "Active",
+                "linkedBankName": null
+              },
+              {
+                "id": 1768,
+                "merchantServiceId": 155,
+                "merchantServiceName": "ESewa Load to Coop",
+                "bankId": 2,
+                "bankName": "iSmart COOP, Damak, SWIFT: ISMART, CP: Channakya1",
+                "merchantId": 1,
+                "status": "Active",
+                "linkedBankName": null
+              },
+              {
+                "id": 1780,
+                "merchantServiceId": 156,
+                "merchantServiceName": "Teachers Service Commission",
+                "bankId": 2,
+                "bankName": "iSmart COOP, Damak, SWIFT: ISMART, CP: Channakya1",
+                "merchantId": 1,
+                "status": "Active",
+                "linkedBankName": null
+              },
+              {
+                "id": 1792,
+                "merchantServiceId": 157,
+                "merchantServiceName": "Department of Consular Services Attestation Payment",
+                "bankId": 2,
+                "bankName": "iSmart COOP, Damak, SWIFT: ISMART, CP: Channakya1",
+                "merchantId": null,
+                "status": "Active",
+                "linkedBankName": null
+              },
+              {
+                "id": 1804,
+                "merchantServiceId": 158,
+                "merchantServiceName": "No Objection Letter",
+                "bankId": 2,
+                "bankName": "iSmart COOP, Damak, SWIFT: ISMART, CP: Channakya1",
+                "merchantId": null,
+                "status": "Active",
+                "linkedBankName": null
+              },
+              {
+                "id": 1816,
+                "merchantServiceId": 159,
+                "merchantServiceName": "Department of Information and Broadcasting",
+                "bankId": 2,
+                "bankName": "iSmart COOP, Damak, SWIFT: ISMART, CP: Channakya1",
+                "merchantId": 1,
+                "status": "Active",
+                "linkedBankName": null
+              },
+              {
+                "id": 1828,
+                "merchantServiceId": 160,
+                "merchantServiceName": "Merokitta Survey Department",
+                "bankId": 2,
+                "bankName": "iSmart COOP, Damak, SWIFT: ISMART, CP: Channakya1",
+                "merchantId": 1,
+                "status": "Active",
+                "linkedBankName": null
+              },
+              {
+                "id": 1840,
+                "merchantServiceId": 161,
+                "merchantServiceName": "Kathmandu Upatyaka Khanepani",
+                "bankId": 2,
+                "bankName": "iSmart COOP, Damak, SWIFT: ISMART, CP: Channakya1",
+                "merchantId": 1,
+                "status": "Active",
+                "linkedBankName": null
+              },
+              {
+                "id": 1852,
+                "merchantServiceId": 162,
+                "merchantServiceName": "Local Government Payment",
+                "bankId": 2,
+                "bankName": "iSmart COOP, Damak, SWIFT: ISMART, CP: Channakya1",
+                "merchantId": 1,
+                "status": "Active",
+                "linkedBankName": null
+              },
+              {
+                "id": 1864,
+                "merchantServiceId": 163,
+                "merchantServiceName": "CG Communication",
+                "bankId": 2,
+                "bankName": "iSmart COOP, Damak, SWIFT: ISMART, CP: Channakya1",
+                "merchantId": 1,
+                "status": "Active",
+                "linkedBankName": null
+              },
+              {
+                "id": 1876,
+                "merchantServiceId": 164,
+                "merchantServiceName": "FIFA WorldCup NETTV",
+                "bankId": 2,
+                "bankName": "iSmart COOP, Damak, SWIFT: ISMART, CP: Channakya1",
+                "merchantId": 16,
+                "status": "Active",
+                "linkedBankName": null
+              },
+              {
+                "id": 1888,
+                "merchantServiceId": 165,
+                "merchantServiceName": "FIFA WorldCup DishHome",
+                "bankId": 2,
+                "bankName": "iSmart COOP, Damak, SWIFT: ISMART, CP: Channakya1",
+                "merchantId": 1,
+                "status": "Active",
+                "linkedBankName": null
+              },
+              {
+                "id": 1900,
+                "merchantServiceId": 166,
+                "merchantServiceName": "Load from NCHL",
+                "bankId": 2,
+                "bankName": "iSmart COOP, Damak, SWIFT: ISMART, CP: Channakya1",
+                "merchantId": 1,
+                "status": "Active",
+                "linkedBankName": null
+              },
+              {
+                "id": 1912,
+                "merchantServiceId": 167,
+                "merchantServiceName": "Direct Incomming Remittance",
+                "bankId": 2,
+                "bankName": "iSmart COOP, Damak, SWIFT: ISMART, CP: Channakya1",
+                "merchantId": 1,
+                "status": "Active",
+                "linkedBankName": null
+              },
+              {
+                "id": 1921,
+                "merchantServiceId": 168,
+                "merchantServiceName": "ESEWA_QR_SETTLEMENT",
+                "bankId": 2,
+                "bankName": "iSmart COOP, Damak, SWIFT: ISMART, CP: Channakya1",
+                "merchantId": 1,
+                "status": "Active",
+                "linkedBankName": null
+              },
+              {
+                "id": 3377,
+                "merchantServiceId": 169,
+                "merchantServiceName": "Nepal Remittance",
+                "bankId": 2,
+                "bankName": "iSmart COOP, Damak, SWIFT: ISMART, CP: Channakya1",
+                "merchantId": null,
+                "status": "Active",
+                "linkedBankName": null
+              },
+              {
+                "id": 3713,
+                "merchantServiceId": 170,
+                "merchantServiceName": "Load from MYPAY",
+                "bankId": 2,
+                "bankName": "iSmart COOP, Damak, SWIFT: ISMART, CP: Channakya1",
+                "merchantId": 1,
+                "status": "Active",
+                "linkedBankName": null
+              },
+              {
+                "id": 4543,
+                "merchantServiceId": 171,
+                "merchantServiceName": "NepalQr",
+                "bankId": 2,
+                "bankName": "iSmart COOP, Damak, SWIFT: ISMART, CP: Channakya1",
+                "merchantId": 24,
+                "status": "Active",
+                "linkedBankName": null
+              },
+              {
+                "id": 4561,
+                "merchantServiceId": 172,
+                "merchantServiceName": "LoadFromNepalPay",
+                "bankId": 2,
+                "bankName": "iSmart COOP, Damak, SWIFT: ISMART, CP: Channakya1",
+                "merchantId": 1,
+                "status": "Active",
+                "linkedBankName": null
+              },
+              {
+                "id": 4910,
+                "merchantServiceId": 173,
+                "merchantServiceName": "Kalimati Rent Payment",
+                "bankId": 2,
+                "bankName": "iSmart COOP, Damak, SWIFT: ISMART, CP: Channakya1",
+                "merchantId": 23,
+                "status": "Active",
+                "linkedBankName": null
+              },
+              {
+                "id": 5096,
+                "merchantServiceId": 174,
+                "merchantServiceName": "SCTSMARTQR",
+                "bankId": 2,
+                "bankName": "iSmart COOP, Damak, SWIFT: ISMART, CP: Channakya1",
+                "merchantId": null,
+                "status": "Active",
+                "linkedBankName": null
+              },
+              {
+                "id": 5117,
+                "merchantServiceId": 175,
+                "merchantServiceName": "surya_jyoti_life",
+                "bankId": 2,
+                "bankName": "iSmart COOP, Damak, SWIFT: ISMART, CP: Channakya1",
+                "merchantId": null,
+                "status": "Active",
+                "linkedBankName": null
+              },
+              {
+                "id": 5138,
+                "merchantServiceId": 176,
+                "merchantServiceName": "CellPay_LOAD",
+                "bankId": 2,
+                "bankName": "iSmart COOP, Damak, SWIFT: ISMART, CP: Channakya1",
+                "merchantId": null,
+                "status": "Active",
+                "linkedBankName": null
+              },
+              {
+                "id": 5159,
+                "merchantServiceId": 177,
+                "merchantServiceName": "LOAD_ESEWA",
+                "bankId": 2,
+                "bankName": "iSmart COOP, Damak, SWIFT: ISMART, CP: Channakya1",
+                "merchantId": null,
+                "status": "Active",
+                "linkedBankName": null
+              },
+              {
+                "id": 5180,
+                "merchantServiceId": 178,
+                "merchantServiceName": "fifa_worldcup_dishhome_go",
+                "bankId": 2,
+                "bankName": "iSmart COOP, Damak, SWIFT: ISMART, CP: Channakya1",
+                "merchantId": null,
+                "status": "Active",
+                "linkedBankName": null
+              },
+              {
+                "id": 5201,
+                "merchantServiceId": 179,
+                "merchantServiceName": "SMARTQR",
+                "bankId": 2,
+                "bankName": "iSmart COOP, Damak, SWIFT: ISMART, CP: Channakya1",
+                "merchantId": 5,
+                "status": "Active",
+                "linkedBankName": null
+              }
+            ]
+          }
+  - name: invalid-bank-id
+    request:
+      url: http://localhost:8080/rest/appServiceManagement/merchantService/bank/0
+      method: GET
+    response:
+      status: 200
+      statusText: OK
+      headers:
+        - name: Access-Control-Allow-Origin
+          value: "*"
+        - name: Access-Control-Allow-Methods
+          value: GET, POST, PUT, DELETE, OPTIONS
+        - name: Access-Control-Allow-Headers
+          value: Content-Type, Authorization, X-Passkey-Token
+        - name: Access-Control-Allow-Credentials
+          value: "true"
+        - name: Access-Control-Max-Age
+          value: "3600"
+        - name: Allow
+          value: GET, HEAD, POST, PUT, DELETE, OPTIONS, PATCH
+        - name: X-Frame-Options
+          value: SAMEORIGIN
+        - name: Content-Type
+          value: application/json;charset=UTF-8
+        - name: Transfer-Encoding
+          value: chunked
+        - name: Date
+          value: Wed, 02 Dec 2026 09:32:57 GMT
+        - name: Connection
+          value: close
+      body:
+        type: json
+        data: |-
+          {
+            "status": "Bad Request",
+            "code": "M0004",
+            "message": "Bank id is not valid",
+            "details": null,
+            "detail": null
+          }

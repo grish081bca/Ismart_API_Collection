@@ -1,0 +1,1777 @@
+info:
+  name: get-bank-sms-service
+  type: http
+  seq: 9
+
+http:
+  method: GET
+  url: http://localhost:8080/rest/appServiceManagement/smsService/bank/1
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: false
+
+examples:
+  - name: success
+    request:
+      url: http://localhost:8080/rest/appServiceManagement/smsService/bank/1
+      method: GET
+    response:
+      status: 200
+      statusText: OK
+      headers:
+        - name: Access-Control-Allow-Origin
+          value: "*"
+        - name: Access-Control-Allow-Methods
+          value: GET, POST, PUT, DELETE, OPTIONS
+        - name: Access-Control-Allow-Headers
+          value: Content-Type, Authorization, X-Passkey-Token
+        - name: Access-Control-Allow-Credentials
+          value: "true"
+        - name: Access-Control-Max-Age
+          value: "3600"
+        - name: Allow
+          value: GET, HEAD, POST, PUT, DELETE, OPTIONS, PATCH
+        - name: X-Frame-Options
+          value: SAMEORIGIN
+        - name: Content-Type
+          value: application/json;charset=UTF-8
+        - name: Transfer-Encoding
+          value: chunked
+        - name: Date
+          value: Wed, 02 Dec 2026 09:51:59 GMT
+      body:
+        type: json
+        data: |-
+          {
+            "status": "Success",
+            "code": "M0000",
+            "message": "Bank SMS Service settings fetched successfully.",
+            "details": null,
+            "detail": [
+              {
+                "id": 94,
+                "bankId": 1,
+                "bankName": "Navajeevan Coop",
+                "merchantServiceId": 110,
+                "merchantServiceName": " Dynamic Securities DEMAT ",
+                "uniqueIdentifier": "dynamic_securities_demat",
+                "merchantId": null,
+                "status": "Active"
+              },
+              {
+                "id": 80,
+                "bankId": 1,
+                "bankName": "Navajeevan Coop",
+                "merchantServiceId": 96,
+                "merchantServiceName": "Abc Securities",
+                "uniqueIdentifier": "abc_securities_capital_demat",
+                "merchantId": null,
+                "status": "Active"
+              },
+              {
+                "id": 100,
+                "bankId": 1,
+                "bankName": "Navajeevan Coop",
+                "merchantServiceId": 116,
+                "merchantServiceName": "ADSL UNLIMITED",
+                "uniqueIdentifier": "adslu_online_topup",
+                "merchantId": null,
+                "status": "Active"
+              },
+              {
+                "id": 101,
+                "bankId": 1,
+                "bankName": "Navajeevan Coop",
+                "merchantServiceId": 117,
+                "merchantServiceName": "ADSL VOLUME",
+                "uniqueIdentifier": "adslv_online_topup",
+                "merchantId": null,
+                "status": "Active"
+              },
+              {
+                "id": 88,
+                "bankId": 1,
+                "bankName": "Navajeevan Coop",
+                "merchantServiceId": 104,
+                "merchantServiceName": "Agrawal Securities",
+                "uniqueIdentifier": "agrawal_securities_demat",
+                "merchantId": null,
+                "status": "Active"
+              },
+              {
+                "id": 152,
+                "bankId": 1,
+                "bankName": "Navajeevan Coop",
+                "merchantServiceId": 9,
+                "merchantServiceName": "Airlines Ticket Booking",
+                "uniqueIdentifier": "ARS",
+                "merchantId": null,
+                "status": "Active"
+              },
+              {
+                "id": 55,
+                "bankId": 1,
+                "bankName": "Navajeevan Coop",
+                "merchantServiceId": 69,
+                "merchantServiceName": "Ajod Insurance",
+                "uniqueIdentifier": "ajod_insurance",
+                "merchantId": null,
+                "status": "Active"
+              },
+              {
+                "id": 28,
+                "bankId": 1,
+                "bankName": "Navajeevan Coop",
+                "merchantServiceId": 42,
+                "merchantServiceName": "Alisha Communication",
+                "uniqueIdentifier": "alisha_topup",
+                "merchantId": null,
+                "status": "Active"
+              },
+              {
+                "id": 7,
+                "bankId": 1,
+                "bankName": "Navajeevan Coop",
+                "merchantServiceId": 30,
+                "merchantServiceName": "Arrownet",
+                "uniqueIdentifier": "arrownet_topup",
+                "merchantId": null,
+                "status": "Active"
+              },
+              {
+                "id": 15,
+                "bankId": 1,
+                "bankName": "Navajeevan Coop",
+                "merchantServiceId": 23,
+                "merchantServiceName": "Bank Transfer",
+                "uniqueIdentifier": "NCHL",
+                "merchantId": null,
+                "status": "Active"
+              },
+              {
+                "id": 8,
+                "bankId": 1,
+                "bankName": "Navajeevan Coop",
+                "merchantServiceId": 31,
+                "merchantServiceName": "Barahi Internet ",
+                "uniqueIdentifier": "barahi_topup",
+                "merchantId": null,
+                "status": "Active"
+              },
+              {
+                "id": 85,
+                "bankId": 1,
+                "bankName": "Navajeevan Coop",
+                "merchantServiceId": 101,
+                "merchantServiceName": "Bhrikuti Stock",
+                "uniqueIdentifier": " bhrikuti_capital_dema",
+                "merchantId": null,
+                "status": "Active"
+              },
+              {
+                "id": 132,
+                "bankId": 1,
+                "bankName": "Navajeevan Coop",
+                "merchantServiceId": 148,
+                "merchantServiceName": "Bluebook Renewal",
+                "uniqueIdentifier": "bluebook_renewal",
+                "merchantId": null,
+                "status": "Active"
+              },
+              {
+                "id": 90,
+                "bankId": 1,
+                "bankName": "Navajeevan Coop",
+                "merchantServiceId": 106,
+                "merchantServiceName": "BOK Capital",
+                "uniqueIdentifier": "bok_capital_demat",
+                "merchantId": null,
+                "status": "Active"
+              },
+              {
+                "id": 138,
+                "bankId": 1,
+                "bankName": "Navajeevan Coop",
+                "merchantServiceId": 154,
+                "merchantServiceName": "Bright Free payment",
+                "uniqueIdentifier": "bright_school_fee",
+                "merchantId": null,
+                "status": "Active"
+              },
+              {
+                "id": 20,
+                "bankId": 1,
+                "bankName": "Navajeevan Coop",
+                "merchantServiceId": 32,
+                "merchantServiceName": "Broadlink Internet",
+                "uniqueIdentifier": "broadlink_topup",
+                "merchantId": null,
+                "status": "Active"
+              },
+              {
+                "id": 61,
+                "bankId": 1,
+                "bankName": "Navajeevan Coop",
+                "merchantServiceId": 77,
+                "merchantServiceName": "Broker Payment",
+                "uniqueIdentifier": "broker_payment",
+                "merchantId": null,
+                "status": "Active"
+              },
+              {
+                "id": 116,
+                "bankId": 1,
+                "bankName": "Navajeevan Coop",
+                "merchantServiceId": 132,
+                "merchantServiceName": "Bus Sewa",
+                "uniqueIdentifier": "bus_sewa",
+                "merchantId": null,
+                "status": "Active"
+              },
+              {
+                "id": 31,
+                "bankId": 1,
+                "bankName": "Navajeevan Coop",
+                "merchantServiceId": 45,
+                "merchantServiceName": "cdfgvbhjnk",
+                "uniqueIdentifier": "cdfgvbhjnk",
+                "merchantId": null,
+                "status": "Active"
+              },
+              {
+                "id": 169,
+                "bankId": 1,
+                "bankName": "Navajeevan Coop",
+                "merchantServiceId": 176,
+                "merchantServiceName": "CellPay_LOAD",
+                "uniqueIdentifier": "CellPay_LOAD",
+                "merchantId": null,
+                "status": "Active"
+              },
+              {
+                "id": 156,
+                "bankId": 1,
+                "bankName": "Navajeevan Coop",
+                "merchantServiceId": 163,
+                "merchantServiceName": "CG Communication",
+                "uniqueIdentifier": "cgnet_topup",
+                "merchantId": null,
+                "status": "Active"
+              },
+              {
+                "id": 135,
+                "bankId": 1,
+                "bankName": "Navajeevan Coop",
+                "merchantServiceId": 151,
+                "merchantServiceName": "CIT Pension",
+                "uniqueIdentifier": "cit_pension_yojana",
+                "merchantId": null,
+                "status": "Active"
+              },
+              {
+                "id": 74,
+                "bankId": 1,
+                "bankName": "Navajeevan Coop",
+                "merchantServiceId": 90,
+                "merchantServiceName": "Civil Capital",
+                "uniqueIdentifier": "civil_capital_demat",
+                "merchantId": null,
+                "status": "Active"
+              },
+              {
+                "id": 18,
+                "bankId": 1,
+                "bankName": "Navajeevan Coop",
+                "merchantServiceId": 28,
+                "merchantServiceName": "Classic Tech",
+                "uniqueIdentifier": "classictech_topup",
+                "merchantId": null,
+                "status": "Active"
+              },
+              {
+                "id": 137,
+                "bankId": 1,
+                "bankName": "Navajeevan Coop",
+                "merchantServiceId": 153,
+                "merchantServiceName": "Connect Plus Education",
+                "uniqueIdentifier": "connect_plus_school",
+                "merchantId": null,
+                "status": "Active"
+              },
+              {
+                "id": 64,
+                "bankId": 1,
+                "bankName": "Navajeevan Coop",
+                "merchantServiceId": 80,
+                "merchantServiceName": "COOP TRANSFER",
+                "uniqueIdentifier": "coop_transfer",
+                "merchantId": null,
+                "status": "Active"
+              },
+              {
+                "id": 37,
+                "bankId": 1,
+                "bankName": "Navajeevan Coop",
+                "merchantServiceId": 73,
+                "merchantServiceName": "Credit Card Payment",
+                "uniqueIdentifier": "credit_card_payment",
+                "merchantId": null,
+                "status": "Active"
+              },
+              {
+                "id": 126,
+                "bankId": 1,
+                "bankName": "Navajeevan Coop",
+                "merchantServiceId": 142,
+                "merchantServiceName": "CRO",
+                "uniqueIdentifier": "government_cro_payment",
+                "merchantId": null,
+                "status": "Active"
+              },
+              {
+                "id": 76,
+                "bankId": 1,
+                "bankName": "Navajeevan Coop",
+                "merchantServiceId": 92,
+                "merchantServiceName": "Crystal Kanchanjunga",
+                "uniqueIdentifier": "crystal_kanchanjunga_capital_demat",
+                "merchantId": null,
+                "status": "Active"
+              },
+              {
+                "id": 93,
+                "bankId": 1,
+                "bankName": "Navajeevan Coop",
+                "merchantServiceId": 109,
+                "merchantServiceName": "Dakshinkali Securities DEMAT ",
+                "uniqueIdentifier": "dakshinkali_securities_demat",
+                "merchantId": null,
+                "status": "Active"
+              },
+              {
+                "id": 91,
+                "bankId": 1,
+                "bankName": "Navajeevan Coop",
+                "merchantServiceId": 107,
+                "merchantServiceName": "Deevyaa Securities",
+                "uniqueIdentifier": "deevyaa_securities_demat",
+                "merchantId": null,
+                "status": "Active"
+              },
+              {
+                "id": 153,
+                "bankId": 1,
+                "bankName": "Navajeevan Coop",
+                "merchantServiceId": 10,
+                "merchantServiceName": "demo2",
+                "uniqueIdentifier": "demo2",
+                "merchantId": null,
+                "status": "Active"
+              },
+              {
+                "id": 141,
+                "bankId": 1,
+                "bankName": "Navajeevan Coop",
+                "merchantServiceId": 157,
+                "merchantServiceName": "Department of Consular Services Attestation Payment",
+                "uniqueIdentifier": "government_department_of_consular_services_attestation_payment",
+                "merchantId": null,
+                "status": "Active"
+              },
+              {
+                "id": 127,
+                "bankId": 1,
+                "bankName": "Navajeevan Coop",
+                "merchantServiceId": 143,
+                "merchantServiceName": "Department Of Customs",
+                "uniqueIdentifier": "government_doc_payment",
+                "merchantId": null,
+                "status": "Active"
+              },
+              {
+                "id": 143,
+                "bankId": 1,
+                "bankName": "Navajeevan Coop",
+                "merchantServiceId": 159,
+                "merchantServiceName": "Department of Information and Broadcasting",
+                "uniqueIdentifier": "government_department_of_information_and_broadcasting",
+                "merchantId": null,
+                "status": "Active"
+              },
+              {
+                "id": 73,
+                "bankId": 1,
+                "bankName": "Navajeevan Coop",
+                "merchantServiceId": 89,
+                "merchantServiceName": "Dipshikha Dhitopatra",
+                "uniqueIdentifier": "dipshikha_capital_demat",
+                "merchantId": null,
+                "status": "Active"
+              },
+              {
+                "id": 160,
+                "bankId": 1,
+                "bankName": "Navajeevan Coop",
+                "merchantServiceId": 167,
+                "merchantServiceName": "Direct Incomming Remittance",
+                "uniqueIdentifier": "DIRECT_REMITTANCE_INCOMMING",
+                "merchantId": null,
+                "status": "Active"
+              },
+              {
+                "id": 150,
+                "bankId": 1,
+                "bankName": "Navajeevan Coop",
+                "merchantServiceId": 7,
+                "merchantServiceName": "Dish home",
+                "uniqueIdentifier": "dishhome_online_topup",
+                "merchantId": null,
+                "status": "Active"
+              },
+              {
+                "id": 27,
+                "bankId": 1,
+                "bankName": "Navajeevan Coop",
+                "merchantServiceId": 41,
+                "merchantServiceName": "East Link",
+                "uniqueIdentifier": "eastlink_topup",
+                "merchantId": null,
+                "status": "Active"
+              },
+              {
+                "id": 114,
+                "bankId": 1,
+                "bankName": "Navajeevan Coop",
+                "merchantServiceId": 130,
+                "merchantServiceName": "erghe",
+                "uniqueIdentifier": "ergergg",
+                "merchantId": null,
+                "status": "Active"
+              },
+              {
+                "id": 139,
+                "bankId": 1,
+                "bankName": "Navajeevan Coop",
+                "merchantServiceId": 155,
+                "merchantServiceName": "ESewa Load to Coop",
+                "uniqueIdentifier": "ESEWA_LOAD",
+                "merchantId": null,
+                "status": "Active"
+              },
+              {
+                "id": 161,
+                "bankId": 1,
+                "bankName": "Navajeevan Coop",
+                "merchantServiceId": 168,
+                "merchantServiceName": "ESEWA_QR_SETTLEMENT",
+                "uniqueIdentifier": "ESEWA_QR_SETTLEMENT",
+                "merchantId": null,
+                "status": "Active"
+              },
+              {
+                "id": 158,
+                "bankId": 1,
+                "bankName": "Navajeevan Coop",
+                "merchantServiceId": 165,
+                "merchantServiceName": "FIFA WorldCup DishHome",
+                "uniqueIdentifier": "fifa_worldcup_dishhome",
+                "merchantId": null,
+                "status": "Active"
+              },
+              {
+                "id": 157,
+                "bankId": 1,
+                "bankName": "Navajeevan Coop",
+                "merchantServiceId": 164,
+                "merchantServiceName": "FIFA WorldCup NETTV",
+                "uniqueIdentifier": "fifa_worldcup_nettv",
+                "merchantId": null,
+                "status": "Active"
+              },
+              {
+                "id": 171,
+                "bankId": 1,
+                "bankName": "Navajeevan Coop",
+                "merchantServiceId": 178,
+                "merchantServiceName": "fifa_worldcup_dishhome_go",
+                "uniqueIdentifier": "fifa_worldcup_dishhome_go",
+                "merchantId": null,
+                "status": "Active"
+              },
+              {
+                "id": 62,
+                "bankId": 1,
+                "bankName": "Navajeevan Coop",
+                "merchantServiceId": 78,
+                "merchantServiceName": "First Link Internet",
+                "uniqueIdentifier": "firstlink_topup",
+                "merchantId": null,
+                "status": "Active"
+              },
+              {
+                "id": 99,
+                "bankId": 1,
+                "bankName": "Navajeevan Coop",
+                "merchantServiceId": 115,
+                "merchantServiceName": "Fonepay QR",
+                "uniqueIdentifier": "fonepay",
+                "merchantId": null,
+                "status": "Active"
+              },
+              {
+                "id": 112,
+                "bankId": 1,
+                "bankName": "Navajeevan Coop",
+                "merchantServiceId": 128,
+                "merchantServiceName": "Fonepay QR Settlement",
+                "uniqueIdentifier": "EQRSETTLEMENT",
+                "merchantId": null,
+                "status": "Active"
+              },
+              {
+                "id": 56,
+                "bankId": 1,
+                "bankName": "Navajeevan Coop",
+                "merchantServiceId": 70,
+                "merchantServiceName": "General Insurance",
+                "uniqueIdentifier": "general_insurance",
+                "merchantId": null,
+                "status": "Active"
+              },
+              {
+                "id": 11,
+                "bankId": 1,
+                "bankName": "Navajeevan Coop",
+                "merchantServiceId": 19,
+                "merchantServiceName": "HETAUDA_KHANIPANI",
+                "uniqueIdentifier": "hetauda_kanipani",
+                "merchantId": null,
+                "status": "Active"
+              },
+              {
+                "id": 83,
+                "bankId": 1,
+                "bankName": "Navajeevan Coop",
+                "merchantServiceId": 99,
+                "merchantServiceName": "Himalayan Capital",
+                "uniqueIdentifier": "himalayan_capital_demat",
+                "merchantId": null,
+                "status": "Active"
+              },
+              {
+                "id": 58,
+                "bankId": 1,
+                "bankName": "Navajeevan Coop",
+                "merchantServiceId": 72,
+                "merchantServiceName": "Himalayan General Insurance Non Life",
+                "uniqueIdentifier": "himalayan_general_insurance_non_life",
+                "merchantId": null,
+                "status": "Active"
+              },
+              {
+                "id": 72,
+                "bankId": 1,
+                "bankName": "Navajeevan Coop",
+                "merchantServiceId": 88,
+                "merchantServiceName": "Imperial Securities Capital",
+                "uniqueIdentifier": "imperial_securities_capital_demat",
+                "merchantId": null,
+                "status": "Active"
+              },
+              {
+                "id": 29,
+                "bankId": 1,
+                "bankName": "Navajeevan Coop",
+                "merchantServiceId": 43,
+                "merchantServiceName": "Infonet",
+                "uniqueIdentifier": "infonet_topup",
+                "merchantId": null,
+                "status": "Active"
+              },
+              {
+                "id": 5,
+                "bankId": 1,
+                "bankName": "Navajeevan Coop",
+                "merchantServiceId": 14,
+                "merchantServiceName": "Insurance",
+                "uniqueIdentifier": "insurance_payment",
+                "merchantId": null,
+                "status": "Active"
+              },
+              {
+                "id": 128,
+                "bankId": 1,
+                "bankName": "Navajeevan Coop",
+                "merchantServiceId": 144,
+                "merchantServiceName": "IRD",
+                "uniqueIdentifier": "government_ird_payment",
+                "merchantId": null,
+                "status": "Active"
+              },
+              {
+                "id": 49,
+                "bankId": 1,
+                "bankName": "Navajeevan Coop",
+                "merchantServiceId": 63,
+                "merchantServiceName": "Jyoti Life Insurace",
+                "uniqueIdentifier": "jyoti_life_insurance",
+                "merchantId": null,
+                "status": "Active"
+              },
+              {
+                "id": 166,
+                "bankId": 1,
+                "bankName": "Navajeevan Coop",
+                "merchantServiceId": 173,
+                "merchantServiceName": "Kalimati Rent Payment",
+                "uniqueIdentifier": "kalimati_rent_payment",
+                "merchantId": null,
+                "status": "Active"
+              },
+              {
+                "id": 9,
+                "bankId": 1,
+                "bankName": "Navajeevan Coop",
+                "merchantServiceId": 17,
+                "merchantServiceName": "KASPERSKY",
+                "uniqueIdentifier": "kaspersky_product_key",
+                "merchantId": null,
+                "status": "Active"
+              },
+              {
+                "id": 154,
+                "bankId": 1,
+                "bankName": "Navajeevan Coop",
+                "merchantServiceId": 161,
+                "merchantServiceName": "Kathmandu Upatyaka Khanepani",
+                "uniqueIdentifier": "KUKL",
+                "merchantId": null,
+                "status": "Active"
+              },
+              {
+                "id": 84,
+                "bankId": 1,
+                "bankName": "Navajeevan Coop",
+                "merchantServiceId": 100,
+                "merchantServiceName": "KCL Astute ",
+                "uniqueIdentifier": "kcl_astute_capital_demat",
+                "merchantId": null,
+                "status": "Active"
+              },
+              {
+                "id": 2,
+                "bankId": 1,
+                "bankName": "Navajeevan Coop",
+                "merchantServiceId": 11,
+                "merchantServiceName": "Khanepani",
+                "uniqueIdentifier": "khanepani_online_topup",
+                "merchantId": null,
+                "status": "Active"
+              },
+              {
+                "id": 6,
+                "bankId": 1,
+                "bankName": "Navajeevan Coop",
+                "merchantServiceId": 15,
+                "merchantServiceName": "KHINIPANI",
+                "uniqueIdentifier": "khanipani",
+                "merchantId": null,
+                "status": "Active"
+              },
+              {
+                "id": 95,
+                "bankId": 1,
+                "bankName": "Navajeevan Coop",
+                "merchantServiceId": 111,
+                "merchantServiceName": "Kriti Capital",
+                "uniqueIdentifier": "kriti_capital_demat",
+                "merchantId": null,
+                "status": "Active"
+              },
+              {
+                "id": 92,
+                "bankId": 1,
+                "bankName": "Navajeevan Coop",
+                "merchantServiceId": 108,
+                "merchantServiceName": "Kumari Capital",
+                "uniqueIdentifier": "kumari_capital_demat",
+                "merchantId": null,
+                "status": "Active"
+              },
+              {
+                "id": 66,
+                "bankId": 1,
+                "bankName": "Navajeevan Coop",
+                "merchantServiceId": 82,
+                "merchantServiceName": "Laxmi Capital/Demat",
+                "uniqueIdentifier": "laxmi_capital_demat",
+                "merchantId": null,
+                "status": "Active"
+              },
+              {
+                "id": 163,
+                "bankId": 1,
+                "bankName": "Navajeevan Coop",
+                "merchantServiceId": 170,
+                "merchantServiceName": "Load from MYPAY",
+                "uniqueIdentifier": "LOAD_FROM_MYPAY",
+                "merchantId": null,
+                "status": "Active"
+              },
+              {
+                "id": 159,
+                "bankId": 1,
+                "bankName": "Navajeevan Coop",
+                "merchantServiceId": 166,
+                "merchantServiceName": "Load from NCHL",
+                "uniqueIdentifier": "NCHL_LOAD",
+                "merchantId": null,
+                "status": "Active"
+              },
+              {
+                "id": 165,
+                "bankId": 1,
+                "bankName": "Navajeevan Coop",
+                "merchantServiceId": 172,
+                "merchantServiceName": "LoadFromNepalPay",
+                "uniqueIdentifier": "LoadFromNepalPay",
+                "merchantId": null,
+                "status": "Active"
+              },
+              {
+                "id": 170,
+                "bankId": 1,
+                "bankName": "Navajeevan Coop",
+                "merchantServiceId": 177,
+                "merchantServiceName": "LOAD_ESEWA",
+                "uniqueIdentifier": "LOAD_ESEWA",
+                "merchantId": null,
+                "status": "Active"
+              },
+              {
+                "id": 155,
+                "bankId": 1,
+                "bankName": "Navajeevan Coop",
+                "merchantServiceId": 162,
+                "merchantServiceName": "Local Government Payment",
+                "uniqueIdentifier": "local_government_payment",
+                "merchantId": null,
+                "status": "Active"
+              },
+              {
+                "id": 129,
+                "bankId": 1,
+                "bankName": "Navajeevan Coop",
+                "merchantServiceId": 145,
+                "merchantServiceName": "Loksewa",
+                "uniqueIdentifier": "government_loksewa_payment",
+                "merchantId": null,
+                "status": "Active"
+              },
+              {
+                "id": 35,
+                "bankId": 1,
+                "bankName": "Navajeevan Coop",
+                "merchantServiceId": 49,
+                "merchantServiceName": "Loop Network",
+                "uniqueIdentifier": "loop_topup",
+                "merchantId": null,
+                "status": "Active"
+              },
+              {
+                "id": 124,
+                "bankId": 1,
+                "bankName": "Navajeevan Coop",
+                "merchantServiceId": 140,
+                "merchantServiceName": "Mahalaxmi Insurance",
+                "uniqueIdentifier": "mahalaxmi_insurance",
+                "merchantId": null,
+                "status": "Active"
+              },
+              {
+                "id": 115,
+                "bankId": 1,
+                "bankName": "Navajeevan Coop",
+                "merchantServiceId": 131,
+                "merchantServiceName": "Market",
+                "uniqueIdentifier": "market",
+                "merchantId": null,
+                "status": "Active"
+              },
+              {
+                "id": 131,
+                "bankId": 1,
+                "bankName": "Navajeevan Coop",
+                "merchantServiceId": 147,
+                "merchantServiceName": "Market(AIMS_Shop)",
+                "uniqueIdentifier": "aims_shop",
+                "merchantId": null,
+                "status": "Active"
+              },
+              {
+                "id": 41,
+                "bankId": 1,
+                "bankName": "Navajeevan Coop",
+                "merchantServiceId": 55,
+                "merchantServiceName": "Max Tv",
+                "uniqueIdentifier": "max_topup",
+                "merchantId": null,
+                "status": "Active"
+              },
+              {
+                "id": 40,
+                "bankId": 1,
+                "bankName": "Navajeevan Coop",
+                "merchantServiceId": 54,
+                "merchantServiceName": "Mero Tv",
+                "uniqueIdentifier": "mero_tv",
+                "merchantId": null,
+                "status": "Active"
+              },
+              {
+                "id": 144,
+                "bankId": 1,
+                "bankName": "Navajeevan Coop",
+                "merchantServiceId": 160,
+                "merchantServiceName": "Merokitta Survey Department",
+                "uniqueIdentifier": "government_merokitta_survey_department",
+                "merchantId": null,
+                "status": "Active"
+              },
+              {
+                "id": 30,
+                "bankId": 1,
+                "bankName": "Navajeevan Coop",
+                "merchantServiceId": 44,
+                "merchantServiceName": "Metro Link",
+                "uniqueIdentifier": "metrolink_topup",
+                "merchantId": null,
+                "status": "Active"
+              },
+              {
+                "id": 136,
+                "bankId": 1,
+                "bankName": "Navajeevan Coop",
+                "merchantServiceId": 152,
+                "merchantServiceName": "Midas Education",
+                "uniqueIdentifier": "midas_education",
+                "merchantId": null,
+                "status": "Active"
+              },
+              {
+                "id": 4,
+                "bankId": 1,
+                "bankName": "Navajeevan Coop",
+                "merchantServiceId": 13,
+                "merchantServiceName": "Movie",
+                "uniqueIdentifier": "movie_ticket_booking",
+                "merchantId": null,
+                "status": "Active"
+              },
+              {
+                "id": 77,
+                "bankId": 1,
+                "bankName": "Navajeevan Coop",
+                "merchantServiceId": 93,
+                "merchantServiceName": "Muktinath Capital",
+                "uniqueIdentifier": "muktinath_capital_demat",
+                "merchantId": null,
+                "status": "Active"
+              },
+              {
+                "id": 81,
+                "bankId": 1,
+                "bankName": "Navajeevan Coop",
+                "merchantServiceId": 97,
+                "merchantServiceName": "Naasa  Securities",
+                "uniqueIdentifier": "naasa_securities_capital_demat",
+                "merchantId": null,
+                "status": "Active"
+              },
+              {
+                "id": 86,
+                "bankId": 1,
+                "bankName": "Navajeevan Coop",
+                "merchantServiceId": 102,
+                "merchantServiceName": "Nabil Capital",
+                "uniqueIdentifier": "nabil_capital_demat",
+                "merchantId": null,
+                "status": "Active"
+              },
+              {
+                "id": 79,
+                "bankId": 1,
+                "bankName": "Navajeevan Coop",
+                "merchantServiceId": 95,
+                "merchantServiceName": "National Merchant Banker",
+                "uniqueIdentifier": "national_merchant_capital_demat",
+                "merchantId": null,
+                "status": "Active"
+              },
+              {
+                "id": 59,
+                "bankId": 1,
+                "bankName": "Navajeevan Coop",
+                "merchantServiceId": 75,
+                "merchantServiceName": "Ncell Data Pack",
+                "uniqueIdentifier": "ncell_data_pack",
+                "merchantId": null,
+                "status": "Active"
+              },
+              {
+                "id": 145,
+                "bankId": 1,
+                "bankName": "Navajeevan Coop",
+                "merchantServiceId": 1,
+                "merchantServiceName": "NCELL TOPUP",
+                "uniqueIdentifier": "ncell_prepaid_topup",
+                "merchantId": null,
+                "status": "Active"
+              },
+              {
+                "id": 147,
+                "bankId": 1,
+                "bankName": "Navajeevan Coop",
+                "merchantServiceId": 4,
+                "merchantServiceName": "NEA",
+                "uniqueIdentifier": "nea_online_topup",
+                "merchantId": null,
+                "status": "Active"
+              },
+              {
+                "id": 120,
+                "bankId": 1,
+                "bankName": "Navajeevan Coop",
+                "merchantServiceId": 136,
+                "merchantServiceName": "Neco Insurance",
+                "uniqueIdentifier": "neco_insurance",
+                "merchantId": null,
+                "status": "Active"
+              },
+              {
+                "id": 103,
+                "bankId": 1,
+                "bankName": "Navajeevan Coop",
+                "merchantServiceId": 119,
+                "merchantServiceName": "Nepal DP DEMAT",
+                "uniqueIdentifier": "nepal_dp_demat",
+                "merchantId": null,
+                "status": "Active"
+              },
+              {
+                "id": 45,
+                "bankId": 1,
+                "bankName": "Navajeevan Coop",
+                "merchantServiceId": 59,
+                "merchantServiceName": "Nepal Life Insurance",
+                "uniqueIdentifier": "nepal_life_insurance",
+                "merchantId": null,
+                "status": "Active"
+              },
+              {
+                "id": 162,
+                "bankId": 1,
+                "bankName": "Navajeevan Coop",
+                "merchantServiceId": 169,
+                "merchantServiceName": "Nepal Remittance",
+                "uniqueIdentifier": "NEPAL_REMIT_PAYTXNCHECK",
+                "merchantId": null,
+                "status": "Active"
+              },
+              {
+                "id": 104,
+                "bankId": 1,
+                "bankName": "Navajeevan Coop",
+                "merchantServiceId": 120,
+                "merchantServiceName": "Nepal SBI Bank DEMAT",
+                "uniqueIdentifier": "nepal_sbi_bank_demat",
+                "merchantId": null,
+                "status": "Active"
+              },
+              {
+                "id": 164,
+                "bankId": 1,
+                "bankName": "Navajeevan Coop",
+                "merchantServiceId": 171,
+                "merchantServiceName": "NepalQr",
+                "uniqueIdentifier": "NQR",
+                "merchantId": null,
+                "status": "Active"
+              },
+              {
+                "id": 13,
+                "bankId": 1,
+                "bankName": "Navajeevan Coop",
+                "merchantServiceId": 21,
+                "merchantServiceName": "NET TV",
+                "uniqueIdentifier": "nettv_online_payment",
+                "merchantId": null,
+                "status": "Active"
+              },
+              {
+                "id": 87,
+                "bankId": 1,
+                "bankName": "Navajeevan Coop",
+                "merchantServiceId": 103,
+                "merchantServiceName": "Nibl Capital",
+                "uniqueIdentifier": "nibl_capital_demat",
+                "merchantId": null,
+                "status": "Active"
+              },
+              {
+                "id": 68,
+                "bankId": 1,
+                "bankName": "Navajeevan Coop",
+                "merchantServiceId": 84,
+                "merchantServiceName": "NIC Asia Capital/Demat",
+                "uniqueIdentifier": "nicasia_capital_demat",
+                "merchantId": null,
+                "status": "Active"
+              },
+              {
+                "id": 54,
+                "bankId": 1,
+                "bankName": "Navajeevan Coop",
+                "merchantServiceId": 68,
+                "merchantServiceName": "NLG Insurance",
+                "uniqueIdentifier": "nlg_insurance",
+                "merchantId": null,
+                "status": "Active"
+              },
+              {
+                "id": 16,
+                "bankId": 1,
+                "bankName": "Navajeevan Coop",
+                "merchantServiceId": 26,
+                "merchantServiceName": "nLoad",
+                "uniqueIdentifier": "nLoad",
+                "merchantId": null,
+                "status": "Active"
+              },
+              {
+                "id": 107,
+                "bankId": 1,
+                "bankName": "Navajeevan Coop",
+                "merchantServiceId": 123,
+                "merchantServiceName": "NMB Capital DEMAT",
+                "uniqueIdentifier": "NMB_capital_demat",
+                "merchantId": null,
+                "status": "Active"
+              },
+              {
+                "id": 142,
+                "bankId": 1,
+                "bankName": "Navajeevan Coop",
+                "merchantServiceId": 158,
+                "merchantServiceName": "No Objection Letter",
+                "uniqueIdentifier": "government_no_objection_letter",
+                "merchantId": null,
+                "status": "Active"
+              },
+              {
+                "id": 34,
+                "bankId": 1,
+                "bankName": "Navajeevan Coop",
+                "merchantServiceId": 48,
+                "merchantServiceName": "NT FTTH",
+                "uniqueIdentifier": "nt_ftth_internet_topup",
+                "merchantId": null,
+                "status": "Active"
+              },
+              {
+                "id": 33,
+                "bankId": 1,
+                "bankName": "Navajeevan Coop",
+                "merchantServiceId": 47,
+                "merchantServiceName": "NT WiMax",
+                "uniqueIdentifier": "nt_wimax_internet_topup",
+                "merchantId": null,
+                "status": "Active"
+              },
+              {
+                "id": 118,
+                "bankId": 1,
+                "bankName": "Navajeevan Coop",
+                "merchantServiceId": 134,
+                "merchantServiceName": "Ntc Data Pack",
+                "uniqueIdentifier": "ntc_data_pack",
+                "merchantId": null,
+                "status": "Active"
+              },
+              {
+                "id": 1,
+                "bankId": 1,
+                "bankName": "Navajeevan Coop",
+                "merchantServiceId": 3,
+                "merchantServiceName": "NTC POSTPAID TOPUP",
+                "uniqueIdentifier": "ntc_postpaid_topup",
+                "merchantId": null,
+                "status": "Active"
+              },
+              {
+                "id": 146,
+                "bankId": 1,
+                "bankName": "Navajeevan Coop",
+                "merchantServiceId": 2,
+                "merchantServiceName": "NTC PREPAID TOPUP",
+                "uniqueIdentifier": "ntc_prepaid_topup",
+                "merchantId": null,
+                "status": "Active"
+              },
+              {
+                "id": 75,
+                "bankId": 1,
+                "bankName": "Navajeevan Coop",
+                "merchantServiceId": 91,
+                "merchantServiceName": "Online Securities",
+                "uniqueIdentifier": "online_securities_capital_demat",
+                "merchantId": null,
+                "status": "Active"
+              },
+              {
+                "id": 10,
+                "bankId": 1,
+                "bankName": "Navajeevan Coop",
+                "merchantServiceId": 18,
+                "merchantServiceName": "OYO",
+                "uniqueIdentifier": "hotel_booking",
+                "merchantId": null,
+                "status": "Active"
+              },
+              {
+                "id": 130,
+                "bankId": 1,
+                "bankName": "Navajeevan Coop",
+                "merchantServiceId": 146,
+                "merchantServiceName": "Passport",
+                "uniqueIdentifier": "government_passport_payment",
+                "merchantId": null,
+                "status": "Active"
+              },
+              {
+                "id": 117,
+                "bankId": 1,
+                "bankName": "Navajeevan Coop",
+                "merchantServiceId": 133,
+                "merchantServiceName": "Pathao",
+                "uniqueIdentifier": "pathao_topup",
+                "merchantId": null,
+                "status": "Active"
+              },
+              {
+                "id": 26,
+                "bankId": 1,
+                "bankName": "Navajeevan Coop",
+                "merchantServiceId": 40,
+                "merchantServiceName": "Pokhara Internet",
+                "uniqueIdentifier": "pokharainternet_topup",
+                "merchantId": null,
+                "status": "Active"
+              },
+              {
+                "id": 60,
+                "bankId": 1,
+                "bankName": "Navajeevan Coop",
+                "merchantServiceId": 76,
+                "merchantServiceName": "Prabhu Capital/Demat",
+                "uniqueIdentifier": "prabhu_capital_demat",
+                "merchantId": null,
+                "status": "Active"
+              },
+              {
+                "id": 51,
+                "bankId": 1,
+                "bankName": "Navajeevan Coop",
+                "merchantServiceId": 65,
+                "merchantServiceName": "Prabhu Insurance Non Life",
+                "uniqueIdentifier": "prabhu_insurance_non_life",
+                "merchantId": null,
+                "status": "Active"
+              },
+              {
+                "id": 46,
+                "bankId": 1,
+                "bankName": "Navajeevan Coop",
+                "merchantServiceId": 60,
+                "merchantServiceName": "Prabhu Life Insurance",
+                "uniqueIdentifier": "prabhu_life_insurance",
+                "merchantId": null,
+                "status": "Active"
+              },
+              {
+                "id": 36,
+                "bankId": 1,
+                "bankName": "Navajeevan Coop",
+                "merchantServiceId": 50,
+                "merchantServiceName": "PRABHU TV",
+                "uniqueIdentifier": "prabhutv_topup",
+                "merchantId": null,
+                "status": "Active"
+              },
+              {
+                "id": 42,
+                "bankId": 1,
+                "bankName": "Navajeevan Coop",
+                "merchantServiceId": 56,
+                "merchantServiceName": "PRABHU TV OTT",
+                "uniqueIdentifier": "prabhutv_ott_topup",
+                "merchantId": null,
+                "status": "Active"
+              },
+              {
+                "id": 52,
+                "bankId": 1,
+                "bankName": "Navajeevan Coop",
+                "merchantServiceId": 66,
+                "merchantServiceName": "Premier Insurance",
+                "uniqueIdentifier": "premier_insurance",
+                "merchantId": null,
+                "status": "Active"
+              },
+              {
+                "id": 70,
+                "bankId": 1,
+                "bankName": "Navajeevan Coop",
+                "merchantServiceId": 86,
+                "merchantServiceName": "Premier Securities Capital",
+                "uniqueIdentifier": "premier_securities_capital_demat",
+                "merchantId": null,
+                "status": "Active"
+              },
+              {
+                "id": 122,
+                "bankId": 1,
+                "bankName": "Navajeevan Coop",
+                "merchantServiceId": 138,
+                "merchantServiceName": "Prime Life Insurance",
+                "uniqueIdentifier": "prime_life_insurance",
+                "merchantId": null,
+                "status": "Active"
+              },
+              {
+                "id": 71,
+                "bankId": 1,
+                "bankName": "Navajeevan Coop",
+                "merchantServiceId": 87,
+                "merchantServiceName": "Primo Securities Capital",
+                "uniqueIdentifier": "primo_securities_capital_demat",
+                "merchantId": null,
+                "status": "Active"
+              },
+              {
+                "id": 105,
+                "bankId": 1,
+                "bankName": "Navajeevan Coop",
+                "merchantServiceId": 121,
+                "merchantServiceName": "Provident Merchant DEMAT",
+                "uniqueIdentifier": "provident_merchant_demat",
+                "merchantId": null,
+                "status": "Active"
+              },
+              {
+                "id": 102,
+                "bankId": 1,
+                "bankName": "Navajeevan Coop",
+                "merchantServiceId": 118,
+                "merchantServiceName": "PSTN (LANDLINE)",
+                "uniqueIdentifier": "pstn_online_topup",
+                "merchantId": null,
+                "status": "Active"
+              },
+              {
+                "id": 14,
+                "bankId": 1,
+                "bankName": "Navajeevan Coop",
+                "merchantServiceId": 22,
+                "merchantServiceName": "QPAY",
+                "uniqueIdentifier": "qpay",
+                "merchantId": null,
+                "status": "Active"
+              },
+              {
+                "id": 47,
+                "bankId": 1,
+                "bankName": "Navajeevan Coop",
+                "merchantServiceId": 61,
+                "merchantServiceName": "Reliance Life Insurance",
+                "uniqueIdentifier": "reliance_life_insurance",
+                "merchantId": null,
+                "status": "Active"
+              },
+              {
+                "id": 21,
+                "bankId": 1,
+                "bankName": "Navajeevan Coop",
+                "merchantServiceId": 33,
+                "merchantServiceName": "Reliant Techno",
+                "uniqueIdentifier": "reliant_topup",
+                "merchantId": null,
+                "status": "Active"
+              },
+              {
+                "id": 63,
+                "bankId": 1,
+                "bankName": "Navajeevan Coop",
+                "merchantServiceId": 79,
+                "merchantServiceName": "REMITTANCE",
+                "uniqueIdentifier": "remittance",
+                "merchantId": null,
+                "status": "Active"
+              },
+              {
+                "id": 98,
+                "bankId": 1,
+                "bankName": "Navajeevan Coop",
+                "merchantServiceId": 114,
+                "merchantServiceName": "REMITTANCE_INCOMMING",
+                "uniqueIdentifier": "REMITTANCE_INCOMMING",
+                "merchantId": null,
+                "status": "Active"
+              },
+              {
+                "id": 110,
+                "bankId": 1,
+                "bankName": "Navajeevan Coop",
+                "merchantServiceId": 126,
+                "merchantServiceName": "Revenue Payment",
+                "uniqueIdentifier": "government_revenue_payment",
+                "merchantId": null,
+                "status": "Active"
+              },
+              {
+                "id": 25,
+                "bankId": 1,
+                "bankName": "Navajeevan Coop",
+                "merchantServiceId": 37,
+                "merchantServiceName": "Royal Network",
+                "uniqueIdentifier": "royalnetwork_topup",
+                "merchantId": null,
+                "status": "Active"
+              },
+              {
+                "id": 53,
+                "bankId": 1,
+                "bankName": "Navajeevan Coop",
+                "merchantServiceId": 67,
+                "merchantServiceName": "Sagarmatha Insurance",
+                "uniqueIdentifier": "sagarmatha_insurance",
+                "merchantId": null,
+                "status": "Active"
+              },
+              {
+                "id": 67,
+                "bankId": 1,
+                "bankName": "Navajeevan Coop",
+                "merchantServiceId": 83,
+                "merchantServiceName": "Sanima Capital/Demat",
+                "uniqueIdentifier": "sanima_capital_demat",
+                "merchantId": null,
+                "status": "Active"
+              },
+              {
+                "id": 125,
+                "bankId": 1,
+                "bankName": "Navajeevan Coop",
+                "merchantServiceId": 141,
+                "merchantServiceName": "Sanima General Insurance",
+                "uniqueIdentifier": "sanima_general_insurance",
+                "merchantId": null,
+                "status": "Active"
+              },
+              {
+                "id": 123,
+                "bankId": 1,
+                "bankName": "Navajeevan Coop",
+                "merchantServiceId": 139,
+                "merchantServiceName": "Sanima Life Insurance",
+                "uniqueIdentifier": "sanima_life_insurance",
+                "merchantId": null,
+                "status": "Active"
+              },
+              {
+                "id": 119,
+                "bankId": 1,
+                "bankName": "Navajeevan Coop",
+                "merchantServiceId": 135,
+                "merchantServiceName": "School Fee",
+                "uniqueIdentifier": "school_fee_payment",
+                "merchantId": null,
+                "status": "Active"
+              },
+              {
+                "id": 167,
+                "bankId": 1,
+                "bankName": "Navajeevan Coop",
+                "merchantServiceId": 174,
+                "merchantServiceName": "SCTSMARTQR",
+                "uniqueIdentifier": "SCTSMARTQR",
+                "merchantId": null,
+                "status": "Active"
+              },
+              {
+                "id": 78,
+                "bankId": 1,
+                "bankName": "Navajeevan Coop",
+                "merchantServiceId": 94,
+                "merchantServiceName": "Secured Securities",
+                "uniqueIdentifier": "secured_securities_capital_demat",
+                "merchantId": null,
+                "status": "Active"
+              },
+              {
+                "id": 106,
+                "bankId": 1,
+                "bankName": "Navajeevan Coop",
+                "merchantServiceId": 122,
+                "merchantServiceName": "Sewa Securities DEMAT",
+                "uniqueIdentifier": "sewa_securities_demat",
+                "merchantId": null,
+                "status": "Active"
+              },
+              {
+                "id": 121,
+                "bankId": 1,
+                "bankName": "Navajeevan Coop",
+                "merchantServiceId": 137,
+                "merchantServiceName": "Shikhar Insurance",
+                "uniqueIdentifier": "shikhar_insurance",
+                "merchantId": null,
+                "status": "Active"
+              },
+              {
+                "id": 69,
+                "bankId": 1,
+                "bankName": "Navajeevan Coop",
+                "merchantServiceId": 85,
+                "merchantServiceName": "Siddhartha  Capital/Demat",
+                "uniqueIdentifier": "siddhartha_capital_demat",
+                "merchantId": null,
+                "status": "Active"
+              },
+              {
+                "id": 57,
+                "bankId": 1,
+                "bankName": "Navajeevan Coop",
+                "merchantServiceId": 71,
+                "merchantServiceName": "Siddhartha Insurance Non Life",
+                "uniqueIdentifier": "siddhartha_insurance_non_life",
+                "merchantId": null,
+                "status": "Active"
+              },
+              {
+                "id": 43,
+                "bankId": 1,
+                "bankName": "Navajeevan Coop",
+                "merchantServiceId": 57,
+                "merchantServiceName": "Sim Tv",
+                "uniqueIdentifier": "simtv_online_topup",
+                "merchantId": null,
+                "status": "Active"
+              },
+              {
+                "id": 32,
+                "bankId": 1,
+                "bankName": "Navajeevan Coop",
+                "merchantServiceId": 46,
+                "merchantServiceName": "Sky Internet",
+                "uniqueIdentifier": "skyinternet_topup",
+                "merchantId": null,
+                "status": "Active"
+              },
+              {
+                "id": 39,
+                "bankId": 1,
+                "bankName": "Navajeevan Coop",
+                "merchantServiceId": 53,
+                "merchantServiceName": "Sky Tv",
+                "uniqueIdentifier": "Sky_topup",
+                "merchantId": null,
+                "status": "Active"
+              },
+              {
+                "id": 149,
+                "bankId": 1,
+                "bankName": "Navajeevan Coop",
+                "merchantServiceId": 6,
+                "merchantServiceName": "SmartCell",
+                "uniqueIdentifier": "smartcell_topup",
+                "merchantId": null,
+                "status": "Active"
+              },
+              {
+                "id": 172,
+                "bankId": 1,
+                "bankName": "Navajeevan Coop",
+                "merchantServiceId": 179,
+                "merchantServiceName": "SMARTQR",
+                "uniqueIdentifier": "SMARTQR",
+                "merchantId": null,
+                "status": "Active"
+              },
+              {
+                "id": 134,
+                "bankId": 1,
+                "bankName": "Navajeevan Coop",
+                "merchantServiceId": 150,
+                "merchantServiceName": "Social Security Fund",
+                "uniqueIdentifier": "social_security_fund",
+                "merchantId": null,
+                "status": "Active"
+              },
+              {
+                "id": 133,
+                "bankId": 1,
+                "bankName": "Navajeevan Coop",
+                "merchantServiceId": 149,
+                "merchantServiceName": "Social Welfare Council",
+                "uniqueIdentifier": "social_welfare_council",
+                "merchantId": null,
+                "status": "Active"
+              },
+              {
+                "id": 82,
+                "bankId": 1,
+                "bankName": "Navajeevan Coop",
+                "merchantServiceId": 98,
+                "merchantServiceName": "South Asian Bulls Securities",
+                "uniqueIdentifier": "south_asian_securities_capital_demat",
+                "merchantId": null,
+                "status": "Active"
+              },
+              {
+                "id": 3,
+                "bankId": 1,
+                "bankName": "Navajeevan Coop",
+                "merchantServiceId": 12,
+                "merchantServiceName": "SUBISU",
+                "uniqueIdentifier": "subisu_online_topup",
+                "merchantId": null,
+                "status": "Active"
+              },
+              {
+                "id": 109,
+                "bankId": 1,
+                "bankName": "Navajeevan Coop",
+                "merchantServiceId": 125,
+                "merchantServiceName": "Sundhara Securities DEMAT",
+                "uniqueIdentifier": "sundhara_securities_demat",
+                "merchantId": null,
+                "status": "Active"
+              },
+              {
+                "id": 22,
+                "bankId": 1,
+                "bankName": "Navajeevan Coop",
+                "merchantServiceId": 34,
+                "merchantServiceName": "Sunfarmer",
+                "uniqueIdentifier": "sunfarmer_topup",
+                "merchantId": null,
+                "status": "Active"
+              },
+              {
+                "id": 65,
+                "bankId": 1,
+                "bankName": "Navajeevan Coop",
+                "merchantServiceId": 81,
+                "merchantServiceName": "Sunrise Capital/Demat",
+                "uniqueIdentifier": "sunrise_capital_demat",
+                "merchantId": null,
+                "status": "Active"
+              },
+              {
+                "id": 48,
+                "bankId": 1,
+                "bankName": "Navajeevan Coop",
+                "merchantServiceId": 62,
+                "merchantServiceName": "Sura Lilfe Insurance",
+                "uniqueIdentifier": "sura_life_insurance",
+                "merchantId": null,
+                "status": "Active"
+              },
+              {
+                "id": 168,
+                "bankId": 1,
+                "bankName": "Navajeevan Coop",
+                "merchantServiceId": 175,
+                "merchantServiceName": "surya_jyoti_life",
+                "uniqueIdentifier": "surya_jyoti_life",
+                "merchantId": null,
+                "status": "Active"
+              },
+              {
+                "id": 140,
+                "bankId": 1,
+                "bankName": "Navajeevan Coop",
+                "merchantServiceId": 156,
+                "merchantServiceName": "Teachers Service Commission",
+                "uniqueIdentifier": "government_teacher_service_commission",
+                "merchantId": null,
+                "status": "Active"
+              },
+              {
+                "id": 19,
+                "bankId": 1,
+                "bankName": "Navajeevan Coop",
+                "merchantServiceId": 29,
+                "merchantServiceName": "Techminds",
+                "uniqueIdentifier": "techmind_topup",
+                "merchantId": null,
+                "status": "Active"
+              },
+              {
+                "id": 12,
+                "bankId": 1,
+                "bankName": "Navajeevan Coop",
+                "merchantServiceId": 51,
+                "merchantServiceName": "test",
+                "uniqueIdentifier": "test",
+                "merchantId": null,
+                "status": "Active"
+              },
+              {
+                "id": 38,
+                "bankId": 1,
+                "bankName": "Navajeevan Coop",
+                "merchantServiceId": 52,
+                "merchantServiceName": "testgvyuhj",
+                "uniqueIdentifier": "testgvyuhj",
+                "merchantId": null,
+                "status": "Active"
+              },
+              {
+                "id": 97,
+                "bankId": 1,
+                "bankName": "Navajeevan Coop",
+                "merchantServiceId": 113,
+                "merchantServiceName": "Tootle",
+                "uniqueIdentifier": "tootle_topup",
+                "merchantId": null,
+                "status": "Active"
+              },
+              {
+                "id": 111,
+                "bankId": 1,
+                "bankName": "Navajeevan Coop",
+                "merchantServiceId": 127,
+                "merchantServiceName": "Traffic Fine",
+                "uniqueIdentifier": "traffic_fine_payments",
+                "merchantId": null,
+                "status": "Active"
+              },
+              {
+                "id": 89,
+                "bankId": 1,
+                "bankName": "Navajeevan Coop",
+                "merchantServiceId": 105,
+                "merchantServiceName": "Trishul Securities",
+                "uniqueIdentifier": "trishul_securities_demat",
+                "merchantId": null,
+                "status": "Active"
+              },
+              {
+                "id": 44,
+                "bankId": 1,
+                "bankName": "Navajeevan Coop",
+                "merchantServiceId": 58,
+                "merchantServiceName": "Ultranet Communication",
+                "uniqueIdentifier": "ultranet_topup",
+                "merchantId": null,
+                "status": "Active"
+              },
+              {
+                "id": 50,
+                "bankId": 1,
+                "bankName": "Navajeevan Coop",
+                "merchantServiceId": 64,
+                "merchantServiceName": "Union Life Insurance",
+                "uniqueIdentifier": "union_life_insurance",
+                "merchantId": null,
+                "status": "Active"
+              },
+              {
+                "id": 151,
+                "bankId": 1,
+                "bankName": "Navajeevan Coop",
+                "merchantServiceId": 8,
+                "merchantServiceName": "Vianet",
+                "uniqueIdentifier": "vianet_online_topup",
+                "merchantId": null,
+                "status": "Active"
+              },
+              {
+                "id": 23,
+                "bankId": 1,
+                "bankName": "Navajeevan Coop",
+                "merchantServiceId": 38,
+                "merchantServiceName": "Virtual Network",
+                "uniqueIdentifier": "virtualnetwork_topup",
+                "merchantId": null,
+                "status": "Active"
+              },
+              {
+                "id": 96,
+                "bankId": 1,
+                "bankName": "Navajeevan Coop",
+                "merchantServiceId": 112,
+                "merchantServiceName": "Vision Securities",
+                "uniqueIdentifier": "vision_securities_demat",
+                "merchantId": null,
+                "status": "Active"
+              },
+              {
+                "id": 113,
+                "bankId": 1,
+                "bankName": "Navajeevan Coop",
+                "merchantServiceId": 129,
+                "merchantServiceName": "WATERMARK",
+                "uniqueIdentifier": "watermark_payment",
+                "merchantId": null,
+                "status": "Active"
+              },
+              {
+                "id": 108,
+                "bankId": 1,
+                "bankName": "Navajeevan Coop",
+                "merchantServiceId": 124,
+                "merchantServiceName": "Wealth Management DEMAT",
+                "uniqueIdentifier": "wealth_management_demat",
+                "merchantId": null,
+                "status": "Active"
+              },
+              {
+                "id": 24,
+                "bankId": 1,
+                "bankName": "Navajeevan Coop",
+                "merchantServiceId": 39,
+                "merchantServiceName": "Web Network",
+                "uniqueIdentifier": "webnetwork_topup",
+                "merchantId": null,
+                "status": "Active"
+              },
+              {
+                "id": 17,
+                "bankId": 1,
+                "bankName": "Navajeevan Coop",
+                "merchantServiceId": 27,
+                "merchantServiceName": "Web Surfer  internet",
+                "uniqueIdentifier": "websurfer_topup",
+                "merchantId": null,
+                "status": "Active"
+              },
+              {
+                "id": 148,
+                "bankId": 1,
+                "bankName": "Navajeevan Coop",
+                "merchantServiceId": 5,
+                "merchantServiceName": "WORLD LINK",
+                "uniqueIdentifier": "worldlink_online_topup",
+                "merchantId": null,
+                "status": "Active"
+              }
+            ]
+          }

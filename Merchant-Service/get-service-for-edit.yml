@@ -1,0 +1,20 @@
+info:
+  name: get-service-for-edit
+  type: http
+  seq: 8
+
+http:
+  method: GET
+  url: http://localhost:8080/rest/merchant/service/edit?serviceId=3
+  params:
+    - name: serviceId
+      value: "3"
+      type: query
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: false
