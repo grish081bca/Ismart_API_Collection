@@ -1,0 +1,34 @@
+info:
+  name: Change bank training status Copy
+  type: http
+  seq: 6
+
+http:
+  method: POST
+  url: "{{baseUrl}}/rest/bank/changeTrainingStatus"
+  headers:
+    - name: Accept
+      value: application/json
+    - name: Content-Type
+      value: application/x-www-form-urlencoded
+  body:
+    type: form-urlencoded
+    data:
+      - name: bankId
+        value: "{{bankId}}"
+      - name: trainingStatus
+        value: TRAINED
+      - name: remarks
+        value: Training completed
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: false
+
+docs: |-
+  trainingStatus: TRAINED, NOT_TRAINED, LIVE (display labels also accepted).
+  Uses Body > x-www-form-urlencoded as required by the controller.

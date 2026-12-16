@@ -1,0 +1,39 @@
+info:
+  name: edit Copy
+  type: http
+  seq: 4
+
+http:
+  method: POST
+  url: |
+    http://localhost:8080/addservicecategory
+  body:
+    type: multipart-form
+    data:
+      - name: "id "
+        type: text
+        value: "30"
+      - name: name
+        type: text
+        value: edittt
+      - name: uniqueIdentifier
+        type: text
+        value: edirrr
+      - name: isNew
+        type: text
+        value: "false"
+      - name: image
+        type: file
+        value:
+          - /home/asmin-lamichhane/Pictures/Screenshots/Screenshot From 2026-09-22 04-54-03.png
+      - name: appOrder
+        type: text
+        value: "30"
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: false

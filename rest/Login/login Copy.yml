@@ -1,0 +1,23 @@
+info:
+  name: login Copy
+  type: http
+  seq: 1
+
+http:
+  method: POST
+  url: "{{baseUrl}}/rest/login"
+  body:
+    type: json
+    data: |
+      {
+        "userName": "TEST_ADMIN",
+        "password": "Apple@123"
+      }
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: false

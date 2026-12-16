@@ -1,0 +1,29 @@
+info:
+  name: Add Loyalty Points - Bank Copy
+  type: http
+  seq: 1
+
+http:
+  method: POST
+  url: "{{baseUrl}}/loyaltyPoints/add"
+  headers:
+    - name: Accept
+      value: application/json
+  body:
+    type: form-urlencoded
+    data:
+      - name: customerId
+        value: "{{addCustomerId}}"
+        description: "Example: 243 (sandip mainali, bankId 96)"
+      - name: loyaltyPoints
+        value: "{{addPoints}}"
+        description: Positive value to add points.
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: false
+
+docs: Bank-only request. Creates a LoyaltyPoints record when the customer does not already have one. The service verifies that the customer belongs to the logged-in bank.

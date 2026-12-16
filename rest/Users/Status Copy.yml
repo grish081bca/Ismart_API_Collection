@@ -1,0 +1,28 @@
+info:
+  name: Status Copy
+  type: http
+  seq: 3
+
+http:
+  method: POST
+  url: http://localhost:8080/rest/user/changestatus
+  headers:
+    - name: Content-Type
+      value: application/x-www-form-urlencoded
+      disabled: true
+  body:
+    type: json
+    data: |
+      {
+        "customer": 9228,
+        "status": "Inactive",
+        "remarks": "test"
+      }
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: false

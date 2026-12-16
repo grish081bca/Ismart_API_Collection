@@ -1,0 +1,42 @@
+info:
+  name: Update customer SmartQR Copy
+  type: http
+  seq: 11
+
+http:
+  method: POST
+  url: "{{baseUrl}}/rest/customer/unionpay/update"
+  headers:
+    - name: Accept
+      value: application/json
+    - name: Content-Type
+      value: application/x-www-form-urlencoded
+  body:
+    type: form-urlencoded
+    data:
+      - name: customerId
+        value: "{{customerId}}"
+      - name: mobileNumber
+        value: "{{mobileNumber}}"
+      - name: qrCustomerName
+        value: Example Customer
+      - name: stMode
+        value: ""
+        description: Optional; enable and provide a value if needed.
+        disabled: true
+      - name: requestId
+        value: ""
+        description: Optional; enable and provide a value if needed.
+        disabled: true
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: false
+
+docs: |-
+  Customer must already be registered for SmartQR. stMode is accepted but unused by this controller; requestId is optional.
+  Uses Body > x-www-form-urlencoded as required by the controller.

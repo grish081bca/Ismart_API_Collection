@@ -1,0 +1,23 @@
+info:
+  name: Get service provider settings Copy
+  type: http
+  seq: 5
+
+http:
+  method: GET
+  url: "{{baseUrl}}/rest/merchant/service/manageprovider?serviceid={{serviceId}}"
+  headers:
+    - name: Accept
+      value: application/json
+  params:
+    - name: serviceid
+      value: "{{serviceId}}"
+      type: query
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: false

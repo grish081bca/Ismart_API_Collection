@@ -1,0 +1,67 @@
+info:
+  name: Edit customer Copy
+  type: http
+  seq: 14
+
+http:
+  method: POST
+  url: "{{baseUrl}}/rest/customer/edit"
+  headers:
+    - name: Accept
+      value: application/json
+    - name: Content-Type
+      value: application/x-www-form-urlencoded
+  body:
+    type: form-urlencoded
+    data:
+      - name: id
+        value: "346"
+      - name: uniqueId
+        value: "{{customerUniqueId}}"
+      - name: firstName
+        value: Example edit
+      - name: lastName
+        value: Customer
+      - name: addressOne
+        value: Kathmandu
+      - name: mobileNumber
+        value: "{{mobileNumber}}"
+      - name: email
+        value: customer@example.com
+      - name: state
+        value: "{{stateId}}"
+      - name: city
+        value: "{{cityId}}"
+      - name: bankBranch
+        value: "25"
+      - name: accountNumber
+        value: "00118888888883"
+      - name: accountMode
+        value: SAVING
+      - name: customerProfileId
+        value: "3"
+      - name: smsService
+        value: "true"
+      - name: mobileBanking
+        value: "true"
+      - name: alertType
+        value: "true"
+      - name: otp
+        value: SMS
+      - name: status
+        value: Approved
+      - name: ""
+        value: ""
+        disabled: true
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: false
+
+docs: |-
+  Fetch customer first and preserve current editable values. bankId is derived from the authenticated user.
+  Uses Body > x-www-form-urlencoded as required by the controller.

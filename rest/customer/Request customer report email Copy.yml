@@ -1,0 +1,32 @@
+info:
+  name: Request customer report email Copy
+  type: http
+  seq: 9
+
+http:
+  method: POST
+  url: "{{baseUrl}}/rest/customer/list/request-email"
+  headers:
+    - name: Accept
+      value: application/json
+    - name: Content-Type
+      value: application/x-www-form-urlencoded
+  body:
+    type: form-urlencoded
+    data:
+      - name: fromDate
+        value: 2026-01-01
+      - name: toDate
+        value: 2026-12-31
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: false
+
+docs: |-
+  Sends a report email when authorized. Disable both date fields to omit them and request the full report (subject to permission).
+  Uses Body > x-www-form-urlencoded as required by the controller.

@@ -1,0 +1,294 @@
+info:
+  name: ticket list Copy
+  type: http
+  seq: 2
+
+http:
+  method: GET
+  url: |
+    http://localhost:8080/rest/customerProblemTicket/bank/list
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: false
+
+examples:
+  - name: New Request
+    request:
+      url: |
+        http://localhost:8080/rest/customerProblemTicket/bank/list
+      method: GET
+    response:
+      status: 200
+      statusText: OK
+      headers:
+        - name: Access-Control-Allow-Origin
+          value: "*"
+        - name: Access-Control-Allow-Methods
+          value: GET, POST, PUT, DELETE, OPTIONS
+        - name: Access-Control-Allow-Headers
+          value: Content-Type, Authorization, X-Passkey-Token
+        - name: Access-Control-Allow-Credentials
+          value: "true"
+        - name: Access-Control-Max-Age
+          value: "3600"
+        - name: Allow
+          value: GET, HEAD, POST, PUT, DELETE, OPTIONS, PATCH
+        - name: X-Frame-Options
+          value: SAMEORIGIN
+        - name: Content-Type
+          value: application/json;charset=UTF-8
+        - name: Transfer-Encoding
+          value: chunked
+        - name: Date
+          value: Tue, 08 Dec 2026 09:02:41 GMT
+      body:
+        type: json
+        data: |-
+          {
+              "status": "Success",
+              "code": "M0000",
+              "message": "Bank tickets fetched successfully",
+              "details": null,
+              "detail": {
+                  "pageData": {
+                      "object": [
+                          {
+                              "id": 8,
+                              "customerId": null,
+                              "customerName": "REST Test Non-Member",
+                              "bankId": 96,
+                              "bankName": "AArati",
+                              "bankCode": null,
+                              "mobileNumber": "9800000001",
+                              "email": "nonmember.test@example.com",
+                              "reportedCustomerName": "REST Test Non-Member",
+                              "reportedCustomerMobileNumber": "9800000001",
+                              "reportedCustomerAccountNumber": null,
+                              "ticketNo": "TKT-20261208-7D67AE9C",
+                              "subject": "Non-member ticket API test",
+                              "description": "Testing admin ticket creation for a non-member",
+                              "contactNumber": "9800000002",
+                              "referenceNumber": null,
+                              "adminRemarks": null,
+                              "updatedByUserName": "sysadmin",
+                              "attachmentId": null,
+                              "attachmentName": null,
+                              "attachmentUrl": null,
+                              "category": "SERVICE",
+                              "customerType": "NON_MEMBER",
+                              "status": "PENDING",
+                              "editHistory": null,
+                              "created": 1796719715000,
+                              "lastModified": null
+                          },
+                          {
+                              "id": 7,
+                              "customerId": 342,
+                              "customerName": "Test Customer",
+                              "bankId": 96,
+                              "bankName": "AArati",
+                              "bankCode": null,
+                              "mobileNumber": "9812365479",
+                              "email": null,
+                              "reportedCustomerName": "Test Customer",
+                              "reportedCustomerMobileNumber": "9812365479",
+                              "reportedCustomerAccountNumber": "001188888888888",
+                              "ticketNo": "TKT-20261208-E84C33F3",
+                              "subject": "Member ticket API test",
+                              "description": "Testing ticket creation for an AArati member",
+                              "contactNumber": "9812365479",
+                              "referenceNumber": null,
+                              "adminRemarks": "Investigating the reported issue11",
+                              "updatedByUserName": "sysadmin",
+                              "attachmentId": null,
+                              "attachmentName": null,
+                              "attachmentUrl": null,
+                              "category": "SERVICE",
+                              "customerType": "MEMBER",
+                              "status": "HOLD",
+                              "editHistory": null,
+                              "created": 1796719458000,
+                              "lastModified": 1796719668000
+                          },
+                          {
+                              "id": 6,
+                              "customerId": 342,
+                              "customerName": "Test Customer",
+                              "bankId": 96,
+                              "bankName": "AArati",
+                              "bankCode": null,
+                              "mobileNumber": "9812365479",
+                              "email": null,
+                              "reportedCustomerName": "Test Customer",
+                              "reportedCustomerMobileNumber": "9812365479",
+                              "reportedCustomerAccountNumber": "001188888888888",
+                              "ticketNo": "TKT-20261208-343025F6",
+                              "subject": "Transaction issue",
+                              "description": "aaaaaaaccccc",
+                              "contactNumber": "9812365479",
+                              "referenceNumber": "923194906576565",
+                              "adminRemarks": null,
+                              "updatedByUserName": "sysadmin",
+                              "attachmentId": null,
+                              "attachmentName": null,
+                              "attachmentUrl": null,
+                              "category": "TRANSACTION",
+                              "customerType": "MEMBER",
+                              "status": "PENDING",
+                              "editHistory": null,
+                              "created": 1796718880000,
+                              "lastModified": null
+                          },
+                          {
+                              "id": 5,
+                              "customerId": 344,
+                              "customerName": "Test11 Customer",
+                              "bankId": 96,
+                              "bankName": "AArati",
+                              "bankCode": null,
+                              "mobileNumber": "9812354711",
+                              "email": null,
+                              "reportedCustomerName": "Test11 Customer",
+                              "reportedCustomerMobileNumber": "9812354711",
+                              "reportedCustomerAccountNumber": "00118888888889",
+                              "ticketNo": "TKT-20261208-3B31F637",
+                              "subject": "Transaction issue",
+                              "description": "aaaaaaaaaaaaa",
+                              "contactNumber": "9812354711",
+                              "referenceNumber": "925094913040817",
+                              "adminRemarks": null,
+                              "updatedByUserName": "sysadmin",
+                              "attachmentId": null,
+                              "attachmentName": null,
+                              "attachmentUrl": null,
+                              "category": "TRANSACTION",
+                              "customerType": "MEMBER",
+                              "status": "PENDING",
+                              "editHistory": null,
+                              "created": 1796712962000,
+                              "lastModified": null
+                          },
+                          {
+                              "id": 4,
+                              "customerId": 344,
+                              "customerName": "Test11 Customer",
+                              "bankId": 96,
+                              "bankName": "AArati",
+                              "bankCode": null,
+                              "mobileNumber": "9812354711",
+                              "email": null,
+                              "reportedCustomerName": "Test11 Customer",
+                              "reportedCustomerMobileNumber": "9812354711",
+                              "reportedCustomerAccountNumber": "18888888889",
+                              "ticketNo": "TKT-20261126-6A940C99",
+                              "subject": "reeeeee",
+                              "description": "dddddddddddddddd",
+                              "contactNumber": null,
+                              "referenceNumber": "923994913073660",
+                              "adminRemarks": null,
+                              "updatedByUserName": "sysadmin",
+                              "attachmentId": null,
+                              "attachmentName": null,
+                              "attachmentUrl": null,
+                              "category": "TRANSACTION",
+                              "customerType": "MEMBER",
+                              "status": "PENDING",
+                              "editHistory": null,
+                              "created": 1795681369000,
+                              "lastModified": null
+                          },
+                          {
+                              "id": 3,
+                              "customerId": 345,
+                              "customerName": "Test211 Customer",
+                              "bankId": 96,
+                              "bankName": "AArati",
+                              "bankCode": null,
+                              "mobileNumber": "9812354712",
+                              "email": null,
+                              "reportedCustomerName": "Test211 Customer",
+                              "reportedCustomerMobileNumber": "9812354712",
+                              "reportedCustomerAccountNumber": "00118888888882",
+                              "ticketNo": "TKT-20261126-DA6EFFC9",
+                              "subject": "Transaction issue",
+                              "description": "ggggg",
+                              "contactNumber": "9812354712",
+                              "referenceNumber": "923594913107617",
+                              "adminRemarks": null,
+                              "updatedByUserName": "sysadmin",
+                              "attachmentId": null,
+                              "attachmentName": null,
+                              "attachmentUrl": null,
+                              "category": "TRANSACTION",
+                              "customerType": "MEMBER",
+                              "status": "IN_PROGRESS",
+                              "editHistory": null,
+                              "created": 1795681204000,
+                              "lastModified": 1795683591000
+                          },
+                          {
+                              "id": 1,
+                              "customerId": 346,
+                              "customerName": "Example edit Customer",
+                              "bankId": 96,
+                              "bankName": "AArati",
+                              "bankCode": null,
+                              "mobileNumber": "9812354713",
+                              "email": "customer@example.com",
+                              "reportedCustomerName": "Example edit Customer",
+                              "reportedCustomerMobileNumber": "9812354713",
+                              "reportedCustomerAccountNumber": "18888888883",
+                              "ticketNo": "TKT-20261126-1CEE4C15",
+                              "subject": "heloooooooooo",
+                              "description": "nnnnnnnnnoooooooooooooooooo",
+                              "contactNumber": null,
+                              "referenceNumber": null,
+                              "adminRemarks": "fffffffffffffffff",
+                              "updatedByUserName": "sysadmin",
+                              "attachmentId": null,
+                              "attachmentName": null,
+                              "attachmentUrl": null,
+                              "category": "SERVICE",
+                              "customerType": "MEMBER",
+                              "status": "HOLD",
+                              "editHistory": null,
+                              "created": 1795680669000,
+                              "lastModified": 1795682055000
+                          }
+                      ],
+                      "objects": null,
+                      "currentPage": 1,
+                      "pageList": [
+                          1
+                      ],
+                      "lastpage": 1,
+                      "totalResults": 7
+                  },
+                  "categoryList": [
+                      "SERVICE",
+                      "TRANSACTION",
+                      "DISPUTE",
+                      "RECONCILIATION",
+                      "LOGIN_ISSUE",
+                      "STATEMENT",
+                      "BALANCE",
+                      "OTHER"
+                  ],
+                  "statusList": [
+                      "PENDING",
+                      "IN_PROGRESS",
+                      "HOLD",
+                      "CLOSED",
+                      "REJECTED",
+                      "COMPLETED"
+                  ],
+                  "currentBankName": "AArati",
+                  "currentBankId": 96,
+                  "currentUserName": "admin123"
+              }
+          }

@@ -1,0 +1,64 @@
+info:
+  name: Add merchant service Copy
+  type: http
+  seq: 1
+
+http:
+  method: POST
+  url: "{{baseUrl}}/rest/merchant/service/add"
+  headers:
+    - name: Accept
+      value: application/json
+    - name: Content-Type
+      value: application/x-www-form-urlencoded
+  body:
+    type: form-urlencoded
+    data:
+      - name: merchant
+        value: "{{merchantId}}"
+      - name: service
+        value: Example Service
+      - name: uniqueIdentifier
+        value: EXAMPLE_SERVICE
+      - name: url
+        value: https://example.com/service
+      - name: status
+        value: Active
+      - name: labelName
+        value: Mobile Number
+      - name: labelMinLength
+        value: "7"
+      - name: labelMaxLength
+        value: "10"
+      - name: labelSample
+        value: "9800000000"
+      - name: instructions
+        value: Enter the mobile number
+      - name: fixedlabelSize
+        value: "false"
+      - name: priceInput
+        value: "false"
+      - name: minValue
+        value: "10"
+      - name: maxValue
+        value: "1000"
+      - name: categoryId
+        value: "{{categoryId}}"
+      - name: webView
+        value: "false"
+      - name: isNew
+        value: "false"
+      - name: appOrder
+        value: "1"
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: false
+
+docs: |-
+  
+  Uses Body > x-www-form-urlencoded as required by the controller.

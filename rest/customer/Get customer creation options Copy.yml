@@ -1,0 +1,35 @@
+info:
+  name: Get customer creation options Copy
+  type: http
+  seq: 1
+
+http:
+  method: GET
+  url: "{{baseUrl}}/rest/customer/add"
+  headers:
+    - name: Accept
+      value: application/json
+  params:
+    - name: memberId
+      value: MEMBER_ID
+      type: query
+      description: Optional; enable to use this filter.
+      disabled: true
+    - name: accountNumber
+      value: "{{accountNumber}}"
+      type: query
+      description: Optional; enable to use this filter.
+      disabled: true
+    - name: mobileNumber
+      value: "{{mobileNumber}}"
+      type: query
+      description: Optional; enable to use this filter.
+      disabled: true
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: false

@@ -1,0 +1,7 @@
+info:
+  name: OAuth client
+  type: folder
+  seq: 4
+
+request:
+  auth: inherit

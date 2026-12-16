@@ -1,0 +1,33 @@
+info:
+  name: Add service category Copy
+  type: http
+  seq: 3
+
+http:
+  method: POST
+  url: |
+    http://localhost:8080/addservicecategory
+  body:
+    type: multipart-form
+    data:
+      - name: name
+        type: text
+        value: "hello "
+      - name: uniqueIdentifier
+        type: text
+        value: hello
+      - name: isNew
+        type: text
+        value: "false "
+      - name: image
+        type: file
+        value:
+          - /home/asmin-lamichhane/Pictures/Screenshots/155.png
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: false

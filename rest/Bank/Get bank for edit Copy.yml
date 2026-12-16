@@ -1,0 +1,23 @@
+info:
+  name: Get bank for edit Copy
+  type: http
+  seq: 1
+
+http:
+  method: GET
+  url: "{{baseUrl}}/rest/bank/editBank?bankId={{bankId}}"
+  headers:
+    - name: Accept
+      value: application/json
+  params:
+    - name: bankId
+      value: "{{bankId}}"
+      type: query
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: false

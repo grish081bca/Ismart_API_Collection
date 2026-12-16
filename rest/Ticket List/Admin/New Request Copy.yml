@@ -1,0 +1,177 @@
+info:
+  name: New Request Copy
+  type: http
+  seq: 4
+
+http:
+  method: POST
+  url: |
+    http://localhost:8080/rest/customerProblemTicket/status
+  body:
+    type: json
+    data: |-
+      {
+        "id": 7,
+        "status": "IN_PROGRESS",
+        "adminRemarks": "Investigating the reported issue"
+      }
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: false
+
+examples:
+  - name: New Request
+    request:
+      url: |
+        http://localhost:8080/rest/customerProblemTicket/status
+      method: POST
+      body:
+        type: json
+        data: |-
+          {
+            "id": 7,
+            "status": "IN_PROGRESS",
+            "adminRemarks": "Investigating the reported issue"
+          }
+    response:
+      status: 200
+      statusText: OK
+      headers:
+        - name: Access-Control-Allow-Origin
+          value: "*"
+        - name: Access-Control-Allow-Methods
+          value: GET, POST, PUT, DELETE, OPTIONS
+        - name: Access-Control-Allow-Headers
+          value: Content-Type, Authorization, X-Passkey-Token
+        - name: Access-Control-Allow-Credentials
+          value: "true"
+        - name: Access-Control-Max-Age
+          value: "3600"
+        - name: Allow
+          value: GET, HEAD, POST, PUT, DELETE, OPTIONS, PATCH
+        - name: X-Frame-Options
+          value: SAMEORIGIN
+        - name: Content-Type
+          value: application/json;charset=UTF-8
+        - name: Transfer-Encoding
+          value: chunked
+        - name: Date
+          value: Tue, 08 Dec 2026 08:45:56 GMT
+      body:
+        type: json
+        data: |-
+          {
+              "status": "Success",
+              "code": "M0000",
+              "message": "Ticket status updated successfully",
+              "details": null,
+              "detail": {
+                  "id": 7,
+                  "customerId": 342,
+                  "customerName": "Test Customer",
+                  "bankId": 96,
+                  "bankName": "AArati",
+                  "bankCode": null,
+                  "mobileNumber": "9812365479",
+                  "email": null,
+                  "reportedCustomerName": "Test Customer",
+                  "reportedCustomerMobileNumber": "9812365479",
+                  "reportedCustomerAccountNumber": "001188888888888",
+                  "ticketNo": "TKT-20261208-E84C33F3",
+                  "subject": "Member ticket API test",
+                  "description": "Testing ticket creation for an AArati member",
+                  "contactNumber": "9812365479",
+                  "referenceNumber": null,
+                  "adminRemarks": "Investigating the reported issue",
+                  "updatedByUserName": "sysadmin",
+                  "attachmentId": null,
+                  "attachmentName": null,
+                  "attachmentUrl": null,
+                  "category": "SERVICE",
+                  "customerType": "MEMBER",
+                  "status": "IN_PROGRESS",
+                  "editHistory": null,
+                  "created": 1796719458000,
+                  "lastModified": null
+              }
+          }
+  - name: New Request
+    request:
+      url: |
+        http://localhost:8080/rest/customerProblemTicket/status
+      method: POST
+      body:
+        type: json
+        data: |-
+          {
+            "id": 7,
+            "status": "HOLD",
+            "adminRemarks": "Investigating the reported issue11"
+          }
+    response:
+      status: 200
+      statusText: OK
+      headers:
+        - name: Access-Control-Allow-Origin
+          value: "*"
+        - name: Access-Control-Allow-Methods
+          value: GET, POST, PUT, DELETE, OPTIONS
+        - name: Access-Control-Allow-Headers
+          value: Content-Type, Authorization, X-Passkey-Token
+        - name: Access-Control-Allow-Credentials
+          value: "true"
+        - name: Access-Control-Max-Age
+          value: "3600"
+        - name: Allow
+          value: GET, HEAD, POST, PUT, DELETE, OPTIONS, PATCH
+        - name: X-Frame-Options
+          value: SAMEORIGIN
+        - name: Content-Type
+          value: application/json;charset=UTF-8
+        - name: Transfer-Encoding
+          value: chunked
+        - name: Date
+          value: Tue, 08 Dec 2026 08:47:47 GMT
+      body:
+        type: json
+        data: |-
+          {
+              "status": "Success",
+              "code": "M0000",
+              "message": "Ticket status updated successfully",
+              "details": null,
+              "detail": {
+                  "id": 7,
+                  "customerId": 342,
+                  "customerName": "Test Customer",
+                  "bankId": 96,
+                  "bankName": "AArati",
+                  "bankCode": null,
+                  "mobileNumber": "9812365479",
+                  "email": null,
+                  "reportedCustomerName": "Test Customer",
+                  "reportedCustomerMobileNumber": "9812365479",
+                  "reportedCustomerAccountNumber": "001188888888888",
+                  "ticketNo": "TKT-20261208-E84C33F3",
+                  "subject": "Member ticket API test",
+                  "description": "Testing ticket creation for an AArati member",
+                  "contactNumber": "9812365479",
+                  "referenceNumber": null,
+                  "adminRemarks": "Investigating the reported issue11",
+                  "updatedByUserName": "sysadmin",
+                  "attachmentId": null,
+                  "attachmentName": null,
+                  "attachmentUrl": null,
+                  "category": "SERVICE",
+                  "customerType": "MEMBER",
+                  "status": "HOLD",
+                  "editHistory": null,
+                  "created": 1796719458000,
+                  "lastModified": 1796719556000
+              }
+          }

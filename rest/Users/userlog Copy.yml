@@ -1,0 +1,20 @@
+info:
+  name: userlog Copy
+  type: http
+  seq: 2
+
+http:
+  method: GET
+  url: http://localhost:8080/user/getuserLog?uName=sysadmin
+  params:
+    - name: uName
+      value: sysadmin
+      type: query
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: false

@@ -1,0 +1,29 @@
+info:
+  name: Update Loyalty Points - Bank Copy
+  type: http
+  seq: 4
+
+http:
+  method: POST
+  url: "{{baseUrl}}/loyaltyPoints/add"
+  headers:
+    - name: Accept
+      value: application/json
+  body:
+    type: form-urlencoded
+    data:
+      - name: customerId
+        value: "{{updateCustomerId}}"
+        description: "Example: 244 (APP Demo Account, bankId 96)"
+      - name: loyaltyPoints
+        value: "{{pointsAdjustment}}"
+        description: Positive adds points; negative deducts points. A deduction cannot exceed the current balance.
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: false
+
+docs: Bank-only update. Add and Update use the same endpoint; the service updates the existing record when one is found.

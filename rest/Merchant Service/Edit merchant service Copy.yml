@@ -1,0 +1,49 @@
+info:
+  name: Edit merchant service Copy
+  type: http
+  seq: 3
+
+http:
+  method: POST
+  url: "{{baseUrl}}/rest/merchant/service/edit"
+  headers:
+    - name: Accept
+      value: application/json
+    - name: Content-Type
+      value: application/json
+  body:
+    type: json
+    data: |-
+      {
+        "id": "{{serviceId}}",
+        "merchant": "{{merchantId}}",
+        "service": "Example Service",
+        "uniqueIdentifier": "EXAMPLE_SERVICE",
+        "url": "https://example.com/service",
+        "status": "Active",
+        "labelName": "Mobile Number",
+        "labelMinLength": "7",
+        "labelMaxLength": "10",
+        "labelSample": "9800000000",
+        "instructions": "Enter the mobile number",
+        "fixedlabelSize": false,
+        "priceInput": false,
+        "minValue": 10,
+        "maxValue": 1000,
+        "categoryId": "{{categoryId}}",
+        "webView": false,
+        "isNew": false,
+        "appOrder": 1
+      }
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: false
+
+docs: |-
+  Fetch current service first and preserve its settings; this is not a partial update.
+  Native application/json request body.

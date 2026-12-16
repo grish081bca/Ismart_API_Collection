@@ -1,0 +1,45 @@
+info:
+  name: Add customer (JSON) Copy
+  type: http
+  seq: 2
+
+http:
+  method: POST
+  url: "{{baseUrl}}/rest/customer/add"
+  headers:
+    - name: Accept
+      value: application/json
+    - name: Content-Type
+      value: application/json
+  body:
+    type: json
+    data: |-
+      {
+        "firstName": "Example",
+        "lastName": "Customer",
+        "addressOne": "Kathmandu",
+        "mobileNumber": "{{mobileNumber}}",
+        "email": "customer@example.com",
+        "state": "{{stateId}}",
+        "city": "{{cityId}}",
+        "bankBranch": "{{bankBranchId}}",
+        "accountNumber": "{{accountNumber}}",
+        "accountMode": "SAVING",
+        "customerProfileId": "{{customerProfileId}}",
+        "smsService": true,
+        "mobileBanking": true,
+        "alertType": true,
+        "otp": "SMS"
+      }
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: false
+
+docs: |-
+  Uses the application/json overload. Numeric IDs in quoted variables are converted by Jackson. File uploads (customerDocument, externalQR) require the multipart overload, not this JSON request. Account number excludes the branch-code prefix added by the controller.
+  Native application/json request body.

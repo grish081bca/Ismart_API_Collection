@@ -1,0 +1,37 @@
+info:
+  name: add users Copy_1
+  type: http
+  seq: 6
+
+http:
+  method: POST
+  url: http://localhost:8080/rest/user/adduser
+  headers:
+    - name: Content-Type
+      value: application/x-www-form-urlencoded
+      disabled: true
+  body:
+    type: json
+    data: |-
+      {
+        "userName": "testbankuser01",
+        "password": "Test@123456",
+        "repassword": "Test@123456",
+        "userType": "Bank",
+        "address": "Kathmandu",
+        "state": "Province No. 3",
+        "city": "1",
+        "email": "testbankuser01@example.com",
+        "userTemplate": "BankRole",
+        "objectUserId": 96,
+        "maker": true,
+        "checker": false
+      }
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: false

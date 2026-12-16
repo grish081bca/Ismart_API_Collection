@@ -1,0 +1,56 @@
+info:
+  name: Edit bank Copy
+  type: http
+  seq: 2
+
+http:
+  method: POST
+  url: "{{baseUrl}}/rest/bank/editBank"
+  headers:
+    - name: Accept
+      value: application/json
+    - name: Content-Type
+      value: application/x-www-form-urlencoded
+  body:
+    type: form-urlencoded
+    data:
+      - name: id
+        value: "{{bankId}}"
+      - name: name
+        value: Example Bank
+      - name: address
+        value: Kathmandu
+      - name: city
+        value: "{{cityId}}"
+      - name: state
+        value: "{{stateId}}"
+      - name: swiftCode
+        value: "{{bankCode}}"
+      - name: channelPartner
+        value: "{{channelPartnerId}}"
+      - name: mobileNumber
+        value: "{{mobileNumber}}"
+      - name: email
+        value: bank@example.com
+      - name: acquiringInstitutionIdentificationCode
+        value: "123456"
+      - name: cardAcceptorTerminalIdentification
+        value: "12345678"
+      - name: merchantType
+        value: "6012"
+      - name: isoUrl
+        value: https://example.com
+      - name: bankTranferAccount
+        value: "{{accountNumber}}"
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: false
+
+docs: |-
+  Fetch GET editBank first and copy current editable values, including settings not present in this illustrative template. This is not a partial-update endpoint.
+  Uses Body > x-www-form-urlencoded as required by the controller.

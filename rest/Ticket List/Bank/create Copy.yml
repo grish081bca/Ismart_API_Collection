@@ -1,0 +1,98 @@
+info:
+  name: create Copy
+  type: http
+  seq: 3
+
+http:
+  method: GET
+  url: ""
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: false
+
+examples:
+  - name: member
+    request:
+      url: |
+        http://localhost:8080/rest/customerProblemTicket/bank/create
+      method: POST
+      body:
+        type: json
+        data: |
+          
+          {
+            "reportedCustomerName": "Test Customer",
+            "reportedCustomerMobileNumber": "9812365479",
+            "reportedCustomerAccountNumber": "001188888888888",
+            "subject": "Bank member ticket API test",
+            "description": "Testing ticket creation for a bank member",
+            "category": "SERVICE",
+            "contactNumber": "9812365479"
+          }
+    response:
+      status: 200
+      statusText: OK
+      headers:
+        - name: Access-Control-Allow-Origin
+          value: "*"
+        - name: Access-Control-Allow-Methods
+          value: GET, POST, PUT, DELETE, OPTIONS
+        - name: Access-Control-Allow-Headers
+          value: Content-Type, Authorization, X-Passkey-Token
+        - name: Access-Control-Allow-Credentials
+          value: "true"
+        - name: Access-Control-Max-Age
+          value: "3600"
+        - name: Allow
+          value: GET, HEAD, POST, PUT, DELETE, OPTIONS, PATCH
+        - name: X-Frame-Options
+          value: SAMEORIGIN
+        - name: Content-Type
+          value: application/json;charset=UTF-8
+        - name: Transfer-Encoding
+          value: chunked
+        - name: Date
+          value: Tue, 08 Dec 2026 09:05:16 GMT
+      body:
+        type: json
+        data: |-
+          {
+              "status": "Success",
+              "code": "M0000",
+              "message": "Ticket created successfully",
+              "details": null,
+              "detail": {
+                  "id": 9,
+                  "customerId": 342,
+                  "customerName": "Test Customer",
+                  "bankId": 96,
+                  "bankName": "AArati",
+                  "bankCode": null,
+                  "mobileNumber": "9812365479",
+                  "email": "intermdevanasoft@gmail.com",
+                  "reportedCustomerName": "Test Customer",
+                  "reportedCustomerMobileNumber": "9812365479",
+                  "reportedCustomerAccountNumber": "001188888888888",
+                  "ticketNo": "TKT-20261208-5E0A312A",
+                  "subject": "Bank member ticket API test",
+                  "description": "Testing ticket creation for a bank member",
+                  "contactNumber": "9812365479",
+                  "referenceNumber": null,
+                  "adminRemarks": null,
+                  "updatedByUserName": "admin123",
+                  "attachmentId": null,
+                  "attachmentName": null,
+                  "attachmentUrl": null,
+                  "category": "SERVICE",
+                  "customerType": "MEMBER",
+                  "status": "PENDING",
+                  "editHistory": null,
+                  "created": 1796720716793,
+                  "lastModified": null
+              }
+          }

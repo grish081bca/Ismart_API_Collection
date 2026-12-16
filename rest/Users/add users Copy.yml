@@ -1,0 +1,19 @@
+info:
+  name: add users Copy
+  type: http
+  seq: 5
+
+http:
+  method: GET
+  url: http://localhost:8080/rest/user/adduser
+  body:
+    type: json
+    data: ""
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: false

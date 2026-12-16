@@ -1,0 +1,196 @@
+info:
+  name: create ticket Copy
+  type: http
+  seq: 2
+
+http:
+  method: POST
+  url: |
+    http://localhost:8080/rest/customerProblemTicket/create
+  body:
+    type: json
+    data: |-
+      {
+        "bankId": 96,
+        "customerType": "NON_MEMBER",
+        "reportedCustomerName": "REST Test Non-Member",
+        "reportedCustomerMobileNumber": "9800000001",
+        "subject": "Non-member ticket API test",
+        "description": "Testing admin ticket creation for a non-member",
+        "category": "SERVICE",
+        "contactNumber": "9800000002",
+        "email": "nonmember.test@example.com"
+      }
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: false
+
+examples:
+  - name: member
+    request:
+      url: |
+        http://localhost:8080/rest/customerProblemTicket/create
+      method: POST
+      body:
+        type: json
+        data: |
+          
+          {
+            "bankId": 96,
+            "customerType": "MEMBER",
+            "reportedCustomerName": "Test Customer",
+            "reportedCustomerMobileNumber": "9812365479",
+            "reportedCustomerAccountNumber": "001188888888888",
+            "subject": "Member ticket API test",
+            "description": "Testing ticket creation for an AArati member",
+            "category": "SERVICE",
+            "contactNumber": "9812365479"
+          }
+    response:
+      status: 200
+      statusText: OK
+      headers:
+        - name: Access-Control-Allow-Origin
+          value: "*"
+        - name: Access-Control-Allow-Methods
+          value: GET, POST, PUT, DELETE, OPTIONS
+        - name: Access-Control-Allow-Headers
+          value: Content-Type, Authorization, X-Passkey-Token
+        - name: Access-Control-Allow-Credentials
+          value: "true"
+        - name: Access-Control-Max-Age
+          value: "3600"
+        - name: Allow
+          value: GET, HEAD, POST, PUT, DELETE, OPTIONS, PATCH
+        - name: X-Frame-Options
+          value: SAMEORIGIN
+        - name: Content-Type
+          value: application/json;charset=UTF-8
+        - name: Transfer-Encoding
+          value: chunked
+        - name: Date
+          value: Tue, 08 Dec 2026 08:44:17 GMT
+      body:
+        type: json
+        data: |-
+          {
+              "status": "Success",
+              "code": "M0000",
+              "message": "Ticket created successfully",
+              "details": null,
+              "detail": {
+                  "id": 7,
+                  "customerId": 342,
+                  "customerName": "Test Customer",
+                  "bankId": 96,
+                  "bankName": "AArati",
+                  "bankCode": null,
+                  "mobileNumber": "9812365479",
+                  "email": null,
+                  "reportedCustomerName": "Test Customer",
+                  "reportedCustomerMobileNumber": "9812365479",
+                  "reportedCustomerAccountNumber": "001188888888888",
+                  "ticketNo": "TKT-20261208-E84C33F3",
+                  "subject": "Member ticket API test",
+                  "description": "Testing ticket creation for an AArati member",
+                  "contactNumber": "9812365479",
+                  "referenceNumber": null,
+                  "adminRemarks": null,
+                  "updatedByUserName": "sysadmin",
+                  "attachmentId": null,
+                  "attachmentName": null,
+                  "attachmentUrl": null,
+                  "category": "SERVICE",
+                  "customerType": "MEMBER",
+                  "status": "PENDING",
+                  "editHistory": null,
+                  "created": 1796719457724,
+                  "lastModified": null
+              }
+          }
+  - name: nonmember
+    request:
+      url: |
+        http://localhost:8080/rest/customerProblemTicket/create
+      method: POST
+      body:
+        type: json
+        data: |-
+          {
+            "bankId": 96,
+            "customerType": "NON_MEMBER",
+            "reportedCustomerName": "REST Test Non-Member",
+            "reportedCustomerMobileNumber": "9800000001",
+            "subject": "Non-member ticket API test",
+            "description": "Testing admin ticket creation for a non-member",
+            "category": "SERVICE",
+            "contactNumber": "9800000002",
+            "email": "nonmember.test@example.com"
+          }
+    response:
+      status: 200
+      statusText: OK
+      headers:
+        - name: Access-Control-Allow-Origin
+          value: "*"
+        - name: Access-Control-Allow-Methods
+          value: GET, POST, PUT, DELETE, OPTIONS
+        - name: Access-Control-Allow-Headers
+          value: Content-Type, Authorization, X-Passkey-Token
+        - name: Access-Control-Allow-Credentials
+          value: "true"
+        - name: Access-Control-Max-Age
+          value: "3600"
+        - name: Allow
+          value: GET, HEAD, POST, PUT, DELETE, OPTIONS, PATCH
+        - name: X-Frame-Options
+          value: SAMEORIGIN
+        - name: Content-Type
+          value: application/json;charset=UTF-8
+        - name: Transfer-Encoding
+          value: chunked
+        - name: Date
+          value: Tue, 08 Dec 2026 08:48:35 GMT
+      body:
+        type: json
+        data: |-
+          {
+              "status": "Success",
+              "code": "M0000",
+              "message": "Ticket created successfully",
+              "details": null,
+              "detail": {
+                  "id": 8,
+                  "customerId": null,
+                  "customerName": "REST Test Non-Member",
+                  "bankId": 96,
+                  "bankName": "AArati",
+                  "bankCode": null,
+                  "mobileNumber": "9800000001",
+                  "email": "nonmember.test@example.com",
+                  "reportedCustomerName": "REST Test Non-Member",
+                  "reportedCustomerMobileNumber": "9800000001",
+                  "reportedCustomerAccountNumber": null,
+                  "ticketNo": "TKT-20261208-7D67AE9C",
+                  "subject": "Non-member ticket API test",
+                  "description": "Testing admin ticket creation for a non-member",
+                  "contactNumber": "9800000002",
+                  "referenceNumber": null,
+                  "adminRemarks": null,
+                  "updatedByUserName": "sysadmin",
+                  "attachmentId": null,
+                  "attachmentName": null,
+                  "attachmentUrl": null,
+                  "category": "SERVICE",
+                  "customerType": "NON_MEMBER",
+                  "status": "PENDING",
+                  "editHistory": null,
+                  "created": 1796719715317,
+                  "lastModified": null
+              }
+          }

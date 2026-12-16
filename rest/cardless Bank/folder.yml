@@ -1,0 +1,7 @@
+info:
+  name: cardless Bank
+  type: folder
+  seq: 6
+
+request:
+  auth: inherit

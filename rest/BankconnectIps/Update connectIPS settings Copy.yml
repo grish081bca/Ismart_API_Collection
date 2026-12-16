@@ -1,0 +1,50 @@
+info:
+  name: Update connectIPS settings Copy
+  type: http
+  seq: 1
+
+http:
+  method: POST
+  url: "{{baseUrl}}/rest/bank/connectips/update"
+  headers:
+    - name: Accept
+      value: application/json
+    - name: Content-Type
+      value: application/x-www-form-urlencoded
+  body:
+    type: form-urlencoded
+    data:
+      - name: bankId
+        value: "{{bankId}}"
+      - name: bankName
+        value: Example Bank
+      - name: url
+        value: "{{connectIpsUrl}}"
+      - name: username
+        value: "{{connectIpsUsername}}"
+      - name: password
+        value: "{{connectIpsPassword}}"
+      - name: clientId
+        value: "{{connectIpsClientId}}"
+      - name: clientSecret
+        value: "{{connectIpsClientSecret}}"
+      - name: connectIpsApi
+        value: RealTimeApi
+      - name: clientKey
+        value: "{{connectIpsClientKey}}"
+      - name: ipsBankId
+        value: IPS_BANK_ID
+      - name: ipsBankName
+        value: Example Bank
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: false
+
+docs: |-
+  connectIpsApi: OldApi or RealTimeApi. Populate connection settings and credentials before sending.
+  Uses Body > x-www-form-urlencoded as required by the controller.
